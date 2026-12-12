@@ -1,0 +1,25 @@
+source_id: src-sc-user-guide-2025
+title: 中国科学技术大学“第二课堂”用户指南（2025版）
+format: pdf
+sha256: 86381cf6f81b2fe7da16fc12ba749408ab869696a5cac1cbc487fb2a8c445aca
+bytes: 51862478
+pages: 216
+issuer: 共青团中国科学技术大学委员会
+published_at: '2025-08-22'
+origin_url: ''
+access_note: 2025 版第 67 页指向青春科大小程序的用户指南入口，须登录。入口可能只提供新版；本索引仅匹配上述 SHA-256 的原件。
+revision_notice: https://news.ustc.edu.cn/info/1055/96045.htm
+preflight:
+  pages: 216
+  selectable_text_pages: 0
+  vector_outlined_suspected: true
+  blank_pages:
+  - 2
+  - 4
+  - 6
+  - 8
+  double_spread_pages:
+  - 1
+  - 2
+  embedded_images_total: 740
+  toc_bookmarks_count: 65

@@ -1,0 +1,185 @@
+# Official USTC Consultation & Escalation Contacts
+# Grounded in primary institutional documents (each entry carries source citation).
+contacts:
+  - id: sc-office
+    domain: second-class
+    org: 校团委/第二课堂领导小组办公室
+    name: 谢羿
+    phone: 0551-63607174
+    email: xieyi1807@ustc.edu.cn
+    source: sc-contacts-directory-2025#p200
+  - id: sc-club-council
+    domain: second-class
+    org: 校学生社团管指委/校团委
+    name: 周翔
+    phone: 0551-63607726
+    email: zxkl@ustc.edu.cn
+    source: sc-contacts-directory-2025#p200
+  - id: sc-sgy
+    domain: second-class
+    org: 少年班学院
+    name: 毛丽凯
+    phone: ""
+    email: maolk95@ustc.edu.cn
+    source: sc-contacts-directory-2025#p200
+  - id: sc-math
+    domain: second-class
+    org: 数学科学学院
+    name: 王瑞标
+    phone: ""
+    email: wrb0219@ustc.edu.cn
+    source: sc-contacts-directory-2025#p200
+  - id: sc-physics
+    domain: second-class
+    org: 物理学院
+    name: 谢羿
+    phone: 0551-63607174
+    email: xieyi1807@ustc.edu.cn
+    source: sc-contacts-directory-2025#p200
+  - id: sc-chem
+    domain: second-class
+    org: 化学与材料科学学院
+    name: 朱芸
+    phone: 0551-63601696
+    email: zhuchx@ustc.edu.cn
+    source: sc-contacts-directory-2025#p200
+  - id: sc-eng
+    domain: second-class
+    org: 工程科学学院
+    name: 樊洋洋
+    phone: 0551-63600400
+    email: fanyy@ustc.edu.cn
+    source: sc-contacts-directory-2025#p200
+  - id: sc-sist
+    domain: second-class
+    org: 信息科学技术学院
+    name: 邹容
+    phone: 0551-63607921
+    email: zourong@ustc.edu.cn
+    source: sc-contacts-directory-2025#p200
+  - id: sc-ess
+    domain: second-class
+    org: 地球和空间科学学院
+    name: 凌齐贤
+    phone: ""
+    email: qxlinglll@ustc.edu.cn
+    source: sc-contacts-directory-2025#p200
+  - id: sc-bio-1
+    domain: second-class
+    org: 生命科学与医学部
+    name: 刘振邦
+    phone: 0551-63600459
+    email: lzb1985@ustc.edu.cn
+    source: sc-contacts-directory-2025#p200
+  - id: sc-bio-2
+    domain: second-class
+    org: 生命科学与医学部
+    name: 钱泽华
+    phone: ""
+    email: qianzh@ustc.edu.cn
+    source: sc-contacts-directory-2025#p200
+  - id: sc-cs
+    domain: second-class
+    org: 计算机科学与技术学院
+    name: 王海龙
+    phone: 0551-63600913
+    email: wanghl@ustc.edu.cn
+    source: sc-contacts-directory-2025#p200
+  - id: sc-som
+    domain: second-class
+    org: 管理学院
+    name: 张震
+    phone: ""
+    email: zhen4274@ustc.edu.cn
+    source: sc-contacts-directory-2025#p200
+  - id: sc-snst
+    domain: second-class
+    org: 核科学技术学院
+    name: 杨小鹏
+    phone: 0551-63607095
+    email: yxp0126@ustc.edu.cn
+    source: sc-contacts-directory-2025#p200
+  - id: sc-sme
+    domain: second-class
+    org: 微电子学院
+    name: 胡效鸣
+    phone: 0551-63606101
+    email: huxm97@ustc.edu.cn
+    source: sc-contacts-directory-2025#p201
+  - id: sc-cyber
+    domain: second-class
+    org: 网络空间安全学院
+    name: 瞿梓俊
+    phone: 0551-63600292
+    email: ustcqzj@ustc.edu.cn
+    source: sc-contacts-directory-2025#p201
+  - id: sc-saids
+    domain: second-class
+    org: 人工智能与数据科学学院
+    name: 韩江津
+    phone: ""
+    email: hjjin@ustc.edu.cn
+    source: sc-contacts-directory-2025#p201
+  - id: sc-shss
+    domain: second-class
+    org: 人文与社会科学学院
+    name: 吕炯
+    phone: 0551-63606351
+    email: ljlv@ustc.edu.cn
+    source: sc-contacts-directory-2025#p201
+  - id: sc-marxism
+    domain: second-class
+    org: 马克思主义学院
+    name: 应验
+    phone: 0551-63600675
+    email: ying-yan@ustc.edu.cn
+    source: sc-contacts-directory-2025#p201
+  - id: sc-innovation
+    domain: second-class
+    org: 创新创业学院
+    name: 骆念武
+    phone: 0551-63600988
+    email: nwluo@ustc.edu.cn
+    source: sc-contacts-directory-2025#p201
+  - id: sc-ese
+    domain: second-class
+    org: 环境科学与工程系
+    name: 杨林
+    phone: ""
+    email: yanglin98@ustc.edu.cn
+    source: sc-contacts-directory-2025#p201
+  - id: sc-fire
+    domain: second-class
+    org: 火灾安全全国重点实验室
+    name: 祝玉泉
+    phone: 0551-63601626
+    email: yqz@ustc.edu.cn
+    source: sc-contacts-directory-2025#p201
+  - id: sc-sse
+    domain: second-class
+    org: 软件学院
+    name: 张睿智
+    phone: 0551-63492329
+    email: zrzzrz@ustc.edu.cn
+    source: sc-contacts-directory-2025#p201
+  - id: sc-hfnl
+    domain: second-class
+    org: 微尺度物质科学国家实验室
+    name: 程霄
+    phone: 0551-63602802
+    email: cheng518@ustc.edu.cn
+    source: sc-contacts-directory-2025#p201
+  - id: sc-iat
+    domain: second-class
+    org: 先进技术研究院
+    name: 晁成
+    phone: 0551-65708029
+    email: chaocheng@iat.ustc.edu.cn
+    source: sc-contacts-directory-2025#p201
+  - id: sc-spa
+    domain: second-class
+    org: 公共事务学院
+    name: 彭小宝
+    phone: 0551-63600326
+    email: pxb1982@ustc.edu.cn
+    source: sc-contacts-directory-2025#p201

@@ -1,0 +1,30 @@
+doc_id: sc-manual-communication-2025
+domain: second-class
+collection: sc-user-guide-2025
+title: 第二课堂使用指南：沟通平台（问卷、投票、权益反馈、保障群与实施小组咨询）
+authority_level: user_manual
+issuer: 共青团中国科学技术大学委员会
+version: '2025'
+effective_from: null
+review_by: '2026-09-01'
+status: active
+superseded_by: null
+amends: []
+audience:
+- undergrad
+- leader
+- admin
+scope_notes: 青春科大沟通平台功能、青年权益反馈流程、运行保障群及线下咨询指引。
+source:
+  source_id: src-sc-user-guide-2025
+  source_sha256: 86381cf6f81b2fe7da16fc12ba749408ab869696a5cac1cbc487fb2a8c445aca
+  page_range:
+  - 185
+  - 199
+provenance:
+  adapter: textin-json
+  enrich: auto
+  tier: textin-v3.30.6.1
+  ocr_mode: auto
+  parsed_at: '2026-12-05T14:41:21+08:00'
+  verification_level: auto_checked

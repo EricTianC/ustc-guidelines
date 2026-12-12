@@ -1,0 +1,34 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "ustc-guidelines"
+version = "0.1.0"
+description = "Deterministic, provenance-backed USTC campus policy & guidelines facility for arbitrary AI agents and humans."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "PyYAML>=6.0",
+]
+
+[project.optional-dependencies]
+ingest = [
+    "httpx>=0.27",
+    "pymupdf>=1.24",
+    "beautifulsoup4>=4.12",
+    "python-docx>=1.1",
+    "openpyxl>=3.1",
+]
+dev = [
+    "pytest>=8.0",
+]
+
+[project.scripts]
+ustc-kb = "ustc_kb.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/ustc_kb"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

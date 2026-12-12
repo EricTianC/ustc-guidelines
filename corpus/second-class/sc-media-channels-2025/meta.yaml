@@ -1,0 +1,28 @@
+doc_id: sc-media-channels-2025
+domain: second-class
+collection: sc-user-guide-2025
+title: 校级团学组织新媒体平台
+authority_level: directory
+issuer: 共青团中国科学技术大学委员会
+version: '2025'
+effective_from: null
+review_by: null
+status: active
+superseded_by: null
+amends: []
+audience:
+- all
+scope_notes: 青春科大等校级团学组织官方新媒体公众号与小程序入口汇总。
+source:
+  source_id: src-sc-user-guide-2025
+  source_sha256: 86381cf6f81b2fe7da16fc12ba749408ab869696a5cac1cbc487fb2a8c445aca
+  page_range:
+  - 216
+  - 216
+provenance:
+  adapter: textin-json
+  enrich: auto
+  tier: textin-v3.30.6.1
+  ocr_mode: auto
+  parsed_at: '2026-12-05T14:41:21+08:00'
+  verification_level: auto_checked

@@ -1,0 +1,26 @@
+name: 纠错
+description: 页码、检索、指南或适用范围有误
+title: "[纠错] "
+body:
+  - type: markdown
+    attributes:
+      value: 请勿上传校内文件、截图或个人信息。隐私问题请私下联系维护者。
+  - type: input
+    id: location
+    attributes:
+      label: 检索词、命令或文档位置
+      placeholder: sc-transcript-admin-2025#p26
+    validations:
+      required: true
+  - type: textarea
+    id: discrepancy
+    attributes:
+      label: 当前结果与建议修正
+      description: 请说明是同一版本的错误，还是新版发生了变化。涉及特定人群时只写角色。
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: 依据
+      description: 文件标题、版本、PDF 页码、公开链接或查找路径。

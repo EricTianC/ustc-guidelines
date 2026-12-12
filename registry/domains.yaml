@@ -1,0 +1,36 @@
+# USTC Guidelines Domain & Audience Taxonomy
+domains:
+  second-class:
+    name: 第二课堂
+    description: 第二课堂培养方案、成绩单管理、学时获取/申诉/免修、项目建设、社团、志愿服务转劳育、综合素质评价
+    default_audiences: [undergrad, leader, club, admin, freshman]
+  finance:
+    name: 财务报销
+    description: 差旅/会议/办公/劳务/科研经费报销标准、发票与审批流、学生活动预算与报销
+    default_audiences: [undergrad, grad, faculty, club, pi]
+  medicare:
+    name: 校医院与医保
+    description: 大学生医保/公费医疗、门诊与住院起付线及报销比例、校外转诊、异地就医、商保衔接
+    default_audiences: [undergrad, grad, faculty, all]
+  academic:
+    name: 教务与学籍
+    description: 选退课、缓考/重修、转专业、推免、毕业资格与学位审核
+    default_audiences: [undergrad, grad]
+  campus:
+    name: 校园综合事务
+    description: 后勤宿舍、一卡通、网信、场馆预约、奖助学金、户口与证明
+    default_audiences: [all, undergrad, grad]
+
+authority_levels:
+  - national
+  - school_policy
+  - dept_notice
+  - user_manual
+  - directory
+  - exam_bank
+
+document_statuses:
+  - active
+  - superseded
+  - amended
+  - draft

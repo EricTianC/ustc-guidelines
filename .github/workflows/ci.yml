@@ -1,0 +1,34 @@
+name: CI
+on: [push, pull_request]
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest, windows-latest]
+        python: ['3.11']
+        include:
+          - os: ubuntu-latest
+            python: '3.14'
+    env:
+      PYTHONUTF8: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@v6
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Query without extras, credentials or source files
+        run: |
+          uv run --locked ustc-kb doctor --json
+          uv run --locked ustc-kb search "志愿汇 劳育学时" --domain second-class --json
+          uv run --locked ustc-kb cite "sc-transcript-admin-2025#p26" --json
+      - run: uv sync --locked --extra dev --extra ingest
+      - run: uv run --no-sync pytest
+      - run: uv run --no-sync ustc-kb verify --json
+      - run: uv run --no-sync ustc-kb check-qa --suite second-class-2025 --json

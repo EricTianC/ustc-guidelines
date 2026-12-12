@@ -1,0 +1,28 @@
+doc_id: sc-comprehensive-eval-2025
+domain: second-class
+collection: sc-user-guide-2025
+title: 中国科学技术大学本科生综合素质评价实施办法（含各学院二课综测运用表）
+authority_level: school_policy
+issuer: 共青团中国科学技术大学委员会
+version: '2025'
+effective_from: null
+review_by: '2026-09-01'
+status: active
+superseded_by: null
+amends: []
+audience:
+- undergrad
+scope_notes: 本科生综合素质评价体系，含第32-33页各学院二课成绩单在学年评奖评优与推免综测中的具体占比表。
+source:
+  source_id: src-sc-user-guide-2025
+  source_sha256: 86381cf6f81b2fe7da16fc12ba749408ab869696a5cac1cbc487fb2a8c445aca
+  page_range:
+  - 30
+  - 33
+provenance:
+  adapter: textin-json
+  enrich: auto
+  tier: textin-v3.30.6.1
+  ocr_mode: auto
+  parsed_at: '2026-12-05T14:41:21+08:00'
+  verification_level: auto_checked

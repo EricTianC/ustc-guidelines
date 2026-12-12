@@ -1,0 +1,28 @@
+doc_id: sc-manual-admin-2025
+domain: second-class
+collection: sc-user-guide-2025
+title: 第二课堂使用指南：管理员界面（成绩管理、成员管理、统计分析、学时提示与督导月报）
+authority_level: user_manual
+issuer: 共青团中国科学技术大学委员会
+version: '2025'
+effective_from: null
+review_by: '2026-09-01'
+status: active
+superseded_by: null
+amends: []
+audience:
+- admin
+scope_notes: 面向院系/校级实施小组管理员的后台操作指南。
+source:
+  source_id: src-sc-user-guide-2025
+  source_sha256: 86381cf6f81b2fe7da16fc12ba749408ab869696a5cac1cbc487fb2a8c445aca
+  page_range:
+  - 176
+  - 184
+provenance:
+  adapter: textin-json
+  enrich: auto
+  tier: textin-v3.30.6.1
+  ocr_mode: auto
+  parsed_at: '2026-12-05T14:41:21+08:00'
+  verification_level: auto_checked

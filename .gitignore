@@ -1,0 +1,23 @@
+# Secrets (never commit!)
+.env
+.env.*
+!.env.example
+*.pdf
+
+# Heavy immutable source blobs & extracted image caches
+.blobs/
+
+# Resumable ingestion staging workspace
+.staging/
+
+# Deterministic rebuildable caches (SQLite FTS5, etc.)
+.cache/
+
+# Python / uv / pytest
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+dist/
