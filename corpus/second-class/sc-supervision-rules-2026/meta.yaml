@@ -1,0 +1,31 @@
+doc_id: sc-supervision-rules-2026
+domain: second-class
+collection: sc-user-guide-2026
+title: 中国科学技术大学“第二课堂”项目督导实施细则（试行）（含科气值与封禁细则、未结项上限表）
+authority_level: school_policy
+issuer: 共青团中国科学技术大学委员会
+version: '2026'
+effective_from: '2026-08-01'
+review_by: '2027-09-01'
+status: active
+superseded_by: null
+amends: []
+audience:
+- undergrad
+- leader
+- club
+- admin
+scope_notes: 项目督导准则、违规惩处、申诉流程及附件一至附件八（项目状态/督导流程图、科气值与封禁细则一览表、未结项项目上限表）。
+source:
+  source_id: src-sc-user-guide-2026
+  source_sha256: bdf9c418e01cbef84d216a0b4476336d761458a4ca437e89e9360025c8c3b276
+  page_range:
+  - 43
+  - 54
+provenance:
+  adapter: openai-vlm
+  enrich: 'off'
+  tier: qwen3.8-flash-next
+  ocr_mode: auto
+  parsed_at: '2026-12-15T21:20:09+08:00'
+  verification_level: auto_checked

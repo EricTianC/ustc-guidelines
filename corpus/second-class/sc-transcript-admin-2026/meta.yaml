@@ -1,0 +1,28 @@
+doc_id: sc-transcript-admin-2026
+domain: second-class
+collection: sc-user-guide-2026
+title: 中国科学技术大学“第二课堂成绩单”管理办法（试行）
+authority_level: school_policy
+issuer: 共青团中国科学技术大学委员会
+version: '2026'
+effective_from: '2026-08-01'
+review_by: '2027-09-01'
+status: active
+superseded_by: null
+amends: []
+audience:
+- undergrad
+scope_notes: 学时获取、认定、星级评定规则（总星级不超过最低模块星级+2）、申诉与免修、纪律要求。
+source:
+  source_id: src-sc-user-guide-2026
+  source_sha256: bdf9c418e01cbef84d216a0b4476336d761458a4ca437e89e9360025c8c3b276
+  page_range:
+  - 26
+  - 28
+provenance:
+  adapter: openai-vlm
+  enrich: 'off'
+  tier: qwen3.8-flash-next
+  ocr_mode: auto
+  parsed_at: '2026-12-15T21:20:09+08:00'
+  verification_level: auto_checked

@@ -1,0 +1,28 @@
+doc_id: sc-volunteer-labor-hours-2026
+domain: second-class
+collection: sc-user-guide-2026
+title: 志愿服务时长转化为第二课堂劳育学时细则（试行）
+authority_level: school_policy
+issuer: 共青团中国科学技术大学委员会
+version: '2026'
+effective_from: '2026-08-01'
+review_by: '2027-09-01'
+status: active
+superseded_by: null
+amends: []
+audience:
+- undergrad
+scope_notes: 志愿汇志愿服务时长认证与自动转化为第二课堂劳育学时的折算标准与周期。
+source:
+  source_id: src-sc-user-guide-2026
+  source_sha256: bdf9c418e01cbef84d216a0b4476336d761458a4ca437e89e9360025c8c3b276
+  page_range:
+  - 55
+  - 55
+provenance:
+  adapter: openai-vlm
+  enrich: 'off'
+  tier: qwen3.8-flash-next
+  ocr_mode: auto
+  parsed_at: '2026-12-15T21:20:09+08:00'
+  verification_level: auto_checked

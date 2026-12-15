@@ -1,0 +1,29 @@
+doc_id: sc-data-security-2026
+domain: second-class
+collection: sc-user-guide-2026
+title: 中国科学技术大学数据安全和个人信息保护管理办法（试行）
+authority_level: school_policy
+issuer: 中国科学技术大学网络安全和信息化办公室
+version: '2026'
+effective_from: '2026-08-01'
+review_by: null
+status: active
+superseded_by: null
+amends: []
+audience:
+- all
+- admin
+scope_notes: 校内信息系统数据全生命周期安全与个人信息保护管理规定。
+source:
+  source_id: src-sc-user-guide-2026
+  source_sha256: bdf9c418e01cbef84d216a0b4476336d761458a4ca437e89e9360025c8c3b276
+  page_range:
+  - 60
+  - 63
+provenance:
+  adapter: openai-vlm
+  enrich: 'off'
+  tier: qwen3.8-flash-next
+  ocr_mode: auto
+  parsed_at: '2026-12-15T21:20:09+08:00'
+  verification_level: auto_checked

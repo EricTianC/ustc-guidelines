@@ -1,97 +1,97 @@
-# Golden QA retrieval regression suite derived from the official 2025 USTC
-# Freshman Second Classroom Exam Bank (sc-exam-bank-2025, p209-p215).
+# Golden QA retrieval regression suite derived from the official 2026 USTC
+# Freshman Second Classroom Exam Bank (sc-exam-bank-2026, p210-p216).
 # Target policy/manual pages, not the exam bank. This tests discovery, not answer accuracy.
 domain: second-class
 cases:
   - id: q07-gpa-no-duplicate
     query: 第一课堂 GPA 重复记录
-    expected_doc_ids: [sc-transcript-admin-2025, sc-training-plan-2025]
+    expected_doc_ids: [sc-transcript-admin-2026, sc-training-plan-2026]
     expected_terms: [重复记录, GPA]
   - id: q08-hour-conversion
     query: 实际有效时长 每小时 折算 学时
-    expected_doc_ids: [sc-transcript-admin-2025]
+    expected_doc_ids: [sc-transcript-admin-2026]
     expected_terms: [折算]
   - id: q09-project-hour-caps
     query: 班级 院系级 校级 项目 一次 不超过 学时
-    expected_doc_ids: [sc-transcript-admin-2025]
+    expected_doc_ids: [sc-transcript-admin-2026]
     expected_terms: [不超过]
   - id: q10-leader-hour-caps
     query: 班级学生骨干 院级学生骨干 校级学生骨干 任职履职学时 不超过
-    expected_doc_ids: [sc-student-leader-review-2025, sc-transcript-admin-2025]
+    expected_doc_ids: [sc-student-leader-review-2026, sc-transcript-admin-2026]
     expected_terms: [10, 20, 30]
   - id: q11-star-conversion
     query: 累计学时 星级 20学时 100
-    expected_doc_ids: [sc-transcript-admin-2025, sc-manual-hours-2025]
+    expected_doc_ids: [sc-transcript-admin-2026, sc-manual-hours-2026]
     expected_terms: [星级]
   - id: q13-total-star-cap
     query: 总星级 平均值 最低模块星级
-    expected_doc_ids: [sc-transcript-admin-2025, sc-manual-hours-2025]
+    expected_doc_ids: [sc-transcript-admin-2026, sc-manual-hours-2026]
     expected_terms: [最低模块星级]
   - id: q14-publicity-period
     query: 学时 公示期 不少于
-    expected_doc_ids: [sc-project-admin-2025, sc-transcript-admin-2025, sc-supervision-rules-2025, sc-manual-project-mgmt-2025]
+    expected_doc_ids: [sc-project-admin-2026, sc-transcript-admin-2026, sc-supervision-rules-2026, sc-manual-project-mgmt-2026]
     expected_terms: [公示]
   - id: q17-reschedule-notice
     query: 改期 取消活动 提前 小时 告知
-    expected_doc_ids: [sc-project-admin-2025, sc-supervision-rules-2025]
+    expected_doc_ids: [sc-project-admin-2026, sc-supervision-rules-2026]
     expected_terms: [改期, 取消]
   - id: q19-news-upload-deadline
     query: 新闻稿 上传 天内
-    expected_doc_ids: [sc-supervision-rules-2025, sc-project-admin-2025, sc-manual-project-mgmt-2025]
+    expected_doc_ids: [sc-supervision-rules-2026, sc-project-admin-2026, sc-manual-project-mgmt-2026]
     expected_terms: [新闻稿]
   - id: q21-violation-disqualify
     query: 违规项目 评奖评优 资格
-    expected_doc_ids: [sc-supervision-rules-2025, sc-project-admin-2025]
+    expected_doc_ids: [sc-supervision-rules-2026, sc-project-admin-2026]
     expected_terms: [违规]
   - id: q24-appeal-escalation
     query: 学时异议 学时申诉 实施小组
-    expected_doc_ids: [sc-transcript-admin-2025, sc-training-plan-2025, sc-manual-hours-2025]
+    expected_doc_ids: [sc-transcript-admin-2026, sc-training-plan-2026, sc-manual-hours-2026]
     expected_terms: [申诉, 异议]
   - id: q27-medical-exemption
     query: 伤病 免修 二级甲等 医院证明
-    expected_doc_ids: [sc-transcript-admin-2025, sc-manual-hours-2025]
+    expected_doc_ids: [sc-transcript-admin-2026, sc-manual-hours-2026]
     expected_terms: [二级甲等]
   - id: q31-volunteer-huilink
     query: 志愿汇 劳育学时 转化 关联
-    expected_doc_ids: [sc-volunteer-labor-hours-2025, sc-manual-hours-2025]
+    expected_doc_ids: [sc-volunteer-labor-hours-2026, sc-manual-hours-2026]
     expected_terms: [志愿汇]
   - id: q33-checkin-qr-window
     query: 签到二维码 刷新周期 45 15
-    expected_doc_ids: [sc-manual-project-mgmt-2025, sc-manual-hours-2025, sc-supervision-rules-2025]
+    expected_doc_ids: [sc-manual-project-mgmt-2026, sc-manual-hours-2026, sc-supervision-rules-2026]
     expected_terms: [签到]
   - id: q36-absent-keqi-penalty
     query: 未按时参加 科气值 封禁 20
-    expected_doc_ids: [sc-supervision-rules-2025, sc-manual-hours-2025]
+    expected_doc_ids: [sc-supervision-rules-2026, sc-manual-hours-2026]
     expected_terms: [科气值]
   - id: q38-appeal-additional-publicity
     query: 追加学时公示期
-    expected_doc_ids: [sc-manual-project-mgmt-2025, sc-manual-hours-2025, sc-supervision-rules-2025]
+    expected_doc_ids: [sc-manual-project-mgmt-2026, sc-manual-hours-2026, sc-supervision-rules-2026]
     expected_terms: [公示]
   - id: q39-max-clubs
     query: 最多加入 社团 加团二维码
-    expected_doc_ids: [sc-manual-admin-2025, sc-manual-login-2025, sc-manual-office-system-2025]
+    expected_doc_ids: [sc-manual-admin-2026, sc-manual-login-2026, sc-manual-office-system-2026]
     expected_terms: [社团]
   - id: q41-unclosed-project-cap
     query: 未结项项目数量上限 班级 15
-    expected_doc_ids: [sc-supervision-rules-2025]
+    expected_doc_ids: [sc-supervision-rules-2026]
     expected_terms: [未结项]
   - id: q43-comprehensive-eval-cycle
     query: 综合素质测评 学年 新生
-    expected_doc_ids: [sc-comprehensive-eval-2025]
+    expected_doc_ids: [sc-comprehensive-eval-2026]
     expected_terms: [综合素质]
   - id: q-college-eval-table
     query: 核学院 综测占比 推免
-    expected_doc_ids: [sc-comprehensive-eval-2025]
+    expected_doc_ids: [sc-comprehensive-eval-2026]
     expected_terms: [核学院, 5%]
   - id: volunteer-sync
     query: 志愿汇的时间没同步怎么办
-    expected_doc_ids: [sc-volunteer-labor-hours-2025]
+    expected_doc_ids: [sc-volunteer-labor-hours-2026]
     expected_terms: [同步]
   - id: appeal-where
     query: 对学时有异议找谁申诉
-    expected_doc_ids: [sc-transcript-admin-2025, sc-manual-hours-2025]
+    expected_doc_ids: [sc-transcript-admin-2026, sc-manual-hours-2026]
     expected_terms: [申诉]
   - id: student-exemption
     query: 生病了怎么申请免修
-    expected_doc_ids: [sc-transcript-admin-2025, sc-manual-hours-2025]
+    expected_doc_ids: [sc-transcript-admin-2026, sc-manual-hours-2026]
     expected_terms: [免修]

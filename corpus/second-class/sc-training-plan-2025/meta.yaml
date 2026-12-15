@@ -7,8 +7,8 @@ issuer: 共青团中国科学技术大学委员会
 version: '2025'
 effective_from: null
 review_by: '2026-09-01'
-status: active
-superseded_by: null
+status: superseded
+superseded_by: sc-training-plan-2026
 amends: []
 audience:
 - undergrad
@@ -26,3 +26,9 @@ provenance:
   ocr_mode: auto
   parsed_at: '2026-12-05T14:41:21+08:00'
   verification_level: auto_checked
+validity:
+  basis: newer_edition
+  evidence_doc: sc-training-plan-2026
+  evidence_page: 23
+  quote: 2026版《第二课堂用户指南》已收录并替代2025版对应章节
+  checked_at: '2026-12-15'

@@ -1,0 +1,30 @@
+doc_id: sc-project-admin-2026
+domain: second-class
+collection: sc-user-guide-2026
+title: 中国科学技术大学“第二课堂”项目建设管理办法（试行）
+authority_level: school_policy
+issuer: 共青团中国科学技术大学委员会
+version: '2026'
+effective_from: '2026-08-01'
+review_by: '2027-09-01'
+status: active
+superseded_by: null
+amends: []
+audience:
+- leader
+- club
+- admin
+scope_notes: 第二课堂项目筹备发布、组织实施、结项验收、精品与差评项目评价规定。
+source:
+  source_id: src-sc-user-guide-2026
+  source_sha256: bdf9c418e01cbef84d216a0b4476336d761458a4ca437e89e9360025c8c3b276
+  page_range:
+  - 29
+  - 31
+provenance:
+  adapter: openai-vlm
+  enrich: 'off'
+  tier: qwen3.8-flash-next
+  ocr_mode: auto
+  parsed_at: '2026-12-15T21:20:09+08:00'
+  verification_level: auto_checked

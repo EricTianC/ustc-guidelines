@@ -1,0 +1,19 @@
+source_id: src-sc-user-guide-2026
+title: 中国科学技术大学“第二课堂”用户指南（2026版）
+format: pdf
+sha256: bdf9c418e01cbef84d216a0b4476336d761458a4ca437e89e9360025c8c3b276
+bytes: 34336039
+pages: 217
+issuer: 共青团中国科学技术大学委员会
+published_at: '2026-08-01'
+origin_url: ''
+preflight:
+  pages: 217
+  selectable_text_pages: 0
+  vector_outlined_suspected: false
+  blank_pages: []
+  double_spread_pages:
+  - 1
+  - 2
+  embedded_images_total: 217
+  toc_bookmarks_count: 0

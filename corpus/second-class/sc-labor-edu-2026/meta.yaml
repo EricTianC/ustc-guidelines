@@ -1,0 +1,28 @@
+doc_id: sc-labor-edu-2026
+domain: second-class
+collection: sc-user-guide-2026
+title: 关于印发劳动教育课程实施细则的通知
+authority_level: school_policy
+issuer: 中国科学技术大学教务处
+version: 教字〔2025〕28号
+effective_from: '2026-08-01'
+review_by: '2027-09-01'
+status: active
+superseded_by: null
+amends: []
+audience:
+- undergrad
+scope_notes: “劳动教育”课程32学时1学分、二等级制及三年级起每学期第8周认定安排；自2024级本科生执行。
+source:
+  source_id: src-sc-user-guide-2026
+  source_sha256: bdf9c418e01cbef84d216a0b4476336d761458a4ca437e89e9360025c8c3b276
+  page_range:
+  - 36
+  - 37
+provenance:
+  adapter: openai-vlm
+  enrich: 'off'
+  tier: qwen3.8-flash-next
+  ocr_mode: auto
+  parsed_at: '2026-12-15T21:20:09+08:00'
+  verification_level: auto_checked

@@ -1,0 +1,30 @@
+doc_id: sc-manual-communication-2026
+domain: second-class
+collection: sc-user-guide-2026
+title: 第二课堂使用指南：沟通平台（问卷、投票、保障群与实施小组咨询）
+authority_level: user_manual
+issuer: 共青团中国科学技术大学委员会
+version: '2026'
+effective_from: '2026-08-01'
+review_by: '2027-09-01'
+status: active
+superseded_by: null
+amends: []
+audience:
+- undergrad
+- leader
+- admin
+scope_notes: 青春科大沟通平台问卷、投票功能，运行保障群、实施小组咨询指引及团学活动项目申报审批表。
+source:
+  source_id: src-sc-user-guide-2026
+  source_sha256: bdf9c418e01cbef84d216a0b4476336d761458a4ca437e89e9360025c8c3b276
+  page_range:
+  - 190
+  - 199
+provenance:
+  adapter: openai-vlm
+  enrich: 'off'
+  tier: qwen3.8-flash-next
+  ocr_mode: auto
+  parsed_at: '2026-12-15T21:20:09+08:00'
+  verification_level: auto_checked

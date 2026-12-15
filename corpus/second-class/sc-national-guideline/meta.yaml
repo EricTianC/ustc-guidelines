@@ -1,10 +1,10 @@
 doc_id: sc-national-guideline
 domain: second-class
-collection: sc-user-guide-2025
+collection: sc-user-guide-2026
 title: 深化高校共青团“第二课堂成绩单”制度工作指引
 authority_level: national
 issuer: 共青团中央
-version: 2025汇编收录版
+version: 2026汇编收录版
 effective_from: null
 review_by: null
 status: active
@@ -14,15 +14,15 @@ audience:
 - all
 scope_notes: 高校共青团第二课堂成绩单课程项目、记录评价、价值应用、数据信息与组织实施工作指引。
 source:
-  source_id: src-sc-user-guide-2025
-  source_sha256: 86381cf6f81b2fe7da16fc12ba749408ab869696a5cac1cbc487fb2a8c445aca
+  source_id: src-sc-user-guide-2026
+  source_sha256: bdf9c418e01cbef84d216a0b4476336d761458a4ca437e89e9360025c8c3b276
   page_range:
-  - 16
-  - 20
+  - 18
+  - 22
 provenance:
-  adapter: textin-json
-  enrich: auto
-  tier: textin-v3.30.6.1
+  adapter: openai-vlm
+  enrich: 'off'
+  tier: qwen3.8-flash-next
   ocr_mode: auto
-  parsed_at: '2026-12-05T14:41:21+08:00'
+  parsed_at: '2026-12-15T21:20:09+08:00'
   verification_level: auto_checked

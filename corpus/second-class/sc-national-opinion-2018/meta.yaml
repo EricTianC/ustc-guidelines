@@ -1,6 +1,6 @@
 doc_id: sc-national-opinion-2018
 domain: second-class
-collection: sc-user-guide-2025
+collection: sc-user-guide-2026
 title: 共青团中央 教育部《关于在高校实施共青团“第二课堂成绩单”制度的意见》
 authority_level: national
 issuer: 共青团中央 教育部
@@ -12,17 +12,17 @@ superseded_by: null
 amends: []
 audience:
 - all
-scope_notes: 国家层面高校“第二课堂成绩单”制度纲领性文件。
+scope_notes: 国家层面高校“第二课堂成绩单”制度纲领性文件（2026版指南收录）。
 source:
-  source_id: src-sc-user-guide-2025
-  source_sha256: 86381cf6f81b2fe7da16fc12ba749408ab869696a5cac1cbc487fb2a8c445aca
+  source_id: src-sc-user-guide-2026
+  source_sha256: bdf9c418e01cbef84d216a0b4476336d761458a4ca437e89e9360025c8c3b276
   page_range:
-  - 11
-  - 15
+  - 13
+  - 17
 provenance:
-  adapter: textin-json
-  enrich: auto
-  tier: textin-v3.30.6.1
+  adapter: openai-vlm
+  enrich: 'off'
+  tier: qwen3.8-flash-next
   ocr_mode: auto
-  parsed_at: '2026-12-05T14:41:21+08:00'
+  parsed_at: '2026-12-15T21:20:09+08:00'
   verification_level: auto_checked
