@@ -1,0 +1,29 @@
+doc_id: acad-guide-intro-2026
+domain: academic
+collection: acad-study-guide-2026
+title: 本科学习指南（2026）：校长寄语与总目录
+authority_level: user_manual
+issuer: 中国科学技术大学教务处
+version: '2026'
+effective_from: null
+review_by: '2027-09-01'
+status: active
+superseded_by: null
+amends: []
+audience:
+- undergrad
+- freshman
+scope_notes: 2026版《本科学习指南》封面、校长寄语与全书目录。
+source:
+  source_id: src-acad-study-guide-2026
+  source_sha256: c340fa00551b6485dd8a43a4b3fa58934ea90fdcc4f1a33ec97c28025a1d3ae9
+  page_range:
+  - 1
+  - 5
+provenance:
+  adapter: pdf-text
+  enrich: 'off'
+  tier: null
+  ocr_mode: auto
+  parsed_at: '2026-12-21T16:04:59+08:00'
+  verification_level: auto_checked

@@ -1,0 +1,28 @@
+doc_id: acad-tuimian-2027
+domain: academic
+collection: null
+title: 中国科学技术大学2027年推免生推荐办法
+authority_level: dept_notice
+issuer: 中国科学技术大学研究生院、教务处、学生工作部（处）、团委
+version: 2027年推免
+effective_from: null
+review_by: '2027-09-01'
+status: active
+superseded_by: null
+amends: []
+audience:
+- undergrad
+scope_notes: 2027届本科生推荐免试攻读研究生基本条件（思想品德、培养计划无不及格、GPA≥2.5、体测≥50分、科研潜质）、回避制度与工作程序。
+source:
+  source_id: src-acad-tuimian-2027
+  source_sha256: 04979565121971e94d0c429c157c1e7158a2dc09722cf62f0dd4f85067e8b322
+  page_range:
+  - 1
+  - 1
+provenance:
+  adapter: html
+  enrich: 'off'
+  tier: null
+  ocr_mode: auto
+  parsed_at: '2026-12-21T14:39:36+08:00'
+  verification_level: auto_checked

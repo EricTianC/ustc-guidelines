@@ -1,0 +1,13 @@
+source_id: src-acad-tuimian-2027
+title: 中国科学技术大学2027年推免生推荐办法
+format: html
+sha256: 04979565121971e94d0c429c157c1e7158a2dc09722cf62f0dd4f85067e8b322
+bytes: 62849
+pages: 1
+issuer: 中国科学技术大学研究生院、教务处、学生工作部（处）、团委
+published_at: '2026-09-03'
+origin_url: https://yz.ustc.edu.cn/article/2849/202?num=-1
+preflight:
+  pages: 1
+  selectable_text_pages: 1
+  vector_outlined_suspected: false

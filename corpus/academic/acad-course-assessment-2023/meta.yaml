@@ -1,0 +1,28 @@
+doc_id: acad-course-assessment-2023
+domain: academic
+collection: acad-study-guide-2026
+title: 中国科学技术大学本科生课程考核管理办法（试行）
+authority_level: school_policy
+issuer: 中国科学技术大学教务处
+version: 教字〔2023〕18号
+effective_from: null
+review_by: '2027-09-01'
+status: active
+superseded_by: null
+amends: []
+audience:
+- undergrad
+scope_notes: 规范本科生课程考核方式、缓考、补考、重修、考生管理、免修考试及附件1考场管理要求，收录于2026版《本科学习指南》。
+source:
+  source_id: src-acad-study-guide-2026
+  source_sha256: c340fa00551b6485dd8a43a4b3fa58934ea90fdcc4f1a33ec97c28025a1d3ae9
+  page_range:
+  - 53
+  - 56
+provenance:
+  adapter: pdf-text
+  enrich: 'off'
+  tier: null
+  ocr_mode: auto
+  parsed_at: '2026-12-21T16:04:59+08:00'
+  verification_level: auto_checked

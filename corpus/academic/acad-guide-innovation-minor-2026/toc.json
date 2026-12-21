@@ -1,0 +1,42 @@
+[
+  {
+    "section_id": "001-八-创新教育",
+    "title": "八、创新教育",
+    "file": "sections/001-八-创新教育.md",
+    "pages": [
+      23,
+      24,
+      25
+    ],
+    "chars": 2684
+  },
+  {
+    "section_id": "002-九-毕业论文",
+    "title": "九、毕业论文",
+    "file": "sections/002-九-毕业论文.md",
+    "pages": [
+      25,
+      26
+    ],
+    "chars": 1173
+  },
+  {
+    "section_id": "003-十-本科教育教学质量",
+    "title": "十、本科教育教学质量",
+    "file": "sections/003-十-本科教育教学质量.md",
+    "pages": [
+      27,
+      28
+    ],
+    "chars": 1252
+  },
+  {
+    "section_id": "004-十二-学生学业指导",
+    "title": "十二、学生学业指导",
+    "file": "sections/004-十二-学生学业指导.md",
+    "pages": [
+      28
+    ],
+    "chars": 311
+  }
+]

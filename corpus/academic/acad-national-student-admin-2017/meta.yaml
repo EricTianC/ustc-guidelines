@@ -1,0 +1,29 @@
+doc_id: acad-national-student-admin-2017
+domain: academic
+collection: acad-study-guide-2026
+title: 普通高等学校学生管理规定
+authority_level: national
+issuer: 中华人民共和国教育部
+version: 教育部令第41号
+effective_from: '2017-09-01'
+review_by: '2028-09-01'
+status: active
+superseded_by: null
+amends: []
+audience:
+- undergrad
+- grad
+scope_notes: 普通高等学校学生管理国家上位规章（教育部令第41号），收录于2026版《本科学习指南》。
+source:
+  source_id: src-acad-study-guide-2026
+  source_sha256: c340fa00551b6485dd8a43a4b3fa58934ea90fdcc4f1a33ec97c28025a1d3ae9
+  page_range:
+  - 36
+  - 43
+provenance:
+  adapter: pdf-text
+  enrich: 'off'
+  tier: null
+  ocr_mode: auto
+  parsed_at: '2026-12-21T16:04:59+08:00'
+  verification_level: auto_checked

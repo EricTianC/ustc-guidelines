@@ -1,0 +1,28 @@
+doc_id: acad-minor-micro-2025
+domain: academic
+collection: null
+title: 中国科学技术大学本科生辅修学士学位及微专业修读管理办法
+authority_level: school_policy
+issuer: 中国科学技术大学教务处
+version: 教字〔2025〕21号
+effective_from: null
+review_by: '2027-09-01'
+status: active
+superseded_by: null
+amends: []
+audience:
+- undergrad
+scope_notes: 规范本科生辅修学士学位与微专业报名注册、修读上限、成绩不计入主修GPA、学分冲抵自由选修及证书/学位授予要求（适用于2024级及以后本科生）。
+source:
+  source_id: src-acad-minor-micro-2025
+  source_sha256: 07982317d55cde67f1ba5012d3c447986f04fe0aaafcba3b2e2fbb5a4ce56603
+  page_range:
+  - 1
+  - 4
+provenance:
+  adapter: markdown
+  enrich: 'off'
+  tier: null
+  ocr_mode: auto
+  parsed_at: '2026-12-21T14:39:33+08:00'
+  verification_level: auto_checked

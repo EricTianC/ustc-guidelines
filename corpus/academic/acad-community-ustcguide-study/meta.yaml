@@ -1,0 +1,29 @@
+doc_id: acad-community-ustcguide-study
+domain: academic
+collection: null
+title: 《USTC不完全入学指南》本科学习与新生篇（非官方）
+authority_level: community_guide
+issuer: USTCGUIDE编辑部（非官方学生社区，CC 4.0 BY-NC-SA）
+version: community-2024
+effective_from: null
+review_by: '2027-09-01'
+status: active
+superseded_by: null
+amends: []
+audience:
+- undergrad
+- freshman
+scope_notes: 非官方学生社区作品（版权归属 USTCGUIDE编辑部，CC 4.0 BY-NC-SA，原址 ustcguide.gitbook.io/admission）。注：虽镜像站于2025-07维护，但学习篇正文主要撰写/修订于2022–2024年（如英才班仍为2023口径，未反映2025年微专业新规及2026年18个英才班），仅作学生经验参考，不可替代学校正式制度。
+source:
+  source_id: src-community-ustcguide-study
+  source_sha256: 895ec515b7681c3287474f0f3ab4c424f99896dbe18cfc31a501c6bf3926f9d6
+  page_range:
+  - 1
+  - 8
+provenance:
+  adapter: markdown
+  enrich: 'off'
+  tier: null
+  ocr_mode: auto
+  parsed_at: '2026-12-21T14:39:38+08:00'
+  verification_level: auto_checked

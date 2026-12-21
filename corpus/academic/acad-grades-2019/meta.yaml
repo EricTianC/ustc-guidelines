@@ -1,0 +1,28 @@
+doc_id: acad-grades-2019
+domain: academic
+collection: acad-study-guide-2026
+title: 中国科学技术大学本科生成绩管理办法
+authority_level: school_policy
+issuer: 中国科学技术大学教务处
+version: 教字〔2019〕14号
+effective_from: '2019-03-01'
+review_by: '2027-09-01'
+status: active
+superseded_by: null
+amends: []
+audience:
+- undergrad
+scope_notes: 规范缓考、旷考、作弊/违纪、补考重修成绩记载、GPA计算、成绩复查（下学期开学1周内）与在校最多放弃两门次课程成绩规则。
+source:
+  source_id: src-acad-study-guide-2026
+  source_sha256: c340fa00551b6485dd8a43a4b3fa58934ea90fdcc4f1a33ec97c28025a1d3ae9
+  page_range:
+  - 57
+  - 57
+provenance:
+  adapter: pdf-text
+  enrich: 'off'
+  tier: null
+  ocr_mode: auto
+  parsed_at: '2026-12-21T16:04:59+08:00'
+  verification_level: auto_checked

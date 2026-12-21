@@ -1,9 +1,11 @@
 ---
 name: ustc-guidelines
 description: >-
-  Locate topics and pages in USTC's 2025 Second Classroom (第二课堂) guide,
-  including hours, appeals and project administration. Check version and
-  evidence before answering; the university revised the guide in 2026.
+  Query and verify University of Science and Technology of China (USTC) campus
+  policies, handbooks, and directories — currently covering Second Classroom
+  (第二课堂, 2025/2026) and Undergraduate Academic Affairs (本科教务与学籍, 2026
+  handbook, core regulations, contacts, and clearly labeled community guides).
+  Check version, authority_level, and evidence before answering.
 ---
 
 # USTC Guidelines (`ustc-kb`)
@@ -34,7 +36,7 @@ Run `uv run --locked ustc-kb` in the checkout. From another directory, set
 ## Evidence & Escalation Rules
 
 - **Mandatory citations**: Every policy claim MUST cite `《文档标题》(doc_id, 版本/生效日期, p.<页码>)`.
-- **Evidence limits**: `corpus/` contains transcriptions; cite governing clauses, not exam answers or `guides/` summaries. A 2025 PDF cannot verify the revised 2026 handbook. `active` does not mean current; check `stale`, `review_by`, and the latest official notice. Use directory details only for relevant campus inquiries.
+- **Evidence limits**: `corpus/` contains transcriptions; cite governing clauses (`school_policy` / `national` / `dept_notice`), not exam answers, `guides/` summaries, or `community_guide` entries. Documents tagged `authority_level: community_guide` are unofficial student/open-source references — always state they are non-official and never use them to override school policy. `active` does not mean current; check `stale`, `review_by`, and the latest official notice. Use directory details only for relevant campus inquiries.
 - **Audience & scope**: Always check `audience` and `scope_notes` (e.g., 本科生 vs 研究生、普通学生 vs 负责人); ask the user if their role or cohort is unclear.
 - **Missing or superseded policy (0 active hits / Exit Code `3`)**:
   - `active_hits == 0` (exit `0`, domain empty or no match) or Exit Code `3` (only superseded policies matched) means no current rule is verified in this facility.

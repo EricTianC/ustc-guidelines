@@ -1,0 +1,29 @@
+doc_id: acad-contacts-highfreq-2026
+domain: academic
+collection: null
+title: 教务处高频业务办理信息汇总（A/B岗责任人）
+authority_level: directory
+issuer: 中国科学技术大学教务处
+version: 2026-11
+effective_from: null
+review_by: '2027-09-01'
+status: active
+superseded_by: null
+amends: []
+audience:
+- undergrad
+- faculty
+scope_notes: 教务处官网2026-11-20更新的高频业务A/B岗责任人、办公地点、办公电话与工作邮箱汇总（替代已停更的2023版4226.html）。
+source:
+  source_id: src-acad-contacts-highfreq-2026
+  source_sha256: 04dd0fff47e75dfe08a49f877c306dc9c3f2038a0fd75c49c526a5c7df91d7d5
+  page_range:
+  - 1
+  - 1
+provenance:
+  adapter: html
+  enrich: 'off'
+  tier: null
+  ocr_mode: auto
+  parsed_at: '2026-12-21T16:05:05+08:00'
+  verification_level: auto_checked

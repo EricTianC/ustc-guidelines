@@ -1,0 +1,29 @@
+doc_id: acad-contacts-staff-2026
+domain: academic
+collection: null
+title: 中国科学技术大学教务处各科室工作人员分工与联系方式
+authority_level: directory
+issuer: 中国科学技术大学教务处
+version: 2026-12
+effective_from: null
+review_by: '2027-09-01'
+status: active
+superseded_by: null
+amends: []
+audience:
+- undergrad
+- faculty
+scope_notes: 教务处官网现行各科室（教学运行与学籍管理、学业评价与考试、实践教学与创新教育、现代教育技术中心等）分工、办公电话、工作邮箱与房间号。
+source:
+  source_id: src-acad-contacts-staff-2026
+  source_sha256: 8064c0c277ae0c1a7ac53dcfd4e8dcecbdfaf2909d7b8f89b33760cb99389b9a
+  page_range:
+  - 1
+  - 1
+provenance:
+  adapter: html
+  enrich: 'off'
+  tier: null
+  ocr_mode: auto
+  parsed_at: '2026-12-21T16:05:06+08:00'
+  verification_level: auto_checked

@@ -1,0 +1,28 @@
+doc_id: acad-course-study-2017
+domain: academic
+collection: null
+title: 中国科学技术大学本科生课程修读管理办法
+authority_level: school_policy
+issuer: 中国科学技术大学教务处
+version: 教字〔2017〕27号
+effective_from: '2017-09-01'
+review_by: '2027-09-01'
+status: active
+superseded_by: null
+amends: []
+audience:
+- undergrad
+scope_notes: 规范本科生网上选退课（学分上下限30/20/15）、免修（85分以上）、免听（每学期限1门）及放弃课程修读规则。
+source:
+  source_id: src-acad-course-study-2017
+  source_sha256: d2ce2bd1e79cc89b15af79380859bc55e0f78717c6de0b7155e8693287bf4ea9
+  page_range:
+  - 1
+  - 3
+provenance:
+  adapter: pdf-text
+  enrich: 'off'
+  tier: null
+  ocr_mode: auto
+  parsed_at: '2026-12-21T14:39:31+08:00'
+  verification_level: auto_checked

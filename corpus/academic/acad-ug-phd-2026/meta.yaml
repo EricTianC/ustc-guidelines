@@ -1,0 +1,29 @@
+doc_id: acad-ug-phd-2026
+domain: academic
+collection: null
+title: 本博贯通工程实施办法（试行）
+authority_level: school_policy
+issuer: 中国科学技术大学教务处、研究生院
+version: 教字〔2026〕38号
+effective_from: '2026-12-01'
+review_by: '2027-09-01'
+status: active
+superseded_by: null
+amends: []
+audience:
+- undergrad
+- grad
+scope_notes: 2026年12月最新试行办法：规范3+1+4年本博贯通学制、学士(≥160学分)+博士(≥40学分)毕业要求、全程导师制、分流退出及附件2贯通班级名单。
+source:
+  source_id: src-acad-ug-phd-2026
+  source_sha256: 0cb950f187d297b5e61432818d108b3de9cb1812b2b4b004871cf1dedde7fd53
+  page_range:
+  - 1
+  - 10
+provenance:
+  adapter: markdown
+  enrich: 'off'
+  tier: null
+  ocr_mode: auto
+  parsed_at: '2026-12-21T16:07:54+08:00'
+  verification_level: auto_checked

@@ -1,0 +1,29 @@
+doc_id: acad-degree-review-2025
+domain: academic
+collection: null
+title: 中国科学技术大学学位工作中学术复核和学位复核管理办法（试行）
+authority_level: school_policy
+issuer: 中国科学技术大学
+version: 校学位字〔2025〕18号
+effective_from: '2025-02-21'
+review_by: '2027-09-01'
+status: active
+superseded_by: null
+amends: []
+audience:
+- undergrad
+- grad
+scope_notes: 依据《中华人民共和国学位法》制定，覆盖学士、硕士、博士学位申请人或获得者对评审/答辩结论的学术复核及对不受理申请/不授予/撤销学位的学位复核程序与时限（10日申请/30日受理/30日复核）。
+source:
+  source_id: src-acad-degree-review-2025
+  source_sha256: cbde2a79cedd624dd0c52563d4b89bfbc7a50e7753d9e9c7a389bf18fcd3637b
+  page_range:
+  - 1
+  - 6
+provenance:
+  adapter: markdown
+  enrich: 'off'
+  tier: null
+  ocr_mode: auto
+  parsed_at: '2026-12-21T16:07:52+08:00'
+  verification_level: auto_checked

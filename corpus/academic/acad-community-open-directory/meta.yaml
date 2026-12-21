@@ -1,0 +1,29 @@
+doc_id: acad-community-open-directory
+domain: academic
+collection: null
+title: 中国科大本科教务与学习公开社区资源导航（非官方）
+authority_level: community_guide
+issuer: 中国科大开源与学生社区公开项目汇总（非官方整理）
+version: community-2026
+effective_from: null
+review_by: '2027-09-01'
+status: active
+superseded_by: null
+amends: []
+audience:
+- undergrad
+- freshman
+scope_notes: 非官方社区资源与工具导航（汇总 ustcguide、icourse.club 评课社区、USTC-Course、ustcthesis、ustc.life 等），仅供参考，不代表学校官方立场。
+source:
+  source_id: src-community-open-directory
+  source_sha256: b3c5c56b82560bc95d037594ae7bf371df0ec33856f600777fed451748663bea
+  page_range:
+  - 1
+  - 2
+provenance:
+  adapter: markdown
+  enrich: 'off'
+  tier: null
+  ocr_mode: auto
+  parsed_at: '2026-12-21T14:39:39+08:00'
+  verification_level: auto_checked

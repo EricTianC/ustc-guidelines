@@ -1,0 +1,28 @@
+doc_id: acad-bachelor-degree-2018
+domain: academic
+collection: null
+title: 中国科学技术大学关于授予普通高等教育本科毕业生学士学位实施细则
+authority_level: school_policy
+issuer: 中国科学技术大学
+version: 校学位字〔2018〕11号
+effective_from: '2018-01-16'
+review_by: '2027-09-01'
+status: active
+superseded_by: null
+amends: []
+audience:
+- undergrad
+scope_notes: 规范普通高等教育本科毕业生学士学位申请条件、资格审查、记过及以上处分限制、双学位及毕业1年内申请期限。注：截至2026年12月校方官网仍列本件为现行本科细则，但其第一条仍援引已被《中华人民共和国学位法》（2025年1月1日施行）替代的《学位条例》；涉及不予受理/不授予/撤销学位的学术复核与学位复核请对照2025年校学位字〔2025〕18号（acad-degree-review-2025），毕业论文质量标准请对照教字〔2025〕32号（acad-thesis-quality-2025），办理前请核对教务处/学位办最新通知。
+source:
+  source_id: src-acad-bachelor-degree-2018
+  source_sha256: b4f811147735e1cffbfcba5672c0f8b8f2ea4d9bf2421528d58a663e1178a95e
+  page_range:
+  - 1
+  - 4
+provenance:
+  adapter: markdown
+  enrich: 'off'
+  tier: null
+  ocr_mode: auto
+  parsed_at: '2026-12-21T14:39:33+08:00'
+  verification_level: auto_checked

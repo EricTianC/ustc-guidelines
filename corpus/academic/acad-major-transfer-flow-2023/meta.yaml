@@ -1,0 +1,28 @@
+doc_id: acad-major-transfer-flow-2023
+domain: academic
+collection: null
+title: 本科生个别转专业管理流程（2023版）
+authority_level: user_manual
+issuer: 中国科学技术大学教务处
+version: 2023版流程
+effective_from: null
+review_by: '2027-09-01'
+status: active
+superseded_by: null
+amends: []
+audience:
+- undergrad
+scope_notes: 转写自教务处官网公开流程图（2-4学生个别转专业管理流程），涵盖二/三/四年级可转范围、春秋第13-14周及大一夏季第4周申请窗口与三级审批流程；各学期具体日程请对照当期教务处通知。
+source:
+  source_id: src-acad-major-transfer-flow-2023
+  source_sha256: 688721220c3d5b41a57bf8a3d123c7021d8e5db95b9ca741474350b0f72752ee
+  page_range:
+  - 1
+  - 1
+provenance:
+  adapter: markdown
+  enrich: 'off'
+  tier: null
+  ocr_mode: auto
+  parsed_at: '2026-12-21T16:07:55+08:00'
+  verification_level: auto_checked

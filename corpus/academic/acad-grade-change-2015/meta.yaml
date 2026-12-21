@@ -1,0 +1,28 @@
+doc_id: acad-grade-change-2015
+domain: academic
+collection: null
+title: 关于规范成绩异动相关管理的通知
+authority_level: school_policy
+issuer: 中国科学技术大学教务处
+version: 教字〔2015〕26号
+effective_from: '2015-10-01'
+review_by: '2027-09-01'
+status: active
+superseded_by: null
+amends: []
+audience:
+- undergrad
+scope_notes: 规范本科生成绩补登、成绩修改、缓考/补考成绩异动审批时限与流程。
+source:
+  source_id: src-acad-grade-change-2015
+  source_sha256: ced0aca79160384527898f2e0482bf32ce9b6357d16bee8f68812dbe5bc9861d
+  page_range:
+  - 1
+  - 2
+provenance:
+  adapter: pdf-text
+  enrich: 'off'
+  tier: null
+  ocr_mode: auto
+  parsed_at: '2026-12-21T14:39:32+08:00'
+  verification_level: auto_checked

@@ -1,0 +1,17 @@
+source_id: src-acad-study-guide-2026
+title: 中国科学技术大学本科学习指南（2026）
+format: pdf
+sha256: c340fa00551b6485dd8a43a4b3fa58934ea90fdcc4f1a33ec97c28025a1d3ae9
+bytes: 28981817
+pages: 62
+issuer: 中国科学技术大学教务处
+published_at: '2026-08-18'
+origin_url: https://www.teach.ustc.edu.cn/wp-content/uploads/2026/08/2026%E6%9C%AC%E7%A7%91%E5%AD%A6%E4%B9%A0%E6%8C%87%E5%8D%97.pdf
+preflight:
+  pages: 62
+  selectable_text_pages: 60
+  vector_outlined_suspected: false
+  blank_pages: []
+  double_spread_pages: []
+  embedded_images_total: 144
+  toc_bookmarks_count: 0

@@ -1,0 +1,120 @@
+# Golden QA retrieval regression suite for Undergraduate Academic Affairs (2026 skeleton).
+# Target governing policies, official handbooks, directories, and verified community guides.
+domain: academic
+cases:
+  - id: a01-credit-limits
+    query: 每学期 选课 上限 30学分 20学分 15学分
+    expected_doc_ids: [acad-course-study-2017, acad-personalized-study-2023, acad-guide-courses-exams-2026]
+    expected_terms: [30, 20, 15]
+  - id: a02-exemption-exam-85
+    query: 免修考试 85分 不得申请免修
+    expected_doc_ids: [acad-course-study-2017, acad-course-assessment-2023, acad-guide-courses-exams-2026]
+    expected_terms: [85]
+  - id: a03-self-study-audit
+    query: 免听 自修 时间冲突 一门课程
+    expected_doc_ids: [acad-course-study-2017, acad-guide-courses-exams-2026]
+    expected_terms: [免听]
+  - id: a04-drop-course-study
+    query: 放弃课程修读 2门次 选修类 必修
+    expected_doc_ids: [acad-course-study-2017, acad-guide-courses-exams-2026]
+    expected_terms: [放弃, 选修]
+  - id: a05-drop-grade-two-times
+    query: 放弃课程成绩 两门次 作弊 违纪 不允许
+    expected_doc_ids: [acad-grades-2019, acad-guide-grades-status-2026]
+    expected_terms: [两门次, 放弃]
+  - id: a06-deferred-makeup-exam
+    query: 缓考 补考 一次为限 旷考 不得参加补考
+    expected_doc_ids: [acad-course-assessment-2023, acad-grades-2019, acad-guide-grades-status-2026]
+    expected_terms: [补考, 缓考]
+  - id: a07-grade-review-deadline
+    query: 成绩复查 下一学期 开学 1周 成绩异动
+    expected_doc_ids: [acad-grades-2019, acad-grade-change-2015]
+    expected_terms: [复查, 1周]
+  - id: a08-gpa-43-scale
+    query: 平均学分绩点 GPA 4.3 百分制 五等级制
+    expected_doc_ids: [acad-guide-grades-status-2026, acad-student-status-2018]
+    expected_terms: [4.3, GPA]
+  - id: a09-study-length-and-leave
+    query: 弹性学习年限 6年 休学 不得超过两年
+    expected_doc_ids: [acad-student-status-2018, acad-guide-grades-status-2026]
+    expected_terms: [6, 休学]
+  - id: a10-academic-warning-dismissal
+    query: 学习警示 不及格学分 10学分 20学分 退学
+    expected_doc_ids: [acad-student-status-2018]
+    expected_terms: [学习警示, 10, 20]
+  - id: a11-early-graduation
+    query: 提前毕业 85% GPA 3.0 三年级秋季
+    expected_doc_ids: [acad-student-status-2018, acad-personalized-study-2023, acad-guide-grades-status-2026]
+    expected_terms: [提前毕业, 3.0]
+  - id: a12-major-transfer-flow
+    query: 个别转专业 十三 十四周 修读院系 夏季学期 第4周
+    expected_doc_ids: [acad-major-transfer-flow-2023, acad-guide-courses-exams-2026, acad-personalized-study-2023]
+    expected_terms: [转专业, 修读院系]
+  - id: a13-minor-micro-degree
+    query: 辅修学士学位 微专业 不参与主修 GPA 40学分
+    expected_doc_ids: [acad-minor-micro-2025, acad-guide-innovation-minor-2026]
+    expected_terms: [辅修, 微专业]
+  - id: a14-bachelor-degree-discipline
+    query: 记过 处分 解除 申请学位
+    expected_doc_ids: [acad-bachelor-degree-2018]
+    expected_terms: [记过, 处分]
+  - id: a14b-bachelor-degree-one-year
+    query: 毕业证书 一年内 学位申请 逾期
+    expected_doc_ids: [acad-bachelor-degree-2018]
+    expected_terms: [一年内, 逾期]
+  - id: a14c-degree-review-2025
+    query: 学位复核 学术复核 10日内 30日内 不授予学位
+    expected_doc_ids: [acad-degree-review-2025]
+    expected_terms: [复核, 10, 30]
+  - id: a15-tuimian-gpa-25
+    query: 推免生推荐办法 GPA 2.5 体质测试 50分 回避制度
+    expected_doc_ids: [acad-tuimian-2027]
+    expected_terms: [2.5, 50]
+  - id: a16-thesis-defense-and-archive
+    query: 本科毕业论文 答辩组 30% 补答辩 9月 终稿存档
+    expected_doc_ids: [acad-thesis-admin-2025]
+    expected_terms: [答辩, 30%]
+  - id: a16b-thesis-quality-standard
+    query: 毕业论文 质量标准 学位法 第十九条 选题确认表
+    expected_doc_ids: [acad-thesis-quality-2025]
+    expected_terms: [质量标准, 学位法]
+  - id: a17-urp-200-hours
+    query: 200小时 大学生研究计划 导师 研究目标
+    expected_doc_ids: [acad-urp-2023, acad-guide-innovation-minor-2026]
+    expected_terms: [200]
+  - id: a17b-dachuang-fund-rules
+    query: 大学生创新训练计划 经费 2000元 固定资产 500元 劳务费
+    expected_doc_ids: [acad-dachuang-fund-2025]
+    expected_terms: [2000, 500, 劳务费]
+  - id: a17c-internship-safety-insurance
+    query: 本科教学实习 实习责任保险 人身意外伤害险 安全生产教育
+    expected_doc_ids: [acad-internship-2026]
+    expected_terms: [保险, 实习]
+  - id: a18-ug-grad-courses
+    query: 本研贯通课程 第五层次 同堂授课
+    expected_doc_ids: [acad-ug-grad-courses-2021]
+    expected_terms: [本研贯通, 第五层次]
+  - id: a18b-ug-phd-program-2026
+    query: 本博贯通 3+1+4 160 贯通导师 强基
+    expected_doc_ids: [acad-ug-phd-2026]
+    expected_terms: [本博贯通, 160]
+  - id: a18c-exchange-credit-transfer
+    query: 外校课程认定 交流学分转换 官方成绩单 通识教育中心
+    expected_doc_ids: [acad-exchange-flows-2023]
+    expected_terms: [学分转换, 成绩单]
+  - id: a19-secretary-contacts
+    query: 计算机科学与技术学院 教学秘书 办公地点
+    expected_doc_ids: [acad-contacts-secretaries-2026]
+    expected_terms: [计算机]
+  - id: a19b-jwc-highfreq-staff
+    query: 教务处 高频业务 郑海宁 陈娴 成绩公证 用印
+    expected_doc_ids: [acad-contacts-highfreq-2026, acad-contacts-staff-2026]
+    expected_terms: [郑海宁, 陈娴]
+  - id: a20-community-ustcthesis
+    query: ustcthesis LaTeX 学位论文模板 非官方
+    expected_doc_ids: [acad-community-ustcthesis, acad-community-open-directory]
+    expected_terms: [ustcthesis]
+  - id: a21-community-icourse
+    query: 评课社区 icourse 选课经验 不完全入学指南
+    expected_doc_ids: [acad-community-open-directory, acad-community-ustcguide-study]
+    expected_terms: [icourse]

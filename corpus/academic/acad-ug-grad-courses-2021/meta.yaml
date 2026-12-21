@@ -1,0 +1,29 @@
+doc_id: acad-ug-grad-courses-2021
+domain: academic
+collection: null
+title: 中国科学技术大学本研贯通课程管理办法（暂行）
+authority_level: school_policy
+issuer: 中国科学技术大学教务处
+version: 教字〔2021〕13号
+effective_from: '2021-05-06'
+review_by: '2027-09-01'
+status: active
+superseded_by: null
+amends: []
+audience:
+- undergrad
+- grad
+scope_notes: 规范本科生提前选修研究生层次本研贯通课程的选课条件、成绩与学分认定规则。
+source:
+  source_id: src-acad-ug-grad-courses-2021
+  source_sha256: fc41d5a9ec51243758a40d909bb9a136265e440a7f86e12fce331f94c4ffa8c6
+  page_range:
+  - 1
+  - 2
+provenance:
+  adapter: pdf-text
+  enrich: 'off'
+  tier: null
+  ocr_mode: auto
+  parsed_at: '2026-12-21T14:39:32+08:00'
+  verification_level: auto_checked

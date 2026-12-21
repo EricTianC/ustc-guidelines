@@ -1,0 +1,81 @@
+[
+  {
+    "section_id": "001-普通高等学校学生管理规定",
+    "title": "普通高等学校学生管理规定",
+    "file": "sections/001-普通高等学校学生管理规定.md",
+    "pages": [
+      36
+    ],
+    "chars": 58
+  },
+  {
+    "section_id": "002-第一章-总-则",
+    "title": "第一章　总　则",
+    "file": "sections/002-第一章-总-则.md",
+    "pages": [
+      36
+    ],
+    "chars": 757
+  },
+  {
+    "section_id": "003-第二章-学生的权利与义务",
+    "title": "第二章　学生的权利与义务",
+    "file": "sections/003-第二章-学生的权利与义务.md",
+    "pages": [
+      36,
+      37
+    ],
+    "chars": 555
+  },
+  {
+    "section_id": "004-第三章-学籍管理",
+    "title": "第三章　学籍管理",
+    "file": "sections/004-第三章-学籍管理.md",
+    "pages": [
+      37,
+      38,
+      39,
+      40
+    ],
+    "chars": 4496
+  },
+  {
+    "section_id": "005-第四章-校园秩序与课外活动",
+    "title": "第四章　校园秩序与课外活动",
+    "file": "sections/005-第四章-校园秩序与课外活动.md",
+    "pages": [
+      40,
+      41
+    ],
+    "chars": 985
+  },
+  {
+    "section_id": "006-第五章-奖励与处分",
+    "title": "第五章　奖励与处分",
+    "file": "sections/006-第五章-奖励与处分.md",
+    "pages": [
+      41,
+      42
+    ],
+    "chars": 1427
+  },
+  {
+    "section_id": "007-第六章-学生申诉",
+    "title": "第六章　 学生申诉",
+    "file": "sections/007-第六章-学生申诉.md",
+    "pages": [
+      42,
+      43
+    ],
+    "chars": 1268
+  },
+  {
+    "section_id": "008-第七章-附则",
+    "title": "第七章 　附则",
+    "file": "sections/008-第七章-附则.md",
+    "pages": [
+      43
+    ],
+    "chars": 278
+  }
+]

@@ -1,0 +1,28 @@
+doc_id: acad-dachuang-2011
+domain: academic
+collection: null
+title: 中国科学技术大学“大学生创新创业训练计划”管理办法
+authority_level: school_policy
+issuer: 中国科学技术大学
+version: 教字〔2011〕48号
+effective_from: '2011-12-30'
+review_by: '2027-09-01'
+status: active
+superseded_by: null
+amends: []
+audience:
+- undergrad
+scope_notes: 规范大学生创新创业训练计划（大创）立项、实施、结题与奖励（截至2026-07-03仍在教务处常用教学管理文件目录中；经费使用见2025年教字〔2025〕9号，具体申报以当年通知为准）。
+source:
+  source_id: src-acad-dachuang-2011
+  source_sha256: e933f647b96f126341c0cbfb6e081eafba4bac8e85de515f0d974a3229397256
+  page_range:
+  - 1
+  - 6
+provenance:
+  adapter: pdf-text
+  enrich: 'off'
+  tier: null
+  ocr_mode: auto
+  parsed_at: '2026-12-21T16:05:07+08:00'
+  verification_level: auto_checked

@@ -1,0 +1,13 @@
+source_id: src-acad-contacts-highfreq-2026
+title: 教务处高频业务办理信息汇总
+format: html
+sha256: 04dd0fff47e75dfe08a49f877c306dc9c3f2038a0fd75c49c526a5c7df91d7d5
+bytes: 43884
+pages: 1
+issuer: 中国科学技术大学教务处
+published_at: '2026-11-20'
+origin_url: https://www.teach.ustc.edu.cn/notice/notice-info/19648.html
+preflight:
+  pages: 1
+  selectable_text_pages: 1
+  vector_outlined_suspected: false

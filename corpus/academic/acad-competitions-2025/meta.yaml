@@ -1,0 +1,28 @@
+doc_id: acad-competitions-2025
+domain: academic
+collection: null
+title: 中国科学技术大学本科生学科竞赛管理办法
+authority_level: school_policy
+issuer: 中国科学技术大学教务处
+version: 教字〔2025〕2号
+effective_from: '2025-01-02'
+review_by: '2027-09-01'
+status: active
+superseded_by: null
+amends: []
+audience:
+- undergrad
+scope_notes: 规范本科生学科竞赛组织管理、获奖等级学分/成绩认定标准及学科竞赛认定表（废止教字〔2023〕27号）。
+source:
+  source_id: src-acad-competitions-2025
+  source_sha256: b7ed9d605cfe79a39c01d6eebd7443dbbc886678ba26f2e9e4a849e8411df7fd
+  page_range:
+  - 1
+  - 8
+provenance:
+  adapter: markdown
+  enrich: 'off'
+  tier: null
+  ocr_mode: auto
+  parsed_at: '2026-12-21T16:05:05+08:00'
+  verification_level: auto_checked

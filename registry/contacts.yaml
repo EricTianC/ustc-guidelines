@@ -134,3 +134,291 @@ contacts:
     phone: 0551-63600544
     email: zhouyin@ustc.edu.cn
     source: sc-contacts-directory-2026#p201
+  - id: acad-jwc-general
+    domain: academic
+    org: 教务处综合咨询 / 公章用印管理
+    name: 陈娴
+    phone: 0551-63602251
+    email: cxian@ustc.edu.cn
+    location: 东区老图书馆227室（综合通联邮箱 jwc@ustc.edu.cn）
+    source: acad-contacts-highfreq-2026#p1
+  - id: acad-jwc-status-grad
+    domain: academic
+    org: 教务处（学籍管理、毕业资格审核、辅修管理、毕业证书核发）
+    name: 郑海宁
+    phone: 0551-63602995
+    email: abcde@ustc.edu.cn
+    location: 东区老图书馆217室
+    source: acad-contacts-highfreq-2026#p1
+  - id: acad-jwc-course-select
+    domain: academic
+    org: 教务处（教学执行计划、本科生排课与选课、教室资源管理）
+    name: 朱鹏云
+    phone: 0551-63602264
+    email: pyzhu@ustc.edu.cn
+    location: 东区老图书馆223室
+    source: acad-contacts-staff-2026#p1
+  - id: acad-jwc-exams-intl
+    domain: academic
+    org: 教务处（本科课程考试管理、四六级考试、本科生境外交流）
+    name: 杨晓婷
+    phone: 0551-63603427
+    email: yangxt@ustc.edu.cn
+    location: 东区老图书馆219室
+    source: acad-contacts-staff-2026#p1
+  - id: acad-jwc-grades-cert
+    domain: academic
+    org: 教务处（成绩公证办理）
+    name: 李燕
+    phone: 0551-63606873 / 0551-63607352
+    email: ""
+    location: 东区老图书馆217室（B岗叶雅兰 63600722，注：官网标注叶雅兰轮岗至资后处）
+    source: acad-contacts-highfreq-2026#p1
+  - id: acad-jwc-guidance
+    domain: academic
+    org: 教务处（学生学业指导、“科学与社会”研讨课）
+    name: 邓继胜
+    phone: 0551-63607220
+    email: dengjsh@ustc.edu.cn
+    location: 东区老图书馆223室
+    source: acad-contacts-staff-2026#p1
+  - id: acad-jwc-exchange-ta
+    domain: academic
+    org: 教务处（本科生境内交流管理、助教管理与培训）
+    name: 边赪媛
+    phone: 0551-63607673
+    email: bcy123@ustc.edu.cn
+    location: 东区老图书馆221室
+    source: acad-contacts-staff-2026#p1
+  - id: acad-jwc-elite
+    domain: academic
+    org: 教务处（科技英才班、拔尖计划与强基计划管理）
+    name: 林晓立
+    phone: 0551-63602967
+    email: linxl@ustc.edu.cn
+    location: 东区老图书馆219室
+    source: acad-contacts-staff-2026#p1
+  - id: acad-jwc-urp-thesis
+    domain: academic
+    org: 教务处（本科生科研实践、毕业论文与教学实习管理）
+    name: 李婧雯
+    phone: 0551-63603383
+    email: ljwen@ustc.edu.cn
+    location: 东区老图书馆223室
+    source: acad-contacts-staff-2026#p1
+  - id: acad-jwc-curriculum
+    domain: academic
+    org: 教务处（本科教学培养方案、课程与专业建设）
+    name: 熊明艳
+    phone: 0551-63603497
+    email: myxiong@ustc.edu.cn
+    location: 东区老图书馆221室
+    source: acad-contacts-staff-2026#p1
+  - id: acad-jwc-platform
+    domain: academic
+    org: 教务处现代教育技术中心（综合教务系统与教学平台）
+    name: 叶艳
+    phone: 0551-63606486
+    email: zyyp@ustc.edu.cn
+    location: 东区第二教学楼2707室
+    source: acad-contacts-staff-2026#p1
+  - id: acad-jwc-hanhai
+    domain: academic
+    org: 教务处现代教育技术中心（瀚海教学网应用）
+    name: 严红红
+    phone: 0551-63601866
+    email: yanhh@ustc.edu.cn
+    location: 东区第二教学楼2715室
+    source: acad-contacts-highfreq-2026#p1
+  - id: acad-sgy
+    domain: academic
+    org: 少年班学院(000)本科生教学秘书（2026级）
+    name: 张若琳
+    phone: 0551-63606613
+    email: zhangrl@ustc.edu.cn
+    location: 少年班学院301室
+    source: acad-contacts-secretaries-2026#p1
+  - id: acad-math
+    domain: academic
+    org: 数学科学学院(001)本科生教学秘书
+    name: 张伟
+    phone: 0551-63601003
+    email: wzhang@ustc.edu.cn
+    location: 东区数学科学学院新楼202室
+    source: acad-contacts-secretaries-2026#p1
+  - id: acad-physics
+    domain: academic
+    org: 物理学院(203)本科生教学秘书（2025级）
+    name: 邓引梅
+    phone: 0551-63607423
+    email: dengym@ustc.edu.cn
+    location: 物质科研楼C楼413室
+    source: acad-contacts-secretaries-2026#p1
+  - id: acad-som
+    domain: academic
+    org: 管理学院(204)本科生教学支持
+    name: 刘璐
+    phone: 0551-63601752
+    email: liulu@ustc.edu.cn
+    location: 管理科研楼217室
+    source: acad-contacts-secretaries-2026#p1
+  - id: acad-chem
+    domain: academic
+    org: 化学与材料科学学院(206)本科生教学秘书
+    name: 束娜
+    phone: 0551-63601109
+    email: shuna@ustc.edu.cn
+    location: 化学院行政楼105室
+    source: acad-contacts-secretaries-2026#p1
+  - id: acad-bio-med
+    domain: academic
+    org: 生命科学与医学部(910)本科生教学秘书
+    name: 白永胜
+    phone: 0551-63601440
+    email: ybai@ustc.edu.cn
+    location: 西区生物楼136室
+    source: acad-contacts-secretaries-2026#p1
+  - id: acad-bio
+    domain: academic
+    org: 生命科学学院(207)本科生教学秘书
+    name: 叶菁
+    phone: 0551-63602242
+    email: yejlcd@ustc.edu.cn
+    location: 西区生物楼136室
+    source: acad-contacts-secretaries-2026#p1
+  - id: acad-clinical
+    domain: academic
+    org: 临床医学院(913)本科生教学秘书
+    name: 王喆
+    phone: 0551-62283611 / 0551-62284418
+    email: wangzhe129@ustc.edu.cn
+    location: 附一院中区行政楼七楼本科办 / 附一院南区3号楼701室
+    source: acad-contacts-secretaries-2026#p1
+  - id: acad-ess
+    domain: academic
+    org: 地球和空间科学学院(208)本科生教学秘书
+    name: 钱军红
+    phone: 0551-63601385
+    email: jhqian@ustc.edu.cn
+    location: 东区教学行政楼725室
+    source: acad-contacts-secretaries-2026#p1
+  - id: acad-eng
+    domain: academic
+    org: 工程科学学院(209)本科生教学秘书
+    name: 余年琴
+    phone: 0551-63601474
+    email: yunq@ustc.edu.cn
+    location: 西区力学四楼337
+    source: acad-contacts-secretaries-2026#p1
+  - id: acad-sist
+    domain: academic
+    org: 信息科学技术学院(210)本科生教学秘书
+    name: 曹文萍
+    phone: 0551-63607408
+    email: caowp@ustc.edu.cn
+    location: 西区电二楼105室 / 高新区1号学科楼A405A
+    source: acad-contacts-secretaries-2026#p1
+  - id: acad-cs
+    domain: academic
+    org: 计算机科学与技术学院(215)本科生教学秘书
+    name: 黄中华
+    phone: 0551-63602153 / 0551-63606342
+    email: hzh@ustc.edu.cn
+    location: 高新校区1号学科楼A-505A / 西区电三楼633室
+    source: acad-contacts-secretaries-2026#p1
+  - id: acad-sme
+    domain: academic
+    org: 集成电路学院(219)本科生教学秘书
+    name: 方圆
+    phone: 0551-63603410
+    email: fangyuan@ustc.edu.cn
+    location: 高新校区学科一号楼A431-C
+    source: acad-contacts-secretaries-2026#p1
+  - id: acad-cyber
+    domain: academic
+    org: 网络空间安全学院(221)本科生教学秘书
+    name: 陶显慧
+    phone: 0551-63607436
+    email: taoxh@ustc.edu.cn
+    location: 高新校区1号学科楼A524A / 西区电四楼401室
+    source: acad-contacts-secretaries-2026#p1
+  - id: acad-saids
+    domain: academic
+    org: 人工智能与数据科学学院(229)本科生教学秘书
+    name: 张若冰
+    phone: 0551-63600294
+    email: zhangrb319@ustc.edu.cn
+    location: 西区科技实验楼东715会议室
+    source: acad-contacts-secretaries-2026#p1
+  - id: acad-shss
+    domain: academic
+    org: 人文与社会科学学院(211)本科生教学秘书
+    name: 董军锋
+    phone: 0551-63601734
+    email: dongjf@ustc.edu.cn
+    location: 东区人文楼A307
+    source: acad-contacts-secretaries-2026#p1
+  - id: acad-snst
+    domain: academic
+    org: 核科学技术学院(214)本科生教学秘书
+    name: 贺明杨
+    phone: 0551-63603982
+    email: myhe@ustc.edu.cn
+    location: 同步辐射实验室3号楼229室
+    source: acad-contacts-secretaries-2026#p1
+  - id: acad-marxism
+    domain: academic
+    org: 马克思主义学院(220)本科生教学秘书
+    name: 吴晓芬
+    phone: 0551-63607992
+    email: xfen68@ustc.edu.cn
+    location: 学生服务中心305
+    source: acad-contacts-secretaries-2026#p1
+  - id: acad-ese
+    domain: academic
+    org: 环境学院(240)本科生教学秘书
+    name: 潘梦杰
+    phone: 0551-63603245
+    email: pmj@ustc.edu.cn
+    location: 东区管理科研楼1608室
+    source: acad-contacts-secretaries-2026#p1
+  - id: acad-future
+    domain: academic
+    org: 未来技术学院(999)本科生教学秘书
+    name: 怀楠
+    phone: 0551-63606540
+    email: huainan@ustc.edu.cn
+    location: 物质科研B楼1506-2
+    source: acad-contacts-secretaries-2026#p1
+  - id: acad-cie
+    domain: academic
+    org: 创新创业学院(529)本科生教学秘书
+    name: 徐扬
+    phone: 0551-63607989
+    email: cxcykc@ustc.edu.cn
+    location: 西区学生活动中心二楼创新创业学院202室
+    source: acad-contacts-secretaries-2026#p1
+  - id: acad-flc
+    domain: academic
+    org: 外语教学中心(108)教学秘书
+    name: 宋晓健
+    phone: 0551-63601920
+    email: songxiaojian@ustc.edu.cn
+    location: 新图书馆二楼(东边)202室
+    source: acad-contacts-secretaries-2026#p1
+  - id: acad-pe
+    domain: academic
+    org: 体育教学中心(103)教学秘书
+    name: 杨旭东
+    phone: 0551-63601969
+    email: yxd1991@ustc.edu.cn
+    location: 中校区训练馆101
+    source: acad-contacts-secretaries-2026#p1
+  - id: acad-gen-arts
+    domain: academic
+    org: 通识教育中心(102) / 艺术教学中心(109)教学秘书
+    name: 刘佳月
+    phone: 0551-63601196
+    email: jiayuelll@ustc.edu.cn
+    location: 中区能源楼一层办公室
+    source: acad-contacts-secretaries-2026#p1

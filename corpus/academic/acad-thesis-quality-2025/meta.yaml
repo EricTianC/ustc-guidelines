@@ -1,0 +1,28 @@
+doc_id: acad-thesis-quality-2025
+domain: academic
+collection: null
+title: 中国科学技术大学本科毕业论文（设计）质量标准（试行）
+authority_level: school_policy
+issuer: 中国科学技术大学教务处
+version: 教字〔2025〕32号
+effective_from: '2025-09-08'
+review_by: '2027-09-01'
+status: active
+superseded_by: null
+amends: []
+audience:
+- undergrad
+scope_notes: 依据《中华人民共和国学位法》第十九条制定，明确本科毕业论文选题、开题、中期检查、评阅标准、答辩与格式规范及附件1-6模板。
+source:
+  source_id: src-acad-thesis-quality-2025
+  source_sha256: 72dd116ac9cf158a4f2d263ed61d3ac87f6c8daa651eec934e0d659f6dbda896
+  page_range:
+  - 1
+  - 17
+provenance:
+  adapter: markdown
+  enrich: 'off'
+  tier: null
+  ocr_mode: auto
+  parsed_at: '2026-12-21T16:07:53+08:00'
+  verification_level: auto_checked

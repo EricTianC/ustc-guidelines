@@ -1,0 +1,29 @@
+doc_id: acad-science-society-2023
+domain: academic
+collection: null
+title: 中国科学技术大学本科生“科学与社会”研讨课实施细则（试行）
+authority_level: school_policy
+issuer: 中国科学技术大学教务处
+version: 教字〔2023〕30号
+effective_from: null
+review_by: '2027-09-01'
+status: active
+superseded_by: null
+amends: []
+audience:
+- undergrad
+- freshman
+scope_notes: 规范本科生校定通修课“科学与社会”研讨课的教学组织、考核与成绩评定要求。
+source:
+  source_id: src-acad-science-society-2023
+  source_sha256: cd1697e7fa61aad10af904f7d86f68b8ebab8ce53186fcb2a155056d2f25f419
+  page_range:
+  - 1
+  - 8
+provenance:
+  adapter: markdown
+  enrich: 'off'
+  tier: null
+  ocr_mode: auto
+  parsed_at: '2026-12-21T16:05:05+08:00'
+  verification_level: auto_checked

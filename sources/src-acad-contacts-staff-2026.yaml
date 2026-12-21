@@ -1,0 +1,13 @@
+source_id: src-acad-contacts-staff-2026
+title: 中国科学技术大学教务处工作人员联系方式
+format: html
+sha256: 8064c0c277ae0c1a7ac53dcfd4e8dcecbdfaf2909d7b8f89b33760cb99389b9a
+bytes: 52354
+pages: 1
+issuer: 中国科学技术大学教务处
+published_at: 2026-12
+origin_url: https://www.teach.ustc.edu.cn/about/staff
+preflight:
+  pages: 1
+  selectable_text_pages: 1
+  vector_outlined_suspected: false

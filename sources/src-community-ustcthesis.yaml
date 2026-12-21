@@ -1,0 +1,13 @@
+source_id: src-community-ustcthesis
+title: ustcthesis：中国科学技术大学学位论文 LaTeX 模板说明（非官方开源社区）
+format: md
+sha256: 668841e3c75178e5a51f04eed0365764a02f447afc9b42c75c8631e2621b310e
+bytes: 3203
+pages: 1
+issuer: USTC TeX Users Group（非官方开源社区，LPPL-1.3c）
+published_at: '2026-12-20'
+origin_url: https://github.com/ustctug/ustcthesis
+preflight:
+  pages: 1
+  selectable_text_pages: 1
+  vector_outlined_suspected: false
