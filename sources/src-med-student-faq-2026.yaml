@@ -1,0 +1,13 @@
+source_id: src-med-student-faq-2026
+title: 学生医保与商保常见报销问题问答及医保办高频答疑（2025–2026）
+format: md
+sha256: 64906489dd882396f7de288bd99e162c0ef75f6153f4bd34dcafc5694a75d39a
+bytes: 5387
+pages: 2
+issuer: 中国科学技术大学医院医保办
+published_at: '2026-12-21'
+origin_url: https://xsybxt.ustc.edu.cn/S_Article.aspx?id=1054
+preflight:
+  pages: 1
+  selectable_text_pages: 1
+  vector_outlined_suspected: false

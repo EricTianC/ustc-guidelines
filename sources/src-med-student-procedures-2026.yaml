@@ -1,0 +1,13 @@
+source_id: src-med-student-procedures-2026
+title: 学生医保常用业务办理指南（商保材料规范、参保证明、毕业停保与生育补助）
+format: md
+sha256: 23d98cc8f8e94ab0e03625018b002b11ef4d153661effab8a406e38050c480fc
+bytes: 3750
+pages: 4
+issuer: 中国科学技术大学医院医保办
+published_at: '2025-10-30'
+origin_url: https://xsybxt.ustc.edu.cn/S_ArticleList.aspx
+preflight:
+  pages: 1
+  selectable_text_pages: 1
+  vector_outlined_suspected: false

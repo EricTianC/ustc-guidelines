@@ -1,0 +1,28 @@
+doc_id: med-faculty-child-subsidy-2026
+domain: medicare
+collection: null
+title: 教职工子女医疗补助办理通知与标准（2026年发布）
+authority_level: dept_notice
+issuer: 中国科学技术大学人力资源部、校医院、财务处
+version: 2026-04
+effective_from: null
+review_by: null
+status: active
+superseded_by: null
+amends: []
+audience:
+- all
+scope_notes: 适用于参加城乡居民医保的16周岁以下或高中在读在职教职工子女（含聘用人员比照执行），医保范围内超240元可申报，每年春季集中受理一次，材料交至人力资源部201-C室。
+source:
+  source_id: src-med-faculty-child-subsidy-2026
+  source_sha256: 7f43f42ebbcddab3e2a53a8d1990a835c26d4d4bba1ca6e8f9aff7b685069368
+  page_range:
+  - 1
+  - 1
+provenance:
+  adapter: markdown
+  enrich: 'off'
+  tier: null
+  ocr_mode: auto
+  parsed_at: '2026-12-21T16:28:00+08:00'
+  verification_level: auto_checked

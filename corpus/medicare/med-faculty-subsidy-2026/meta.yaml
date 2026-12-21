@@ -1,0 +1,28 @@
+doc_id: med-faculty-subsidy-2026
+domain: medicare
+collection: null
+title: 2026年度教职工医疗补助和重大疾病救助工作通知及补助标准简介
+authority_level: school_policy
+issuer: 中国科学技术大学人力资源部、工会、校医院、财务处
+version: 2026-09
+effective_from: null
+review_by: null
+status: active
+superseded_by: null
+amends: []
+audience:
+- all
+scope_notes: 含2026年9月7日联合通知及附件1《医疗补助、救助相关问题简介》，明确门诊补助（起付线300/600、比例80%-95%、封顶4000-5600）、住院补助（70%-95%）、重大疾病分段救助（1万起、30%-90%、最高10万）、申报材料与四部门咨询电话；集中受理窗口按年度执行。
+source:
+  source_id: src-med-faculty-subsidy-2026
+  source_sha256: d117c57f19bd865fc4a4bfbe52019410ddc86b1e3703d24f439db47c143067cd
+  page_range:
+  - 1
+  - 2
+provenance:
+  adapter: markdown
+  enrich: 'off'
+  tier: null
+  ocr_mode: auto
+  parsed_at: '2026-12-21T16:28:00+08:00'
+  verification_level: auto_checked

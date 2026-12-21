@@ -1,0 +1,101 @@
+# Golden QA retrieval regression suite for Hospital & Medicare (2026 skeleton).
+# Covers student basic medicare, commercial insurance, out-of-town hospitalization,
+# hospital visit/multi-campus clinics, mental health, faculty subsidy/checkup, and community guide.
+domain: medicare
+cases:
+  - id: m01-student-core-principle
+    query: 住院用医保 门诊找商保 无需个人缴费 重复参保
+    expected_doc_ids: [med-student-handbook-2026]
+    expected_terms: [住院用医保, 门诊找商保]
+  - id: m02-hospitalization-deductible-rates
+    query: 大学生住院起付线减半 一级医院 100 90% 省属三级医院 500 70%
+    expected_doc_ids: [med-student-handbook-2026]
+    expected_terms: [100, 500, 70%]
+  - id: m03-annual-cap-30w
+    query: 住院 门诊特殊病 最高支付限额 30万元
+    expected_doc_ids: [med-student-handbook-2026]
+    expected_terms: [30万]
+  - id: m04-chronic-disease-83
+    query: 83种 慢性病 合肥医保 微信公众号 慢病申请
+    expected_doc_ids: [med-student-handbook-2026]
+    expected_terms: [83, 慢病]
+  - id: m05-catastrophic-insurance
+    query: 大病保险 起付标准 1.7万元 0.85万元 60% 80% 30万元
+    expected_doc_ids: [med-student-handbook-2026]
+    expected_terms: [1.7, 60%, 80%]
+  - id: m06-maternity-subsidy
+    query: 住院分娩 顺产 1600元 剖宫产 2400元 6个月内
+    expected_doc_ids: [med-student-handbook-2026, med-student-procedures-2026]
+    expected_terms: [1600, 2400]
+  - id: m07-surrounding-designated-hospitals
+    query: 周边部分定点医疗机构 金寨路96号 庐江路17号 绩溪路218号
+    expected_doc_ids: [med-student-handbook-2026]
+    expected_terms: [金寨路96号, 庐江路17号]
+  - id: m08-shangbao-outpatient-deductible
+    query: 普通疾病门诊 无既往病史 免赔额 200 90% 有既往病史 500 70%
+    expected_doc_ids: [med-student-shangbao-2025, med-student-faq-2026]
+    expected_terms: [200, 90%, 500]
+  - id: m09-shangbao-accident-and-secondary
+    query: 意外伤害门诊 100% 3000 住院二次理赔 15000
+    expected_doc_ids: [med-student-shangbao-2025]
+    expected_terms: [意外伤害门诊, 15000]
+  - id: m10-shangbao-mental-exclusions
+    query: 精神类疾病 抑郁 焦虑 失眠 合肥市慢性病资格 报销
+    expected_doc_ids: [med-student-shangbao-2025]
+    expected_terms: [精神类疾病, 慢性病]
+  - id: m11-shangbao-app-and-saturday
+    query: 平安好生活 非车险理赔 每周六 东 西 高新 校医院一楼
+    expected_doc_ids: [med-student-shangbao-2025]
+    expected_terms: [平安好生活, 周六]
+  - id: m12-yidi-hospitalization-beian
+    query: 异地住院 安徽医保公共服务 其他临时外出就医人员 6个月内 徽商银行
+    expected_doc_ids: [med-yidi-hospitalization-2025, med-student-handbook-2026]
+    expected_terms: [安徽医保公共服务, 6个月]
+  - id: m13-proof-and-pause-graduation
+    query: 安徽税务社保缴费 电子缴款单 城乡居民暂停参保 已毕业学生
+    expected_doc_ids: [med-student-procedures-2026]
+    expected_terms: [安徽税务, 暂停参保]
+  - id: m14-faq-rabies-and-dental
+    query: 狂犬疫苗 国产基础 二倍体 智齿 洗牙 补牙 报销
+    expected_doc_ids: [med-student-faq-2026]
+    expected_terms: [狂犬, 二倍体]
+  - id: m15-faq-no-referral-and-physio
+    query: 学生门诊 无需转诊 针灸 推拿 运动损伤 颈椎病
+    expected_doc_ids: [med-student-faq-2026]
+    expected_terms: [无需转诊, 运动损伤]
+  - id: m16-hospital-visit-binding-and-west
+    query: 中科大医院 智慧医院 一卡通 挂号费免费 人工窗口 医保结算 西区医疗服务点
+    expected_doc_ids: [med-hospital-visit-2026]
+    expected_terms: [智慧医院, 医保结算]
+  - id: m17-hospital-emergency-contacts
+    query: 校医院 急诊电话 63600120 高新医务所 63601120 医保办 63607801
+    expected_doc_ids: [med-hospital-contacts-2026, med-hospital-visit-2026]
+    expected_terms: [63600120, 63601120, 63607801]
+  - id: m18-mental-health-center
+    query: 预约热线 63606003 63600021 psy@ustc.edu.cn 心理健康
+    expected_doc_ids: [med-mental-health-2026]
+    expected_terms: [63606003, 63600021]
+  - id: m19-faculty-outpatient-subsidy
+    query: 门诊补助 起付标准 300元 600元 5000元 5600元
+    expected_doc_ids: [med-faculty-subsidy-2026]
+    expected_terms: [300, 600, 5000]
+  - id: m19b-faculty-critical-illness
+    query: 重大疾病救助 自费总费用 分段比例 10万元
+    expected_doc_ids: [med-faculty-subsidy-2026]
+    expected_terms: [重大疾病救助, 10万]
+  - id: m20-faculty-social-security-and-fuyiyuan
+    query: 安徽省直医保 三代金融社保卡 中国银行合肥蜀山支行 附属第一医院 职工就诊卡
+    expected_doc_ids: [med-faculty-social-security-2023]
+    expected_terms: [省直医保, 职工就诊卡]
+  - id: m21-faculty-child-subsidy
+    query: 教职工子女医疗补助 16周岁 240元 201-C 63603765
+    expected_doc_ids: [med-faculty-child-subsidy-2026]
+    expected_terms: [16周岁, 240]
+  - id: m22-faculty-checkup-and-report
+    query: 体检报告查询 公共卫生科 321室 tjyyfw.ustc.edu.cn 2周
+    expected_doc_ids: [med-faculty-checkup-2026]
+    expected_terms: [321, tjyyfw]
+  - id: m23-community-medicare-guide
+    query: USTC不完全入学指南 校医院 东区西南角 周边常用大型医院
+    expected_doc_ids: [med-community-guide]
+    expected_terms: [西南角, 不完全入学指南]

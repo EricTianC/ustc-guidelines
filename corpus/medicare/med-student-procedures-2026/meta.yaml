@@ -1,0 +1,28 @@
+doc_id: med-student-procedures-2026
+domain: medicare
+collection: null
+title: 学生医保常用业务办理指南（商保材料规范、参保证明、毕业停保与生育补助）
+authority_level: user_manual
+issuer: 中国科学技术大学医院医保办
+version: '2026'
+effective_from: null
+review_by: null
+status: active
+superseded_by: null
+amends: []
+audience:
+- all
+scope_notes: 汇编学生医保系统现行4篇办事指南：商保报销材料样例规范（id=1049）、2026年度医保缴费证明开具流程（id=21）、毕业生城乡居民暂停参保线上流程（id=1059）与合肥市居民医保生育补助政策（id=1031）。
+source:
+  source_id: src-med-student-procedures-2026
+  source_sha256: 23d98cc8f8e94ab0e03625018b002b11ef4d153661effab8a406e38050c480fc
+  page_range:
+  - 1
+  - 4
+provenance:
+  adapter: markdown
+  enrich: 'off'
+  tier: null
+  ocr_mode: auto
+  parsed_at: '2026-12-21T16:27:57+08:00'
+  verification_level: auto_checked

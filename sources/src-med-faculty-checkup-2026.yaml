@@ -1,0 +1,13 @@
+source_id: src-med-faculty-checkup-2026
+title: 2026年度教职工健康体检、省保健对象体检安排与报告查询指南
+format: md
+sha256: 7e1264b3016c724da5f0061d1f4b7083a8c66c7bb3b2faf1a180cb7764420a9c
+bytes: 5521
+pages: 3
+issuer: 中国科学技术大学人力资源部、校医院
+published_at: '2026-06-08'
+origin_url: https://hr.ustc.edu.cn/cn/indexnews.aspx?infoid=639165165447600005
+preflight:
+  pages: 1
+  selectable_text_pages: 1
+  vector_outlined_suspected: false

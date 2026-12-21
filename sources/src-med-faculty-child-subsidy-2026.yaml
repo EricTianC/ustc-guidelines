@@ -1,0 +1,13 @@
+source_id: src-med-faculty-child-subsidy-2026
+title: 教职工子女医疗补助办理通知与标准（2026年发布）
+format: md
+sha256: 7f43f42ebbcddab3e2a53a8d1990a835c26d4d4bba1ca6e8f9aff7b685069368
+bytes: 2401
+pages: 1
+issuer: 中国科学技术大学人力资源部、校医院、财务处
+published_at: '2026-04-16'
+origin_url: https://hr.ustc.edu.cn/cn/indexnews.aspx?infoid=639120235818280005
+preflight:
+  pages: 1
+  selectable_text_pages: 1
+  vector_outlined_suspected: false

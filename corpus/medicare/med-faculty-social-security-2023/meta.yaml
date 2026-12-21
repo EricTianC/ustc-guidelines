@@ -1,0 +1,28 @@
+doc_id: med-faculty-social-security-2023
+domain: medicare
+collection: null
+title: 教职工医保参保转移接续、三代金融社保卡与附属第一医院就医说明
+authority_level: user_manual
+issuer: 中国科学技术大学人力资源部、附属第一医院
+version: 2023版/现行
+effective_from: null
+review_by: null
+status: active
+superseded_by: null
+amends: []
+audience:
+- all
+scope_notes: 涵盖在编省直医保与非在编合肥市医保口径、医保转移接续、中行蜀山支行办理三代金融社保卡、人资社保咨询电话及附属第一医院教职工就诊卡、急诊绿色通道与省保健对象干部门诊说明。
+source:
+  source_id: src-med-faculty-social-security-2023
+  source_sha256: d52ee454bd8d8ce4facf5a842be1988fc9a6e4a683db15b69862b6bba610a579
+  page_range:
+  - 1
+  - 2
+provenance:
+  adapter: markdown
+  enrich: 'off'
+  tier: null
+  ocr_mode: auto
+  parsed_at: '2026-12-21T16:28:00+08:00'
+  verification_level: auto_checked

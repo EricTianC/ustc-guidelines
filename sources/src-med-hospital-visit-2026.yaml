@@ -1,0 +1,13 @@
+source_id: src-med-hospital-visit-2026
+title: 中国科学技术大学医院（校医院）就医流程、多校区医疗服务点与概况
+format: md
+sha256: 99c97fe9472d5de094272b737f4c73796183d5d5fb7a28ed39eb413f0f4c40ac
+bytes: 2918
+pages: 2
+issuer: 中国科学技术大学医院
+published_at: '2026-12-08'
+origin_url: https://hospital.ustc.edu.cn/2026/0701/c35103a745963/page.htm
+preflight:
+  pages: 1
+  selectable_text_pages: 1
+  vector_outlined_suspected: false

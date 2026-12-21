@@ -1,0 +1,28 @@
+doc_id: med-hospital-visit-2026
+domain: medicare
+collection: null
+title: 中国科学技术大学医院（校医院）就医流程、多校区医疗服务点与概况
+authority_level: user_manual
+issuer: 中国科学技术大学医院
+version: 2026-12
+effective_from: null
+review_by: null
+status: active
+superseded_by: null
+amends: []
+audience:
+- all
+scope_notes: 合并校医院2026年7月1日《校医院就医流程》、2026年12月8日《西区医疗服务点恢复正常门诊服务通知》与《医院介绍》，涵盖智慧医院就诊码绑定一卡通免费挂号、人工窗口先医保结算提醒、东区与高新急诊电话及西区门诊时间。
+source:
+  source_id: src-med-hospital-visit-2026
+  source_sha256: 99c97fe9472d5de094272b737f4c73796183d5d5fb7a28ed39eb413f0f4c40ac
+  page_range:
+  - 1
+  - 2
+provenance:
+  adapter: markdown
+  enrich: 'off'
+  tier: null
+  ocr_mode: auto
+  parsed_at: '2026-12-21T16:27:58+08:00'
+  verification_level: auto_checked

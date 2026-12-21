@@ -1,0 +1,28 @@
+doc_id: med-student-handbook-2026
+domain: medicare
+collection: null
+title: 2026学年中国科学技术大学大学生医保手册
+authority_level: school_policy
+issuer: 中国科学技术大学医院（校医院医保办）
+version: 2026-07
+effective_from: null
+review_by: null
+status: active
+superseded_by: null
+amends: []
+audience:
+- all
+scope_notes: 2026学年参保登记、2027年1月1日-12月31日结算年度合肥市城乡居民（大学生）基本医疗保险手册；含住院起付线减半与报销比例、83种门诊慢特病限额表、大病保险、生育定额补助、30项除外范围、13家周边定点医疗机构及学生医保系统使用说明。
+source:
+  source_id: src-med-student-handbook-2026
+  source_sha256: fcd805add345ebb421207e0a2756637f3f6488ba1b62756204d7789d46be00c2
+  page_range:
+  - 1
+  - 8
+provenance:
+  adapter: markdown
+  enrich: 'off'
+  tier: null
+  ocr_mode: auto
+  parsed_at: '2026-12-21T16:29:23+08:00'
+  verification_level: auto_checked

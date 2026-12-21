@@ -1,0 +1,13 @@
+source_id: src-community-medicare-guide
+title: 《USTC不完全入学指南》医院与健康篇及校内就医社区参考（非官方）
+format: md
+sha256: 6ca30c6849a88dd7692c57eb2a15518298ac34e509adf3e79837c2d0374f8efe
+bytes: 2510
+pages: 1
+issuer: USTCGUIDE编辑部（非官方学生社区，CC 4.0 BY-NC-SA）
+published_at: '2024-06-24'
+origin_url: https://ustcguide.gitbook.io/admission/sports-health-entertainment/yi-yuan-yu-jian-kang
+preflight:
+  pages: 1
+  selectable_text_pages: 1
+  vector_outlined_suspected: false

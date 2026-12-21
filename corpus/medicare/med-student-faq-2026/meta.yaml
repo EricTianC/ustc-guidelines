@@ -1,0 +1,28 @@
+doc_id: med-student-faq-2026
+domain: medicare
+collection: null
+title: 学生医保与商保常见报销问题问答及医保办高频答疑（2025–2026）
+authority_level: dept_notice
+issuer: 中国科学技术大学医院医保办
+version: 2026-12
+effective_from: null
+review_by: null
+status: active
+superseded_by: null
+amends: []
+audience:
+- all
+scope_notes: 汇总学生医保系统《常见报销问题问答》（id=1054）及2025–2026年12月医保办置顶与高频官方答复（已去除个人隐私），涵盖急诊免转诊、理疗、狂犬/乙肝/九价疫苗、拔智齿/洗牙/补牙、恶性肿瘤门特、既往病史界定及学年商保衔接。
+source:
+  source_id: src-med-student-faq-2026
+  source_sha256: 64906489dd882396f7de288bd99e162c0ef75f6153f4bd34dcafc5694a75d39a
+  page_range:
+  - 1
+  - 2
+provenance:
+  adapter: markdown
+  enrich: 'off'
+  tier: null
+  ocr_mode: auto
+  parsed_at: '2026-12-21T16:27:58+08:00'
+  verification_level: auto_checked

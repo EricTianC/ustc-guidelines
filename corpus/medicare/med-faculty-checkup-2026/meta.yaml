@@ -1,0 +1,28 @@
+doc_id: med-faculty-checkup-2026
+domain: medicare
+collection: null
+title: 2026年度教职工健康体检、省保健对象体检安排与报告查询指南
+authority_level: dept_notice
+issuer: 中国科学技术大学人力资源部、校医院
+version: 2026-06
+effective_from: null
+review_by: null
+status: active
+superseded_by: null
+amends: []
+audience:
+- all
+scope_notes: 涵盖2026年度东区校医院教职工健康体检（全员预约制、检查项目、注意事项、20步体检流程及报告查询入口tjyyfw.ustc.edu.cn）与附一院省保健对象/正高人员体检安排；具体开放时段每年以当年通知为准。
+source:
+  source_id: src-med-faculty-checkup-2026
+  source_sha256: 7e1264b3016c724da5f0061d1f4b7083a8c66c7bb3b2faf1a180cb7764420a9c
+  page_range:
+  - 1
+  - 3
+provenance:
+  adapter: markdown
+  enrich: 'off'
+  tier: null
+  ocr_mode: auto
+  parsed_at: '2026-12-21T16:28:01+08:00'
+  verification_level: auto_checked

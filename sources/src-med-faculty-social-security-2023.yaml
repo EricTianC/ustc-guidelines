@@ -1,0 +1,13 @@
+source_id: src-med-faculty-social-security-2023
+title: 教职工医保参保转移接续、三代金融社保卡与附属第一医院就医说明
+format: md
+sha256: d52ee454bd8d8ce4facf5a842be1988fc9a6e4a683db15b69862b6bba610a579
+bytes: 5249
+pages: 2
+issuer: 中国科学技术大学人力资源部、附属第一医院
+published_at: '2023-05-01'
+origin_url: https://hr.ustc.edu.cn/cn/indexinfo.aspx?infoid=638206067765183137
+preflight:
+  pages: 1
+  selectable_text_pages: 1
+  vector_outlined_suspected: false

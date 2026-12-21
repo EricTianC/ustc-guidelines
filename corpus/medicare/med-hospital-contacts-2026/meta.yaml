@@ -1,0 +1,28 @@
+doc_id: med-hospital-contacts-2026
+domain: medicare
+collection: null
+title: 中国科学技术大学医院（校医院）急诊、医保办与各科室联系电话
+authority_level: directory
+issuer: 中国科学技术大学医院
+version: 2026-12
+effective_from: null
+review_by: null
+status: active
+superseded_by: null
+amends: []
+audience:
+- all
+scope_notes: 校医院官网“联系我们”现行公布的东区本部及高新医务所急诊电话、医保办、院办、公共卫生科及各临床医技科室官方办公电话与医院地址。
+source:
+  source_id: src-med-hospital-contacts-2026
+  source_sha256: 1a3e430c5712e61f2de83463540bebd220610c7e7142c7ff5eee076ca545bcb4
+  page_range:
+  - 1
+  - 1
+provenance:
+  adapter: markdown
+  enrich: 'off'
+  tier: null
+  ocr_mode: auto
+  parsed_at: '2026-12-21T16:27:59+08:00'
+  verification_level: auto_checked

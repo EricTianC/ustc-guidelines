@@ -1,0 +1,13 @@
+source_id: src-med-yidi-hospitalization-2025
+title: 大学生异地住院备案及报销流程（2025.9.1版）
+format: md
+sha256: f5a9ed5d757f15a6cd03a23c768aa866f28b0790ad192c66115c01039aac0b52
+bytes: 2755
+pages: 2
+issuer: 中国科学技术大学医院医保办
+published_at: '2025-12-23'
+origin_url: https://xsybxt.ustc.edu.cn/S_Article.aspx?id=7
+preflight:
+  pages: 1
+  selectable_text_pages: 1
+  vector_outlined_suspected: false

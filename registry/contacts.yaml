@@ -422,3 +422,108 @@ contacts:
     email: jiayuelll@ustc.edu.cn
     location: 中区能源楼一层办公室
     source: acad-contacts-secretaries-2026#p1
+  # ---- Hospital & Medicare (medicare, verified 2026 official sources) ----
+  - id: med-emergency-east
+    domain: medicare
+    org: 中国科学技术大学医院（东区本部）
+    name: 东区校医院急诊
+    phone: 0551-63600120
+    location: 东校区西南角（合肥市包河区金寨路96号 / 太湖路与金寨路交口东100米）
+    notes: 东校区校医院急诊热线；普通门诊挂号需先持一卡通至人工窗口绑定就诊码
+    source: med-hospital-contacts-2026#p1
+  - id: med-emergency-gaoxin
+    domain: medicare
+    org: 中国科学技术大学医院（高新校区医务所）
+    name: 高新医务所急诊
+    phone: 0551-63601120
+    location: 高新校区医务所
+    notes: 高新校区医疗服务与急诊热线
+    source: med-hospital-contacts-2026#p1
+  - id: med-insurance-office
+    domain: medicare
+    org: 中国科学技术大学医院医保办
+    name: 校医院医保办（学生医保/异地报销/教职工医药政策）
+    phone: 0551-63607801
+    location: 东区校医院三楼325室
+    notes: 学生医保系统 https://xsybxt.ustc.edu.cn/Index ；异地住院垫付零星报销材料受理
+    source: med-hospital-visit-2026#p1
+  - id: med-hospital-admin
+    domain: medicare
+    org: 中国科学技术大学医院院办公室
+    name: 校医院院办（体检电话/现场预约与综合咨询）
+    phone: 0551-63602739
+    location: 东区校医院主楼三楼312室
+    notes: 工作时间受理预约与咨询
+    source: med-faculty-checkup-2026#p1
+  - id: med-hospital-public-health
+    domain: medicare
+    org: 中国科学技术大学医院公共卫生科
+    name: 公共卫生科（体检收单/弃检登记/预防保健）
+    phone: 0551-63602738 / 0551-63603163
+    location: 东区校医院主楼三楼321室
+    notes: 体检报告查询 https://tjyyfw.ustc.edu.cn/cbg/Login/Index?YYBH=2107
+    source: med-hospital-contacts-2026#p1
+  - id: med-hospital-clinical
+    domain: medicare
+    org: 中国科学技术大学医院临床医技科室
+    name: 校医院各临床科室（内/外/口腔/眼/妇/皮/耳鼻喉）
+    phone: 0551-63602731(内) / 0551-63607489(外) / 0551-63602740(口腔) / 0551-63601295(眼科)
+    location: 东区校医院主楼及师生门诊楼（西区医疗服务点工作日8:00-11:45、14:00-17:30）
+    notes: 理疗63607219、耳鼻喉63600603、皮肤63603856、妇科63607005、检验63602734、放射63607053、B超63607469、药械63602735
+    source: med-hospital-contacts-2026#p1
+  - id: med-student-shangbao-pingan
+    domain: medicare
+    org: 中国平安财产保险股份有限公司合肥中心支公司
+    name: 学生商业保险理赔咨询
+    phone: 0551-68841965 / 95511
+    location: 东、西、高新校区校医院一楼（每周六9:30-12:00、15:00-17:00，寒暑假及节假日除外）
+    notes: 线上通过“平安好生活”App非车险理赔办理
+    source: med-student-faq-2026#p1
+  - id: med-mental-health-center
+    domain: medicare
+    org: 中国科学技术大学心理健康教育与咨询中心
+    name: 心理健康咨询预约热线（微笑在线）
+    phone: 0551-63606003（中校区） / 0551-63600021（高新园区）
+    email: psy@ustc.edu.cn
+    location: 中校区1号学生公寓西副楼三层 / 高新园区师生活动中心三层
+    notes: 周一至周五8:00-12:00、14:00-21:00；免费面谈预约及网上咨询 https://smile.ustc.edu.cn
+    source: med-mental-health-2026#p1
+  - id: med-hr-faculty-subsidy
+    domain: medicare
+    org: 人力资源部社保与教职工医疗补助
+    name: 社保与教职工医疗补助业务岗（A/B岗及一号通办）
+    phone: 0551-63607696 / 0551-63603600 / 0551-63602548
+    email: rlzyb@ustc.edu.cn
+    location: 东区老图书馆201A室 / 209室
+    notes: 教职工医疗补助政策、省直/合肥市医保参保与转移接续咨询
+    source: med-faculty-social-security-2023#p1
+  - id: med-union-critical-illness
+    domain: medicare
+    org: 校工会
+    name: 教职工重大疾病互助基金救助政策咨询
+    phone: 0551-63602579
+    notes: 重大疾病互助基金参保与自费超1万元分段救助政策咨询
+    source: med-faculty-subsidy-2026#p1
+  - id: med-finance-medical-calc
+    domain: medicare
+    org: 财务处
+    name: 教职工医疗补助费用核算统计咨询
+    phone: 0551-63607687
+    notes: 教职工年度医疗补助核算与发放统计咨询
+    source: med-faculty-subsidy-2026#p1
+  - id: med-hr-child-subsidy
+    domain: medicare
+    org: 人力资源部
+    name: 教职工子女医疗补助受理窗口
+    phone: 0551-63603765 / 0551-63602227
+    location: 东区老图书馆201-C室
+    notes: 每年春季集中受理上一年度教职工子女医疗补助材料
+    source: med-faculty-child-subsidy-2026#p1
+  - id: med-fuyiyuan-faculty
+    domain: medicare
+    org: 中国科大附属第一医院（安徽省立医院）
+    name: 教职工就医导诊与干部保健办
+    phone: 0551-62283160(总院) / 0551-62284063(南区) / 0551-65327666(西区)
+    location: 合肥市庐阳区庐江路17号（总院） / 蜀山区天鹅湖路1号（南区）
+    notes: 总院干部保健办62283945、干部门诊62283501、预防保健科62283452、健康管理中心62283427
+    source: med-faculty-social-security-2023#p2

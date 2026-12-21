@@ -1,0 +1,13 @@
+source_id: src-med-hospital-contacts-2026
+title: 中国科学技术大学医院（校医院）急诊、医保办与各科室联系电话
+format: md
+sha256: 1a3e430c5712e61f2de83463540bebd220610c7e7142c7ff5eee076ca545bcb4
+bytes: 1496
+pages: 1
+issuer: 中国科学技术大学医院
+published_at: '2026-12-21'
+origin_url: https://hospital.ustc.edu.cn/lxwm/list.htm
+preflight:
+  pages: 1
+  selectable_text_pages: 1
+  vector_outlined_suspected: false

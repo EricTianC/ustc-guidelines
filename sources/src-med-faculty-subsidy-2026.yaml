@@ -1,0 +1,13 @@
+source_id: src-med-faculty-subsidy-2026
+title: 2026年度教职工医疗补助和重大疾病救助工作通知及补助标准简介
+format: md
+sha256: d117c57f19bd865fc4a4bfbe52019410ddc86b1e3703d24f439db47c143067cd
+bytes: 5539
+pages: 2
+issuer: 中国科学技术大学人力资源部、工会、校医院、财务处
+published_at: '2026-09-07'
+origin_url: https://hr.ustc.edu.cn/cn/indexnews.aspx?infoid=639244812295537015
+preflight:
+  pages: 1
+  selectable_text_pages: 1
+  vector_outlined_suspected: false

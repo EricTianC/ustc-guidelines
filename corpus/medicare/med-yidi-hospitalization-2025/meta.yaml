@@ -1,0 +1,28 @@
+doc_id: med-yidi-hospitalization-2025
+domain: medicare
+collection: null
+title: 大学生异地住院备案及报销流程（2025.9.1版）
+authority_level: user_manual
+issuer: 中国科学技术大学医院医保办
+version: 2025.9.1版
+effective_from: '2025-09-01'
+review_by: null
+status: active
+superseded_by: null
+amends: []
+audience:
+- all
+scope_notes: 学生医保系统置顶现行异地住院办理流程：方式一安徽医保公共服务小程序自动审核直接结算；方式二垫付后6个月内交东区校医院三楼医保办零星报销（含6项材料、5家银行要求及2025.12.23版转诊转院/异地就医备案单字段）。
+source:
+  source_id: src-med-yidi-hospitalization-2025
+  source_sha256: f5a9ed5d757f15a6cd03a23c768aa866f28b0790ad192c66115c01039aac0b52
+  page_range:
+  - 1
+  - 2
+provenance:
+  adapter: markdown
+  enrich: 'off'
+  tier: null
+  ocr_mode: auto
+  parsed_at: '2026-12-21T16:27:57+08:00'
+  verification_level: auto_checked

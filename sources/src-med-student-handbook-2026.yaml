@@ -1,0 +1,13 @@
+source_id: src-med-student-handbook-2026
+title: 2026学年中国科学技术大学大学生医保手册
+format: md
+sha256: fcd805add345ebb421207e0a2756637f3f6488ba1b62756204d7789d46be00c2
+bytes: 22956
+pages: 8
+issuer: 中国科学技术大学医院（校医院医保办）
+published_at: '2026-07-31'
+origin_url: https://xsybxt.ustc.edu.cn/S_Article.aspx?id=1060
+preflight:
+  pages: 1
+  selectable_text_pages: 1
+  vector_outlined_suspected: false

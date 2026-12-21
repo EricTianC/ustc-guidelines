@@ -1,0 +1,28 @@
+doc_id: med-community-guide
+domain: medicare
+collection: null
+title: 《USTC不完全入学指南》医院与健康篇及校内就医社区参考（非官方）
+authority_level: community_guide
+issuer: USTCGUIDE编辑部（非官方学生社区，CC 4.0 BY-NC-SA）
+version: community-2024
+effective_from: null
+review_by: null
+status: active
+superseded_by: null
+amends: []
+audience:
+- all
+scope_notes: 非官方学生社区校园方位与生活就医参考（约2024年更新），含校医院东区西南角位置、周边三甲医院、心理中心入口提示及官方入口导航；不可替代校医院或医保部门现行政策。
+source:
+  source_id: src-community-medicare-guide
+  source_sha256: 6ca30c6849a88dd7692c57eb2a15518298ac34e509adf3e79837c2d0374f8efe
+  page_range:
+  - 1
+  - 1
+provenance:
+  adapter: markdown
+  enrich: 'off'
+  tier: null
+  ocr_mode: auto
+  parsed_at: '2026-12-21T16:28:01+08:00'
+  verification_level: auto_checked

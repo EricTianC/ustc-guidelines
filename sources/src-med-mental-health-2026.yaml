@@ -1,0 +1,13 @@
+source_id: src-med-mental-health-2026
+title: 中国科学技术大学心理健康教育与咨询中心（微笑在线）服务与预约指南
+format: md
+sha256: 63d0d86960debc4df40abec1b3a1f7201dfda79466cda494d7214a37f7ba7094
+bytes: 1150
+pages: 1
+issuer: 中国科学技术大学心理健康教育与咨询中心
+published_at: '2026-12-21'
+origin_url: https://smile.ustc.edu.cn/index/lists/010
+preflight:
+  pages: 1
+  selectable_text_pages: 1
+  vector_outlined_suspected: false
