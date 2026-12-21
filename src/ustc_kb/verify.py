@@ -8,6 +8,7 @@ from pathlib import Path
 from typing import Any
 
 from ustc_kb import EXIT_MISSING_DEP, EXIT_OK, EXIT_POLICY_REDLINE, EXIT_VALIDATION
+from ustc_kb.catalog import render_catalog_markdown
 from ustc_kb.store import (
     PAGE_ANCHOR_RE,
     blob_path_for,
@@ -197,6 +198,18 @@ def verify_repository(
                     rel,
                     f"Tracked image exceeds {MAX_TRACKED_IMAGE_BYTES // 1024} KB limit ({fp.stat().st_size} bytes).",
                 )
+
+    # 7. Root INDEX.md zero-dependency catalog drift check (when present)
+    catalog_path = root / "INDEX.md"
+    if catalog_path.exists():
+        expected_catalog = render_catalog_markdown(root)
+        actual_catalog = catalog_path.read_text(encoding="utf-8")
+        if actual_catalog != expected_catalog:
+            err(
+                "catalog_drift",
+                "INDEX.md",
+                "INDEX.md is out of sync with corpus/guides/registry. Run `ustc-kb catalog build`.",
+            )
 
     corpus_hash = compute_corpus_hash(root)
     if errors:

@@ -380,6 +380,20 @@ def build_parser() -> argparse.ArgumentParser:
     sub_idx = sp_idx.add_subparsers(dest="index_cmd", required=True)
     sub_idx.add_parser("rebuild", help="Rebuild .cache/index.sqlite from corpus/ and guides/.")
 
+    sp_cat = sub.add_parser("catalog", help="Manage zero-dependency pure-Markdown catalog (INDEX.md).")
+    sub_cat = sp_cat.add_subparsers(dest="catalog_cmd", required=True)
+    sp_cb = sub_cat.add_parser("build", help="Generate or refresh root INDEX.md from corpus/, guides/, and registry/.")
+    sp_cb.add_argument("--out", default=None, help="Optional custom output path (defaults to <repo>/INDEX.md).")
+
+    sp_exp = sub.add_parser("export-md", help="Export zero-dependency self-contained Markdown bundles per domain.")
+    sp_exp.add_argument("--out", required=True, help="Output directory for exported Markdown bundles.")
+    sp_exp.add_argument("--domain", default=None, help="Export only a single domain.")
+    sp_exp.add_argument("--single-file", action="store_true", help="Merge all exported domains into one Markdown file.")
+    sp_exp.add_argument("--include-superseded", action="store_true", help="Include superseded historical documents.")
+    sp_exp.add_argument("--no-community", action="store_true", help="Exclude unofficial community_guide documents.")
+    sp_exp.add_argument("--no-guides", action="store_true", help="Exclude derived guides/ quick-ref summaries.")
+    sp_exp.add_argument("--no-contacts", action="store_true", help="Exclude official contacts tables.")
+
     sp = sub.add_parser("check-qa", help="Run deterministic golden QA retrieval regression suites.")
     sp.add_argument("--suite", default=None)
     sp.add_argument("--top-k", type=int, default=5)
@@ -560,6 +574,25 @@ def main(argv: list[str] | None = None) -> int:
             payload, code = verify_repository(root, strict_blobs=args.strict_blobs, fail_on_stale=args.fail_on_stale)
         elif cmd == "index" and args.index_cmd == "rebuild":
             payload = {"ok": True, **rebuild_index(root)}
+            code = EXIT_OK
+        elif cmd == "catalog" and args.catalog_cmd == "build":
+            from ustc_kb.catalog import write_catalog
+
+            payload = write_catalog(root, output=Path(args.out) if args.out else None)
+            code = EXIT_OK
+        elif cmd == "export-md":
+            from ustc_kb.catalog import export_markdown_bundles
+
+            payload = export_markdown_bundles(
+                root,
+                Path(args.out),
+                domain=args.domain,
+                include_superseded=args.include_superseded,
+                include_community=not args.no_community,
+                include_guides=not args.no_guides,
+                include_contacts=not args.no_contacts,
+                single_file=args.single_file,
+            )
             code = EXIT_OK
         elif cmd == "check-qa":
             from ustc_kb.qa_check import run_qa_check

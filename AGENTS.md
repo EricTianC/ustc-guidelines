@@ -26,6 +26,8 @@ From the checkout, use `uv run --locked ustc-kb`. From elsewhere, use
 - `ustc-kb cite "<doc_id>#p<page>" [--json]` — Resolve exact citation anchor
 - `ustc-kb render <doc_id> --pages <N> --out <dir> [--json]` — Render original PDF page PNG
 - `ustc-kb contacts [--domain <d>] [--keyword <q>] [--json]` — Official USTC contacts
+- `ustc-kb catalog build [--out INDEX.md] [--json]` — Regenerate deterministic zero-dep `INDEX.md` catalog (checked by `verify`)
+- `ustc-kb export-md --out <dir> [--domain <d>] [--single-file] [--json]` — Export self-contained pure-Markdown bundles for NotebookLM / Obsidian / web AI
 
 ## Maintenance / Ingestion Workflow
 

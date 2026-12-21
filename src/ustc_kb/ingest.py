@@ -774,6 +774,10 @@ def promote_staging(
         (doc_dir / "page_map.json").write_text(json.dumps(page_map, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         written_docs.append(doc_id)
 
+    from ustc_kb.catalog import write_catalog
+
+    if (root / "INDEX.md").exists():
+        write_catalog(root)
     index_info = rebuild_index(root)
     verify_report, exit_code = verify_repository(root)
     return (
@@ -832,6 +836,10 @@ def supersede_document(
     new_meta["superseded_by"] = new_doc_id
     (old_doc.path / "meta.yaml").write_text(dump_yaml(new_meta), encoding="utf-8")
 
+    from ustc_kb.catalog import write_catalog
+
+    if (root / "INDEX.md").exists():
+        write_catalog(root)
     index_info = rebuild_index(root)
     verify_report, exit_code = verify_repository(root)
     return (

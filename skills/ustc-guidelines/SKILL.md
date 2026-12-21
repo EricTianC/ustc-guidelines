@@ -13,13 +13,14 @@ description: >-
 
 # USTC Guidelines (`ustc-kb`)
 
-Use the `ustc-kb` CLI to look up primary USTC policy documents. **Never answer
-USTC policy questions from memory alone** when this facility can verify them.
+Verify USTC campus policy questions against primary documents in this repository.
+**Never answer USTC policy questions from memory alone** when this repository can verify them.
 
-Run `uv run --locked ustc-kb` in the checkout. From another directory, set
-`USTC_KB_ROOT` to the checkout and run `uv run --directory "$USTC_KB_ROOT" --locked ustc-kb`.
+Choose the lookup path based on available tools:
+- **Preferred (CLI mode, when `uv` is available)**: Run `uv run --locked ustc-kb` in the checkout (or from another directory: `uv run --directory "$USTC_KB_ROOT" --locked ustc-kb`). Provides CJK FTS5 search, automatic superseded/staleness redlines, and PDF page rendering.
+- **Zero-dependency pure-Markdown fallback (no `uv`, no Python, or file-read-only environment)**: Follow the **Zero-Dependency Fallback Workflow** below using [INDEX.md](../../INDEX.md), `guides/`, `corpus/`, and `registry/contacts.yaml` directly.
 
-## Lookup Workflow
+## Lookup Workflow (CLI Mode)
 
 1. **Orient first**: `ustc-kb digest --json` (check covered domains, doc counts, and staleness warnings).
    - Browse docs in a domain: `ustc-kb list --domain <domain> [--audience <a>]`
@@ -36,6 +37,18 @@ Run `uv run --locked ustc-kb` in the checkout. From another directory, set
      `uv run --locked --extra ingest ustc-kb render <doc_id> --pages <N> --out .cache/render --json`
    - If exit code is `4` (local PDF blob absent), explicitly inform the user that visual verification of the original scan was unavailable.
 
+## Zero-Dependency Fallback Workflow (Pure Markdown, No `uv`/Python)
+
+Use this workflow whenever `uv`/Python is unavailable or running shell commands is not possible:
+
+1. **Read `INDEX.md` first**: Open repository-root `INDEX.md` to identify the domain, `guides/` quick-ref path, and `active` `doc_id`s. **Never cite any document in the bottom `superseded` table as current policy.**
+2. **Locate candidate clauses**:
+   - Read the domain's `guides/<domain>/*-quick-ref.md` to locate relevant rules and `[cite:<doc_id>#p<N>]` anchors, and/or search with file grep (`rg`/`grep`) scoped to `active` `corpus/<domain>/<doc_id>/sections/` directories (skipping `superseded` directories listed in `INDEX.md`).
+3. **Verify primary text and metadata**:
+   - Open `corpus/<domain>/<doc_id>/meta.yaml` to verify `status: active`, `authority_level`, `effective_from`, `review_by` (flag as potentially stale if today > `review_by`), and `audience`.
+   - Open the matching `sections/*.md` file (check `page_map.json` or `toc.json` first for long docs) and locate the exact `<!-- page:N -->` anchor before answering.
+4. **Escalation on gaps**: If no active primary clause exists, read `registry/contacts.yaml` filtered by `domain` to provide official USTC contacts.
+
 ## Evidence & Escalation Rules
 
 - **Mandatory citations**: Every policy claim MUST cite `《文档标题》(doc_id, 版本/生效日期, p.<页码>)`.
@@ -43,5 +56,4 @@ Run `uv run --locked ustc-kb` in the checkout. From another directory, set
 - **Audience & scope**: Always check `audience` and `scope_notes` (e.g., 本科生 vs 研究生、普通学生 vs 负责人); ask the user if their role or cohort is unclear.
 - **Missing or superseded policy (0 active hits / Exit Code `3`)**:
   - `active_hits == 0` (exit `0`, domain empty or no match) or Exit Code `3` (only superseded policies matched) means no current rule is verified in this facility.
-  - **Do NOT extrapolate or fabricate.** Explicitly state the gap/staleness and look up official contacts via:
-    `ustc-kb contacts --domain <domain> [--keyword <college_or_dept>]`
+  - **Do NOT extrapolate or fabricate.** Explicitly state the gap/staleness and look up official contacts via `ustc-kb contacts --domain <domain> [--keyword <college_or_dept>]` (or `registry/contacts.yaml` in pure-Markdown mode).

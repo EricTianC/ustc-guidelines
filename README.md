@@ -6,10 +6,10 @@
 
 ## 一句话使用模板
 
-发给你的 AI 助手（Claude Code / Codex / Cursor / Antigravity 等），替换末尾问题即问即用：
+发给你的 AI 助手（Claude Code / Codex / Cursor / Antigravity 等），替换末尾问题即问即用（支持 `uv` CLI 检索与零依赖纯文本回退）：
 
 ```text
-克隆或更新 https://github.com/EricTianC/ustc-guidelines，按 skills/ustc-guidelines/SKILL.md 用 ustc-kb 查：【你的问题】
+克隆或更新 https://github.com/EricTianC/ustc-guidelines，按 skills/ustc-guidelines/SKILL.md 查：【你的问题】
 ```
 
 ## 当前覆盖范围（2026 骨架版）
@@ -23,6 +23,21 @@
 | `finance`（财务报销） | 分类已定义，待补充 | 0 | — |
 
 全库当前共收录 **85 份信源、139 份文档（118 份 active / 21 份 superseded）、5 份速查指南、94 条官方工作联系方式**，并配有 134 条跨领域 Golden QA 检索回归样例。
+
+## 零依赖纯文本使用与知识包导出
+
+如果不安装 Python / `uv`（或在网页版 AI、NotebookLM、Obsidian、无终端受限沙箱中使用），仓库本身即可作为纯文本知识库直接阅读与检索：
+
+- **直接浏览 / 零依赖 Agent 检索**：从根目录 [INDEX.md](INDEX.md) 起步（由 `ustc-kb catalog build` 自动生成并由 `verify` 校验防漂移，明确隔离现行 `active` 文档、`community_guide` 与禁止引用的 `superseded` 旧版清单），配合 `guides/` 速查、`corpus/` 中的 `<!-- page:N -->` 页码锚点与 [registry/contacts.yaml](registry/contacts.yaml) 即可零依赖查证。
+- **一键导出纯 Markdown 知识包**（适合直接拖入 NotebookLM、ChatGPT Projects、Obsidian 等工具，默认剔除 `superseded` 旧版并将页码转为可见 `[p.N]`）：
+
+```sh
+# 按领域导出独立纯文本包（输出到被 Git 忽略的 dist/md-bundles/）
+uv run --locked ustc-kb export-md --out dist/md-bundles
+
+# 或合并为单个全量纯 Markdown 文件（约 1.4 MB）
+uv run --locked ustc-kb export-md --out dist/md-bundles --single-file
+```
 
 ## 在本机查询
 

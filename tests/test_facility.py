@@ -651,4 +651,130 @@ def test_compiler_keeps_chapter_level_toc_for_chinese_regulations() -> None:
     assert titles == ["第一章 总则", "第二章 学籍管理", "附件1：审批流程图"]
 
 
+def test_catalog_build_verify_drift_and_auto_refresh(tmp_kb: Path, tmp_path: Path) -> None:
+    md1 = tmp_path / "rule_v1.md"
+    md1.write_text("# 住宿规定（2025版）\n\n<!-- page:1 -->\n2025旧条款。\n", encoding="utf-8")
+    md2 = tmp_path / "rule_v2.md"
+    md2.write_text("# 住宿规定（2026版）\n\n<!-- page:1 -->\n2026新条款。\n", encoding="utf-8")
+
+    code, ing1 = _run_cli(tmp_kb, "ingest", str(md1), "--source-id", "src-dorm-2025", "--domain", "campus", "--title", "住宿规定2025")
+    assert code == EXIT_OK
+    code, _ = _run_cli(tmp_kb, "promote", ing1["job_id"])
+    assert code == EXIT_OK
+
+    # Build root INDEX.md and verify passes cleanly
+    code, cat = _run_cli(tmp_kb, "catalog", "build")
+    assert code == EXIT_OK
+    assert cat["active_documents"] == 1
+    index_path = tmp_kb / "INDEX.md"
+    assert index_path.exists()
+    text = index_path.read_text(encoding="utf-8")
+    assert "`dorm-2025`" in text
+    assert "corpus/campus/dorm-2025/" in text
+
+    code, vrep = _run_cli(tmp_kb, "verify")
+    assert code == EXIT_OK
+
+    # Tampering with INDEX.md causes catalog_drift validation failure (Exit Code 2)
+    index_path.write_text(text + "\nmanual drift\n", encoding="utf-8")
+    code, vrep_drift = _run_cli(tmp_kb, "verify")
+    assert code == EXIT_VALIDATION
+    assert any(e["check"] == "catalog_drift" for e in vrep_drift["errors"])
+
+    # Promoting and superseding auto-refreshes INDEX.md and clears drift
+    code, ing2 = _run_cli(tmp_kb, "ingest", str(md2), "--source-id", "src-dorm-2026", "--domain", "campus", "--title", "住宿规定2026")
+    assert code == EXIT_OK
+    code, _ = _run_cli(tmp_kb, "promote", ing2["job_id"])
+    assert code == EXIT_OK
+    code, _ = _run_cli(tmp_kb, "supersede", "dorm-2025", "--by", "dorm-2026")
+    assert code == EXIT_OK
+
+    code, vrep_after = _run_cli(tmp_kb, "verify")
+    assert code == EXIT_OK
+    updated = index_path.read_text(encoding="utf-8")
+    assert "## 已替代旧版清单" in updated
+    assert "`dorm-2025`" in updated.split("## 已替代旧版清单")[1]
+    assert "`dorm-2026`" in updated.split("## 现行文档目录")[1].split("## 已替代旧版清单")[0]
+
+
+def test_export_md_bundles_and_single_file_safety(tmp_kb: Path, tmp_path: Path) -> None:
+    _seed_doc(
+        tmp_kb,
+        source_id="src-med-off",
+        sha256="1" * 64,
+        total_pages=2,
+        doc_id="med-official-2026",
+        domain="medicare",
+        title="校医院报销办法",
+        page_range=[1, 2],
+        sections=[("001-body", "正文", "<!-- page:1 -->\n# 报销细则\n起付线 200 元。\n\n<!-- page:2 -->\n报销比例 90%。\n")],
+    )
+    _seed_doc(
+        tmp_kb,
+        source_id="src-med-comm",
+        sha256="2" * 64,
+        total_pages=1,
+        doc_id="med-comm-tips",
+        domain="medicare",
+        title="就医攻略（社区）",
+        page_range=[1, 1],
+        sections=[("001-tips", "攻略", "<!-- page:1 -->\n社区就医路线参考。\n")],
+    )
+    comm_meta = tmp_kb / "corpus" / "medicare" / "med-comm-tips" / "meta.yaml"
+    comm_meta.write_text(
+        comm_meta.read_text(encoding="utf-8").replace("authority_level: school_policy", "authority_level: community_guide"),
+        encoding="utf-8",
+    )
+    _seed_doc(
+        tmp_kb,
+        source_id="src-med-old",
+        sha256="3" * 64,
+        total_pages=1,
+        doc_id="med-old-2022",
+        domain="medicare",
+        title="已废止旧医保办法",
+        page_range=[1, 1],
+        sections=[("001-old", "旧版", "<!-- page:1 -->\n旧版废止条款。\n")],
+        status="superseded",
+        superseded_by="med-official-2026",
+    )
+    (tmp_kb / "guides" / "medicare").mkdir(parents=True)
+    (tmp_kb / "guides" / "medicare" / "med-quick.md").write_text(
+        "---\nguide_id: med-quick\ndomain: medicare\ntitle: 医保速查\ndepends_on: [med-official-2026]\n---\n# 速查\n见 [cite:med-official-2026#p1]。\n",
+        encoding="utf-8",
+    )
+
+    # Guardrail: refuse exporting into tracked corpus/ directory
+    code, err = _run_cli(tmp_kb, "export-md", "--out", str(tmp_kb / "corpus" / "leak"))
+    assert code == EXIT_VALIDATION
+    assert err["code"] == "INVALID_EXPORT_DIR"
+
+    # Per-domain export: excludes superseded by default, shows visible [p.N], separates community_guide, includes guide & contacts
+    out_dir = tmp_path / "md_bundles"
+    code, exp = _run_cli(tmp_kb, "export-md", "--out", str(out_dir))
+    assert code == EXIT_OK
+    names = {f["name"] for f in exp["files"]}
+    assert "INDEX.md" in names
+    assert "ustc-medicare.md" in names
+    bundle_text = (out_dir / "ustc-medicare.md").read_text(encoding="utf-8")
+    assert "**[p.1]**" in bundle_text and "**[p.2]**" in bundle_text
+    assert "<!-- page:" not in bundle_text
+    assert "#### 报销细则" in bundle_text
+    assert "校医院医保办" in bundle_text
+    assert "医保速查" in bundle_text
+    assert "非官方社区参考" in bundle_text and "med-comm-tips" in bundle_text
+    assert "旧版废止条款" not in bundle_text
+
+    # Single-file export with --no-community
+    single_dir = tmp_path / "single_out"
+    code, sexp = _run_cli(tmp_kb, "export-md", "--out", str(single_dir), "--single-file", "--no-community")
+    assert code == EXIT_OK
+    assert sexp["files_count"] == 1
+    single_text = (single_dir / "ustc-guidelines-all.md").read_text(encoding="utf-8")
+    assert "med-official-2026" in single_text
+    assert "med-comm-tips" not in single_text
+    assert "旧版废止条款" not in single_text
+
+
+
 
