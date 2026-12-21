@@ -145,6 +145,8 @@ def _is_major_section_break(el: Element, *, chapter_only: bool = False) -> tuple
         return False, ""
     if MAJOR_SECTION_RE.match(raw):
         return True, raw
+    if el.type == "title" and re.match(r"^(?:0[1-9]|[1-2]\d)\s+[\u4e00-\u9fff][^\n]{1,30}$", raw):
+        return True, raw
     return False, ""
 
 
