@@ -1,0 +1,17 @@
+source_id: src-acad-grad-classified-thesis-2021
+title: 中国科学技术大学研究生涉密学位论文管理办法（研字〔2021〕36号）
+format: pdf
+sha256: 58150f13b0c7e49a049acda8feb03cc9a8dfb2337bbaccd7677462fa78789abc
+bytes: 1716001
+pages: 9
+issuer: 中国科学技术大学研究生院 / 校学位办公室
+published_at: '2021-10-09'
+origin_url: https://gradschool.ustc.edu.cn/static/upload/article/file/1797498089258/1797559112756-134042.pdf
+preflight:
+  pages: 9
+  selectable_text_pages: 4
+  vector_outlined_suspected: false
+  blank_pages: []
+  double_spread_pages: []
+  embedded_images_total: 5
+  toc_bookmarks_count: 0

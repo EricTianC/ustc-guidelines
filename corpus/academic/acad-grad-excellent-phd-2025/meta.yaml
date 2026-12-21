@@ -1,0 +1,28 @@
+doc_id: acad-grad-excellent-phd-2025
+domain: academic
+collection: null
+title: 中国科学技术大学优秀博士学位论文评选办法（校学位字〔2025〕20号）
+authority_level: school_policy
+issuer: 中国科学技术大学（校学位委员会）
+version: '2026'
+effective_from: '2025-02-21'
+review_by: null
+status: active
+superseded_by: null
+amends: []
+audience:
+- grad
+scope_notes: 2025年2月印发，规范校级优秀博士学位论文推荐条件、评选程序、公示与异议处理。
+source:
+  source_id: src-acad-grad-excellent-phd-2025
+  source_sha256: 29865d470c07e781f99641a77514b6792ebce8522d9e6d4cc3d95f97adeea228
+  page_range:
+  - 1
+  - 6
+provenance:
+  adapter: pdf-text
+  enrich: 'off'
+  tier: null
+  ocr_mode: auto
+  parsed_at: '2026-12-21T19:11:20+08:00'
+  verification_level: auto_checked

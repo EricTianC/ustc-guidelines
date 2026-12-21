@@ -1,0 +1,17 @@
+source_id: src-acad-grad-training-2025
+title: 中国科学技术大学研究生培养方案总则（2025版，校研字〔2025〕153号）
+format: pdf
+sha256: 31bf18469422c1d9ec2dc4e4c65918c43b4302cfcc3a20c5071d26f7b4bff94e
+bytes: 269100
+pages: 12
+issuer: 中国科学技术大学（研究生院）
+published_at: '2025-07-08'
+origin_url: https://gradschool.ustc.edu.cn/static/upload/article/file/1758619739674/1764579040629-085063.pdf
+preflight:
+  pages: 12
+  selectable_text_pages: 12
+  vector_outlined_suspected: false
+  blank_pages: []
+  double_spread_pages: []
+  embedded_images_total: 1
+  toc_bookmarks_count: 0

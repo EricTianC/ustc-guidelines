@@ -1,0 +1,28 @@
+doc_id: acad-grad-archives-2026
+domain: academic
+collection: null
+title: 中国科学技术大学研究生档案常见问题解答
+authority_level: user_manual
+issuer: 中国科学技术大学研究生院档案室
+version: '2026'
+effective_from: null
+review_by: null
+status: active
+superseded_by: null
+amends: []
+audience:
+- grad
+scope_notes: 解答研究生入校调档、在校查借阅、政审、毕业档案转递、补办及西区图书馆15楼档案室（0551-63606594）高频问题。
+source:
+  source_id: src-acad-grad-archives-2026
+  source_sha256: 42aabeb743597f3204728730343a31fb5a7e45924b79c1abc029a0169b9ca420
+  page_range:
+  - 1
+  - 6
+provenance:
+  adapter: pdf-text
+  enrich: 'off'
+  tier: null
+  ocr_mode: auto
+  parsed_at: '2026-12-21T19:11:38+08:00'
+  verification_level: auto_checked

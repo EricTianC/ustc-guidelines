@@ -1,0 +1,28 @@
+doc_id: acad-grad-services-2026
+domain: academic
+collection: null
+title: 中国科学技术大学研究生日常教务与学籍事务办理指南（2026）
+authority_level: user_manual
+issuer: 中国科学技术大学研究生院
+version: '2026'
+effective_from: null
+review_by: '2027-09-01'
+status: active
+superseded_by: null
+amends: []
+audience:
+- grad
+scope_notes: 涵盖自助打印中英文成绩单与可信电子证明、研究生证补办、因私/因公出境及国际学术交流手续、学历照片采集及毕结业证书补办公证。
+source:
+  source_id: src-acad-grad-services-2026
+  source_sha256: 28e873a4f7a4e1d3d2148f9e2b7c4452efc47da531a38d0a81f4248d490af9b0
+  page_range:
+  - 1
+  - 4
+provenance:
+  adapter: markdown
+  enrich: 'off'
+  tier: null
+  ocr_mode: auto
+  parsed_at: '2026-12-21T19:11:54+08:00'
+  verification_level: auto_checked

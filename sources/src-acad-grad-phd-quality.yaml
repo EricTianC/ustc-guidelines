@@ -1,0 +1,17 @@
+source_id: src-acad-grad-phd-quality
+title: 中国科学技术大学提升博士学位论文质量试行办法
+format: pdf
+sha256: f5767633926ee4748627dabc9c03e29d9ea644110129a720ec8e3e14c678be49
+bytes: 1014339
+pages: 4
+issuer: 中国科学技术大学学位评定委员会
+published_at: '2025-02-24'
+origin_url: https://gradschool.ustc.edu.cn/static/upload/article/file/1797497118959/1797559049176-034862.pdf
+preflight:
+  pages: 4
+  selectable_text_pages: 3
+  vector_outlined_suspected: false
+  blank_pages: []
+  double_spread_pages: []
+  embedded_images_total: 3
+  toc_bookmarks_count: 0

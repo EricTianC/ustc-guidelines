@@ -1,0 +1,17 @@
+source_id: src-acad-grad-course-admin-2017
+title: 中国科学技术大学研究生课程教学管理规定（研字〔2017〕8号）
+format: pdf
+sha256: e58bddf86b366fe01c56d1c4d9a56f6d401d383c1af8b981d3ae7f9515a13b87
+bytes: 7748668
+pages: 10
+issuer: 中国科学技术大学研究生院
+published_at: '2017-07-14'
+origin_url: https://gradschool.ustc.edu.cn/static/upload/article/picture/0c8ad2a9bfe14e23b21c16fff6e6c3e2.pdf
+preflight:
+  pages: 10
+  selectable_text_pages: 0
+  vector_outlined_suspected: false
+  blank_pages: []
+  double_spread_pages: []
+  embedded_images_total: 10
+  toc_bookmarks_count: 0

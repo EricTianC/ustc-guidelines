@@ -1,0 +1,17 @@
+source_id: src-acad-grad-outcomes-2020
+title: 中国科学技术大学关于认定研究生学位申请创新性成果的指导意见（校学位字〔2020〕93号）
+format: pdf
+sha256: ed3d1508529429766bb1c2cb589fd3f3b77022f2a620298164471e29fa57033a
+bytes: 195762
+pages: 4
+issuer: 中国科学技术大学（校学位委员会）
+published_at: '2020-05-10'
+origin_url: https://gradschool.ustc.edu.cn/static/upload/article/file/1797497693254/1797497693254-945487.pdf
+preflight:
+  pages: 4
+  selectable_text_pages: 4
+  vector_outlined_suspected: false
+  blank_pages: []
+  double_spread_pages: []
+  embedded_images_total: 14
+  toc_bookmarks_count: 1

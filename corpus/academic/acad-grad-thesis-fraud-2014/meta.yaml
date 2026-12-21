@@ -1,0 +1,30 @@
+doc_id: acad-grad-thesis-fraud-2014
+domain: academic
+collection: acad-grad-thesis-fraud-2014
+title: 中国科学技术大学学位论文作假行为处理办法（研字〔2014〕23号）
+authority_level: school_policy
+issuer: 中国科学技术大学研究生院
+version: '2026'
+effective_from: '2014-12-10'
+review_by: null
+status: active
+superseded_by: null
+amends: []
+audience:
+- grad
+- undergrad
+- faculty
+scope_notes: 覆盖博/硕/学士学位论文买卖、代写、剽窃、伪造数据等作假行为的调查处理（取消资格或撤销学位并公开，至少3年内不受理学位申请，严重者开除学籍）。
+source:
+  source_id: src-acad-grad-thesis-fraud-2014
+  source_sha256: 69f9a54d9fea825d603a9ba4776ebe2a161c34d35807edf5037950e2652e2dd6
+  page_range:
+  - 1
+  - 4
+provenance:
+  adapter: markdown
+  enrich: 'off'
+  tier: null
+  ocr_mode: auto
+  parsed_at: '2026-12-21T19:16:52+08:00'
+  verification_level: auto_checked

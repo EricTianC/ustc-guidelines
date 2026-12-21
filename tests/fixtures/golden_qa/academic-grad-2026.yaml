@@ -1,0 +1,119 @@
+# Golden QA retrieval regression suite for Graduate Academic Affairs (2026 skeleton).
+# Covers student status, training credits, course admin, major transfer, prof practice,
+# PhD/Master diversion, degree conferral, defense procedures, low-score review, sampling,
+# excellent PhD thesis, post-defense degree, outcomes, advisors, AI guide, ethics, fraud,
+# classified thesis, archives, 2026-2027 schedules, services, and Graduate School contacts.
+domain: academic
+cases:
+  - id: g01-grad-status-study-years-and-extension
+    query: 研究生 最长学习年限 硕士 5 年 博士 8 年 超过基本学习年限 不额外缴纳学费 不参评学业奖
+    expected_doc_ids: [acad-grad-status-2023]
+    expected_terms: [最长学习年限, 不额外缴纳学费]
+  - id: g02-grad-status-suspension-and-transfer-master
+    query: 研究生休学 累计时间不得超过 2 年 转为硕士生培养 1 年内完成硕士毕业论文答辩
+    expected_doc_ids: [acad-grad-status-2023]
+    expected_terms: [休学, 转为硕士生培养]
+  - id: g03-grad-training-2025-credits
+    query: 研究生培养方案总则 2025 校研字 153 学术硕士 35 工程类 33 硕博一体化 45
+    expected_doc_ids: [acad-grad-training-2025]
+    expected_terms: [35, 45]
+  - id: g04-grad-course-admin-drop-and-size
+    query: 研究生课程教学管理规定 选课人数 5人 开课三周内 退课 旷考 后5%
+    expected_doc_ids: [acad-grad-course-admin-2017]
+    expected_terms: [三周内, 5人]
+  - id: g05-grad-course-admin-deferral-and-english
+    query: 研究生课程 因事不能按时参加考核 不准缓考 综合英语 过关考试 三次考试机会 加权平均成绩 75分
+    expected_doc_ids: [acad-grad-course-admin-2017]
+    expected_terms: [不准缓考, 75分]
+  - id: g06-grad-major-transfer-2022
+    query: 研究生转专业 研字 2022 14号 1次转专业 5位研究生导师 5个工作日 公示
+    expected_doc_ids: [acad-grad-major-transfer-2022]
+    expected_terms: [1次, 5个工作日]
+  - id: g07-grad-prof-practice-2021
+    query: 专业学位研究生专业实践管理规定 双导师制 专业实践管理系统 6 学分 3 次 阶段报告
+    expected_doc_ids: [acad-grad-prof-practice-2021]
+    expected_terms: [双导师制, 阶段报告]
+  - id: g08-grad-phd-diversion-2023-milestones
+    query: 博士研究生培养分流退出 校研字 2023 77号 资格考试 直博生 18 个月 开题 20 个工作日
+    expected_doc_ids: [acad-grad-phd-diversion-2023]
+    expected_terms: [资格考试, 20 个工作日]
+  - id: g09-grad-master-diversion-2026
+    query: 硕士研究生培养分流退出 校研字 2026 185 号 16 学分 2026 级硕士 硕士结业 20 个工作日
+    expected_doc_ids: [acad-grad-master-diversion-2026]
+    expected_terms: [16 学分, 硕士结业]
+  - id: g10-grad-degree-2025-appeal-and-recusal
+    query: 硕士博士学位授予实施细则 校学位字 2025 17号 申诉 增评 2 位 连续两次 回避一位原评审专家
+    expected_doc_ids: [acad-grad-degree-2025]
+    expected_terms: [增评, 回避]
+  - id: g11-grad-degree-2025-defense-committee
+    query: 博士学位答辩委员会 不少于 5 人 校外专家 不少于 2 人 4 月 6 月 12 月 召开会议
+    expected_doc_ids: [acad-grad-degree-2025]
+    expected_terms: [校外专家, 2/3]
+  - id: g12-grad-defense-2022-procedure
+    query: 研究生学位论文答辩程序 学位字 2022 3号 提前 3 天 博士约45 分钟 硕士约25 分钟 5 天后
+    expected_doc_ids: [acad-grad-defense-2022]
+    expected_terms: [45, 25]
+  - id: g13-grad-phd-quality-below-80
+    query: 提升博士学位论文质量 低于80 分 四维度 保留修订高亮 学位论文全文
+    expected_doc_ids: [acad-grad-phd-quality]
+    expected_terms: [四维度, 高亮]
+  - id: g14-grad-thesis-sampling-2025
+    query: 硕士博士学位论文抽检管理办法 校学位字 2025 19号 存在问题学位论文 暂停招收博士生 3 年 5 年内不得申请
+    expected_doc_ids: [acad-grad-thesis-sampling-2025]
+    expected_terms: [存在问题学位论文, 停招]
+  - id: g15-grad-excellent-phd-2025
+    query: 优秀博士学位论文评选办法 校学位字 2025 20号 5% 优博提名论文 荣誉证书
+    expected_doc_ids: [acad-grad-excellent-phd-2025]
+    expected_terms: [5%, 优博提名论文]
+  - id: g16-grad-post-defense-2021
+    query: 答辩后申请学位 补充规定 校学位字 2021 237 号 2 年内 自动放弃学位申请资格
+    expected_doc_ids: [acad-grad-post-defense-2021]
+    expected_terms: [2 年内, 补充规定]
+  - id: g17-grad-outcomes-2020
+    query: 研究生学位申请创新性成果 校学位字 2020 93 号 学位论文 最主要成果 发明专利 行业标准
+    expected_doc_ids: [acad-grad-outcomes-2020]
+    expected_terms: [创新性成果, 最主要成果]
+  - id: g18-grad-advisor-2025
+    query: 研究生指导教师岗位职责与管理办法 校学位字 2025 263号 第一责任人 更换导师 临近退休 导师组
+    expected_doc_ids: [acad-grad-advisor-2025]
+    expected_terms: [第一责任人, 导师组]
+  - id: g19-grad-ai-guide-2026
+    query: 人工智能工具使用指南 研究生学位论文 第一责任人 质询程序 代写 剽窃
+    expected_doc_ids: [acad-grad-ai-guide-2026]
+    expected_terms: [第一责任人, 质询]
+  - id: g20-grad-ethics-2006
+    query: 研究生学术道德规范管理条例 校研字 2006 16号 剽窃 一稿多投 学术道德
+    expected_doc_ids: [acad-grad-ethics-2006]
+    expected_terms: [学术道德, 一稿多投]
+  - id: g21-grad-thesis-fraud-2014
+    query: 学位论文作假行为处理办法 研字 2014 23号 撤销 向社会公布 3年内 不受理学位申请
+    expected_doc_ids: [acad-grad-thesis-fraud-2014]
+    expected_terms: [向社会公布, 3年]
+  - id: g22-grad-classified-thesis-2021
+    query: 涉密学位论文管理办法 研字 2021 36号 脱密处理 在线检测 导师审查 不得私自留存
+    expected_doc_ids: [acad-grad-classified-thesis-2021]
+    expected_terms: [脱密处理, 不得私自留存]
+  - id: g23-grad-archives-2026
+    query: 研究生档案 常见问题 中国邮政特快专递 EMS 不再使用机要 校档案馆 63601181 补办
+    expected_doc_ids: [acad-grad-archives-2026]
+    expected_terms: [EMS, 63601181]
+  - id: g24-grad-schedules-2026-courses-reg
+    query: 研究生 2026 网上选课 23学分 yjs1.ustc.edu.cn 学期电子注册 补注册申请表 续卡 63600800
+    expected_doc_ids: [acad-grad-schedules-2026]
+    expected_terms: [23学分, yjs1.ustc.edu.cn]
+  - id: g25-grad-schedules-2027-degree
+    query: 学位论文提交评审 博士 1月11日 4月6日 7月19日 2027年学位申请
+    expected_doc_ids: [acad-grad-schedules-2026]
+    expected_terms: [1月11日, 4月6日]
+  - id: g26-grad-services-transcript-id
+    query: 研究生 中英文成绩单 可信电子证明 老图书馆369室 封装 研究生证补发 每周一上午
+    expected_doc_ids: [acad-grad-services-2026]
+    expected_terms: [可信电子证明, 每周一上午]
+  - id: g27-grad-services-outbound-and-photo
+    query: 线上散拍 xinhuacu.com 480*640 yjzb@ustc.edu.cn 毕业照片上传
+    expected_doc_ids: [acad-grad-services-2026]
+    expected_terms: [xinhuacu.com, yjzb@ustc.edu.cn]
+  - id: g28-grad-contacts-2026
+    query: 63602926 63607533 老图书馆367 老图书馆369 研究生证补办
+    expected_doc_ids: [acad-grad-contacts-2026]
+    expected_terms: [63602926, 63607533]

@@ -1,0 +1,17 @@
+source_id: src-acad-grad-ethics-2006
+title: 中国科学技术大学研究生学术道德规范管理条例（校研字〔2006〕16号）
+format: pdf
+sha256: 29f6a287c2223377ce05f08955a94b24b3dafc371f34082584ca133887048aaa
+bytes: 258834
+pages: 3
+issuer: 中国科学技术大学（校学位委员会）
+published_at: '2006-01-01'
+origin_url: https://gradschool.ustc.edu.cn/static/upload/article/picture/2cf9ab52cd7c4336b9ebeb2380c6f436.pdf
+preflight:
+  pages: 3
+  selectable_text_pages: 3
+  vector_outlined_suspected: false
+  blank_pages: []
+  double_spread_pages: []
+  embedded_images_total: 0
+  toc_bookmarks_count: 0

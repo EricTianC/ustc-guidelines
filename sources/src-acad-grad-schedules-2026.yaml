@@ -1,0 +1,13 @@
+source_id: src-acad-grad-schedules-2026
+title: 中国科学技术大学研究生选课、学期注册、毕（结）业与学位工作日程指南（2026–2027）
+format: md
+sha256: 5ab56f56bb134e31b82d98a8b1f9c629ad5114f675323f6bb3584fd54a38753e
+bytes: 23288
+pages: 4
+issuer: 中国科学技术大学研究生院
+published_at: '2026-11-04'
+origin_url: https://gradschool.ustc.edu.cn/article/3552
+preflight:
+  pages: 1
+  selectable_text_pages: 1
+  vector_outlined_suspected: false

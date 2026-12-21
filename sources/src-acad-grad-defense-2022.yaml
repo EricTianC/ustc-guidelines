@@ -1,0 +1,17 @@
+source_id: src-acad-grad-defense-2022
+title: 中国科学技术大学研究生学位论文答辩程序（学位字〔2022〕3号，附学位申请全流程）
+format: pdf
+sha256: 554a4f06da6946936a5a20ab9ee6c2c11b68e48884de422f62dc2c7f1cabbf41
+bytes: 488551
+pages: 6
+issuer: 中国科学技术大学研究生院 / 校学位办公室
+published_at: '2022-05-03'
+origin_url: https://gradschool.ustc.edu.cn/static/upload/article/file/1797497562219/1797497562219-430951.pdf
+preflight:
+  pages: 6
+  selectable_text_pages: 5
+  vector_outlined_suspected: false
+  blank_pages: []
+  double_spread_pages: []
+  embedded_images_total: 1
+  toc_bookmarks_count: 2

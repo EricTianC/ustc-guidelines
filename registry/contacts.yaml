@@ -422,6 +422,68 @@ contacts:
     email: jiayuelll@ustc.edu.cn
     location: 中区能源楼一层办公室
     source: acad-contacts-secretaries-2026#p1
+  # ---- Graduate Academic Affairs (academic/grad, verified 2025-2026 official sources) ----
+  - id: acad-grad-office-seal
+    domain: academic
+    org: 研究生院综合处（综合事务与科教融合管理办公室）
+    name: 研究生院公章、服务窗口、代培生与非学历教育
+    phone: 0551-63601958 / 0551-63603594
+    email: zhhu@ustc.edu.cn
+    location: 东区老图书馆363室
+    notes: 综合行政63606787（365室）；完整院系研究生教学秘书联系方式见 acad-grad-contacts-2026#p3
+    source: acad-grad-contacts-2026#p1
+  - id: acad-grad-archives
+    domain: academic
+    org: 研究生院档案室
+    name: 研究生档案查阅、归档、政审与转递
+    phone: 0551-63606594
+    email: ww1024@ustc.edu.cn
+    location: 西区图书馆15楼研究生院档案室
+    notes: 档案补办亦涉及校档案馆（0551-63601181）
+    source: acad-grad-contacts-2026#p1
+  - id: acad-grad-admissions
+    domain: academic
+    org: 研究生院招生处
+    name: 研究生招生咨询窗口
+    phone: 0551-63600532
+    email: wxm1338@ustc.edu.cn
+    location: 西区活动中心102室
+    source: acad-grad-contacts-2026#p1
+  - id: acad-grad-status-office
+    domain: academic
+    org: 研究生院培养处（学籍与离校事务）
+    name: 研究生学籍异动、研究生证补办、火车票优惠与离校手续
+    phone: 0551-63602926 / 0551-63602927 / 0551-63602928
+    email: hqliu@ustc.edu.cn
+    location: 东区老图书馆367室
+    notes: 受理休复学、保留学籍、退学、转专业、博转硕及毕结业离校手续
+    source: acad-grad-contacts-2026#p1
+  - id: acad-grad-training-transcript
+    domain: academic
+    org: 研究生院培养处（成绩单与出国交流）
+    name: 研究生在校成绩单盖章、公派出国审批与博士生国际会议资助
+    phone: 0551-63607533
+    email: fjun@ustc.edu.cn
+    location: 东区老图书馆369室
+    notes: 研究生综合服务平台 https://yjs1.ustc.edu.cn/
+    source: acad-grad-contacts-2026#p1
+  - id: acad-grad-degree-office
+    domain: academic
+    org: 校学位委员会办公室（研究生院学位处）
+    name: 硕博士学位申请、论文评审、学术不端检测（查重）与学位证明
+    phone: 0551-63600090 / 0551-63606165 / 0551-63606022
+    email: degree@ustc.edu.cn
+    location: 东区老图书馆252室 / 253室
+    notes: 252室受理学位申请/论文评审/查重（63600090）；253室受理评审费缴纳与学位证明（63606165/63606022）
+    source: acad-grad-contacts-2026#p1
+  - id: acad-grad-advisor-office
+    domain: academic
+    org: 校学位委员会办公室（导师与学位信息）
+    name: 导师遴选与招生资格、实践导师/硕导备案、导师证明与学信网学位查询
+    phone: 0551-63602929
+    email: yssong@ustc.edu.cn
+    location: 东区老图书馆255室
+    source: acad-grad-contacts-2026#p1
   # ---- Hospital & Medicare (medicare, verified 2026 official sources) ----
   - id: med-emergency-east
     domain: medicare

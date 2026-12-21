@@ -9,12 +9,12 @@
 | 领域 (`--domain`) | 覆盖概况 | 现行文档 | 速查指南 |
 | :--- | :--- | :---: | :--- |
 | `second-class`（第二课堂） | 2026 版《第二课堂用户指南》（含 2025 版替代记录）、培养方案、学时申诉、志愿汇与劳育 | 25（另 21 份已替代） | [本科生第二课堂速查](guides/second-class/undergrad-quick-ref.md) |
-| `academic`（教务与学籍） | 本科生学籍/选退课、缓考重修、转专业、推免、毕业与学位审核、院系教秘通讯录及社区攻略 | 36 | [本科教务与学籍速查](guides/academic/academic-undergrad-quick-ref.md) |
+| `academic`（教务与学籍） | 本科生学籍/选退课、缓考重修、转专业、推免、毕业与学位审核；研究生学籍年限、培养方案、课程考核、转专业、专业实践、博硕分流退出、论文评审答辩抽检、AI 规范、涉密论文、档案与办事指南及本研教秘通讯录 | 59 | [本科教务速查](guides/academic/academic-undergrad-quick-ref.md) / [研究生教务速查](guides/academic/academic-grad-quick-ref.md) |
 | `medicare`（校医院与医保） | 大学生医保手册、平安商保门诊/住院二次理赔、异地住院备案、多校区就医、心理中心与教职工医补体检 | 13 | [校医院与医保/商保速查](guides/medicare/medicare-quick-ref.md) |
 | `campus`（校园综合事务） | 校园网/iWAN/邮箱/正版软件、新一代校园卡、交通与体育场馆、保卫户政/出入境、宿舍/食堂/班车、图书馆、助学贷款与研究生奖助、毕业离校及社区导航 | 21 | [校园综合事务速查](guides/campus/campus-quick-ref.md) |
 | `finance`（财务报销） | 分类已定义，待补充 | 0 | — |
 
-全库当前共收录 **62 份信源、116 份文档（95 份 active / 21 份 superseded）、4 份速查指南、87 条官方工作联系方式**，并配有 106 条跨领域 Golden QA 检索回归样例。
+全库当前共收录 **85 份信源、139 份文档（118 份 active / 21 份 superseded）、5 份速查指南、94 条官方工作联系方式**，并配有 134 条跨领域 Golden QA 检索回归样例。
 
 ## 在本机查询
 

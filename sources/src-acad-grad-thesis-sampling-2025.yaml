@@ -1,0 +1,17 @@
+source_id: src-acad-grad-thesis-sampling-2025
+title: 中国科学技术大学硕士博士学位论文抽检管理办法（校学位字〔2025〕19号）
+format: pdf
+sha256: 11ee47acdc5944a8c1e8fb2d888562d2d2edc473b627217f39de4c1725fb1ecf
+bytes: 229457
+pages: 8
+issuer: 中国科学技术大学（校学位委员会）
+published_at: '2025-02-21'
+origin_url: https://gradschool.ustc.edu.cn/static/upload/article/file/1797496917616/1797496917616-692614.pdf
+preflight:
+  pages: 8
+  selectable_text_pages: 8
+  vector_outlined_suspected: false
+  blank_pages: []
+  double_spread_pages: []
+  embedded_images_total: 1
+  toc_bookmarks_count: 0

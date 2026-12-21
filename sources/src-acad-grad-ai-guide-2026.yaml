@@ -1,0 +1,17 @@
+source_id: src-acad-grad-ai-guide-2026
+title: 教育部《规范研究生学位论文与实践成果中人工智能工具使用指南》
+format: pdf
+sha256: 8744c0d77c04903dfe3239c816db7fdf86a6b9e25ec99a644b95f9be1a2ed50a
+bytes: 181859
+pages: 4
+issuer: 中华人民共和国教育部（中国科大研究生院转发）
+published_at: '2026-05-18'
+origin_url: https://gradschool.ustc.edu.cn/static/upload/article/file/1779088544462/1779088544462-671405.pdf
+preflight:
+  pages: 4
+  selectable_text_pages: 4
+  vector_outlined_suspected: false
+  blank_pages: []
+  double_spread_pages: []
+  embedded_images_total: 0
+  toc_bookmarks_count: 0

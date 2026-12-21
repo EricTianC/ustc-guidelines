@@ -1,0 +1,17 @@
+source_id: src-acad-grad-archives-2026
+title: 中国科学技术大学研究生档案常见问题解答
+format: pdf
+sha256: 42aabeb743597f3204728730343a31fb5a7e45924b79c1abc029a0169b9ca420
+bytes: 244510
+pages: 6
+issuer: 中国科学技术大学研究生院档案室
+published_at: '2026-04-02'
+origin_url: https://gradschool.ustc.edu.cn/static/upload/article/file/1775095101901/1775095101901-924393.pdf
+preflight:
+  pages: 6
+  selectable_text_pages: 6
+  vector_outlined_suspected: false
+  blank_pages: []
+  double_spread_pages: []
+  embedded_images_total: 0
+  toc_bookmarks_count: 0

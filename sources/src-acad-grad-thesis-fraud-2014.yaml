@@ -1,0 +1,17 @@
+source_id: src-acad-grad-thesis-fraud-2014
+title: 中国科学技术大学学位论文作假行为处理办法（研字〔2014〕23号）
+format: pdf
+sha256: 69f9a54d9fea825d603a9ba4776ebe2a161c34d35807edf5037950e2652e2dd6
+bytes: 2549414
+pages: 4
+issuer: 中国科学技术大学研究生院
+published_at: '2014-12-10'
+origin_url: https://gradschool.ustc.edu.cn/static/upload/article/picture/472734470aef456c85819bbbd9cc1890.pdf
+preflight:
+  pages: 4
+  selectable_text_pages: 0
+  vector_outlined_suspected: false
+  blank_pages: []
+  double_spread_pages: []
+  embedded_images_total: 4
+  toc_bookmarks_count: 4

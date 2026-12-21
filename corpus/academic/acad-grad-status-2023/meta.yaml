@@ -1,0 +1,28 @@
+doc_id: acad-grad-status-2023
+domain: academic
+collection: null
+title: 中国科学技术大学研究生学籍管理实施细则（校研字〔2023〕76号）
+authority_level: school_policy
+issuer: 中国科学技术大学（研究生院）
+version: '2026'
+effective_from: '2023-05-28'
+review_by: null
+status: active
+superseded_by: null
+amends: []
+audience:
+- grad
+scope_notes: 现行研究生学籍管理主规章（废止校研字〔2017〕186号），涵盖入学注册、基本与最长学习年限、考核成绩、转专业转学、休学复学、退学及毕结业管理。
+source:
+  source_id: src-acad-grad-status-2023
+  source_sha256: 4626b1de052ff7a95d6e350f96150099822926717873c1651f9c3858c4309543
+  page_range:
+  - 1
+  - 16
+provenance:
+  adapter: pdf-text
+  enrich: 'off'
+  tier: null
+  ocr_mode: auto
+  parsed_at: '2026-12-21T19:10:59+08:00'
+  verification_level: auto_checked

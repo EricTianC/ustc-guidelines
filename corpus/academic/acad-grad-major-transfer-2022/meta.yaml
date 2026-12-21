@@ -1,0 +1,28 @@
+doc_id: acad-grad-major-transfer-2022
+domain: academic
+collection: null
+title: 中国科学技术大学研究生转专业实施办法（研字〔2022〕14号）
+authority_level: school_policy
+issuer: 中国科学技术大学研究生院
+version: '2026'
+effective_from: '2022-06-14'
+review_by: null
+status: active
+superseded_by: null
+amends: []
+audience:
+- grad
+scope_notes: 废止研字〔2015〕24号；规范研究生转专业条件（在校限转1次、入学满一学期）、跨一级学科考核小组（不少于5位导师含3位教授）及不少于5个工作日公示程序。
+source:
+  source_id: src-acad-grad-major-transfer-2022
+  source_sha256: 7bd032323c49b5b8e28627283aae29a01a7863bd52f2ef872075bd20e2fad479
+  page_range:
+  - 1
+  - 5
+provenance:
+  adapter: markdown
+  enrich: 'off'
+  tier: null
+  ocr_mode: auto
+  parsed_at: '2026-12-21T19:15:41+08:00'
+  verification_level: auto_checked

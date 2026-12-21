@@ -1,0 +1,29 @@
+doc_id: acad-grad-ai-guide-2026
+domain: academic
+collection: null
+title: 教育部《规范研究生学位论文与实践成果中人工智能工具使用指南》
+authority_level: national
+issuer: 中华人民共和国教育部（中国科大研究生院转发）
+version: '2026'
+effective_from: null
+review_by: null
+status: active
+superseded_by: null
+amends: []
+audience:
+- grad
+- faculty
+scope_notes: 2026年教育部发布并由中国科大研究生院转发，明确研究生学位论文与实践成果中使用生成式AI工具的合规边界、披露要求与禁止红线。
+source:
+  source_id: src-acad-grad-ai-guide-2026
+  source_sha256: 8744c0d77c04903dfe3239c816db7fdf86a6b9e25ec99a644b95f9be1a2ed50a
+  page_range:
+  - 1
+  - 4
+provenance:
+  adapter: pdf-text
+  enrich: 'off'
+  tier: null
+  ocr_mode: auto
+  parsed_at: '2026-12-21T19:11:34+08:00'
+  verification_level: auto_checked

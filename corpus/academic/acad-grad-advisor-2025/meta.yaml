@@ -1,0 +1,29 @@
+doc_id: acad-grad-advisor-2025
+domain: academic
+collection: null
+title: 中国科学技术大学研究生指导教师岗位职责与管理办法（校学位字〔2025〕263号）
+authority_level: school_policy
+issuer: 中国科学技术大学（校学位委员会）
+version: '2026'
+effective_from: '2025-12-24'
+review_by: null
+status: active
+superseded_by: null
+amends: []
+audience:
+- grad
+- faculty
+scope_notes: 2025年12月印发，规范研究生导师立德树人职责、导学关系、转导师协调、招生资格审核及失职追责机制。
+source:
+  source_id: src-acad-grad-advisor-2025
+  source_sha256: 62612cee65c7a1e13e684a54834f39cc5c525da9a57b72cef2f564f33020adc3
+  page_range:
+  - 1
+  - 24
+provenance:
+  adapter: pdf-text
+  enrich: 'off'
+  tier: null
+  ocr_mode: auto
+  parsed_at: '2026-12-21T19:11:26+08:00'
+  verification_level: auto_checked

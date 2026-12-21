@@ -1,0 +1,13 @@
+source_id: src-acad-grad-services-2026
+title: 中国科学技术大学研究生日常教务与学籍事务办理指南（2026）
+format: md
+sha256: 28e873a4f7a4e1d3d2148f9e2b7c4452efc47da531a38d0a81f4248d490af9b0
+bytes: 12928
+pages: 4
+issuer: 中国科学技术大学研究生院
+published_at: '2025-09-24'
+origin_url: https://gradschool.ustc.edu.cn/column/12
+preflight:
+  pages: 1
+  selectable_text_pages: 1
+  vector_outlined_suspected: false

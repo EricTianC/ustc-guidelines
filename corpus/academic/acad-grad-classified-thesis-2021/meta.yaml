@@ -1,0 +1,29 @@
+doc_id: acad-grad-classified-thesis-2021
+domain: academic
+collection: null
+title: 中国科学技术大学研究生涉密学位论文管理办法（研字〔2021〕36号）
+authority_level: school_policy
+issuer: 中国科学技术大学研究生院 / 校学位办公室
+version: '2026'
+effective_from: '2021-10-09'
+review_by: null
+status: active
+superseded_by: null
+amends: []
+audience:
+- grad
+- faculty
+scope_notes: 废止2007/2011暂行规定；明确涉密研究生资格、定密审批、开题/评审/答辩保密管理、中英文题目关键词脱密录入、免在线查重由导师审查及归档要求。
+source:
+  source_id: src-acad-grad-classified-thesis-2021
+  source_sha256: 58150f13b0c7e49a049acda8feb03cc9a8dfb2337bbaccd7677462fa78789abc
+  page_range:
+  - 1
+  - 9
+provenance:
+  adapter: markdown
+  enrich: 'off'
+  tier: null
+  ocr_mode: auto
+  parsed_at: '2026-12-21T19:16:53+08:00'
+  verification_level: auto_checked

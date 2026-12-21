@@ -1,0 +1,17 @@
+source_id: src-acad-grad-status-2023
+title: 中国科学技术大学研究生学籍管理实施细则（校研字〔2023〕76号）
+format: pdf
+sha256: 4626b1de052ff7a95d6e350f96150099822926717873c1651f9c3858c4309543
+bytes: 369987
+pages: 16
+issuer: 中国科学技术大学（研究生院）
+published_at: '2023-05-28'
+origin_url: https://gradschool.ustc.edu.cn/static/upload/article/file/1686190018098/4d40b5f8a6ab42519a202b8c0dc18e9c.pdf
+preflight:
+  pages: 16
+  selectable_text_pages: 16
+  vector_outlined_suspected: false
+  blank_pages: []
+  double_spread_pages: []
+  embedded_images_total: 5
+  toc_bookmarks_count: 1

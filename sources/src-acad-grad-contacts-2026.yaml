@@ -1,0 +1,13 @@
+source_id: src-acad-grad-contacts-2026
+title: 中国科学技术大学研究生院高频业务、机构分工与各院系教学秘书通讯录（2026）
+format: md
+sha256: e3bf7beaa4a7a9bf2d684d937837eeea749fe1fdd5088c95c2254e15ebe2b7ec
+bytes: 20963
+pages: 3
+issuer: 中国科学技术大学研究生院
+published_at: '2026-11-02'
+origin_url: https://gradschool.ustc.edu.cn/column/14
+preflight:
+  pages: 1
+  selectable_text_pages: 1
+  vector_outlined_suspected: false

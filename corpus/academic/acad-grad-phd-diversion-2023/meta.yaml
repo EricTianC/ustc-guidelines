@@ -1,0 +1,28 @@
+doc_id: acad-grad-phd-diversion-2023
+domain: academic
+collection: null
+title: 中国科学技术大学博士研究生培养分流退出机制实施办法（校研字〔2023〕77号）
+authority_level: school_policy
+issuer: 中国科学技术大学（研究生院）
+version: '2026'
+effective_from: '2023-05-28'
+review_by: null
+status: active
+superseded_by: null
+amends: []
+audience:
+- grad
+scope_notes: 规范博士生资格考核、开题与中期考核、博转硕分流、结业与退学退出机制及申诉复议程序。
+source:
+  source_id: src-acad-grad-phd-diversion-2023
+  source_sha256: d62196ebf196ec75f666148c5461bd77acc4d6f8f32a389d7c38df0ecf3856d1
+  page_range:
+  - 1
+  - 26
+provenance:
+  adapter: pdf-text
+  enrich: 'off'
+  tier: null
+  ocr_mode: auto
+  parsed_at: '2026-12-21T19:11:09+08:00'
+  verification_level: auto_checked

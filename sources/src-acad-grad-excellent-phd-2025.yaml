@@ -1,0 +1,17 @@
+source_id: src-acad-grad-excellent-phd-2025
+title: 中国科学技术大学优秀博士学位论文评选办法（校学位字〔2025〕20号）
+format: pdf
+sha256: 29865d470c07e781f99641a77514b6792ebce8522d9e6d4cc3d95f97adeea228
+bytes: 199985
+pages: 6
+issuer: 中国科学技术大学（校学位委员会）
+published_at: '2025-02-21'
+origin_url: https://gradschool.ustc.edu.cn/static/upload/article/file/1797559539034/1797559539034-335022.pdf
+preflight:
+  pages: 6
+  selectable_text_pages: 6
+  vector_outlined_suspected: false
+  blank_pages: []
+  double_spread_pages: []
+  embedded_images_total: 1
+  toc_bookmarks_count: 0
