@@ -4,6 +4,14 @@
 
 **非官方项目，不能据此认定现行规则。** 校内政策、服务窗口、班车时刻、收费标准与系统入口可能随时调整；部分标注 `community_guide`（`[非官方社区]`）的文档为学生/开源社区经验参考，不作为学校正式政策依据。正式办理前请核对学校官网最新通知或咨询主管部门。
 
+## 一句话使用模板
+
+发给你的 AI 助手（Claude Code / Codex / Cursor / Antigravity 等），替换末尾问题即问即用：
+
+```text
+克隆或更新 https://github.com/EricTianC/ustc-guidelines，按 skills/ustc-guidelines/SKILL.md 用 ustc-kb 查：【你的问题】
+```
+
 ## 当前覆盖范围（2026 骨架版）
 
 | 领域 (`--domain`) | 覆盖概况 | 现行文档 | 速查指南 |
