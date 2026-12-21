@@ -1,54 +1,67 @@
-# USTC Guidelines · 中国科大第二课堂制度查询
+# USTC Guidelines · 中国科大校务与制度本地查询（`ustc-kb`）
 
-不知道去哪里查学时申诉、志愿汇同步或星级折算？`ustc-kb` 支持在本机全文检索《第二课堂用户指南》（2025 版），按页阅读转写文本并引用 PDF 页码。也可以直接阅读[本科生高频规则速查](guides/second-class/undergrad-quick-ref.md)。
+`ustc-kb` 是面向中国科学技术大学（USTC）师生的本机全文检索与页码引用工具，支持离线检索公开的校务制度、办事指南与官方联系方式，并提供带原文页码锚点（`doc_id#p<N>`）的派生速查。
 
-**非官方项目，不能据此认定现行规则。** [学校于 2026 年 8 月公布了平台升级和手册改版的消息](https://news.ustc.edu.cn/info/1055/96045.htm)。本版尚未与新版逐条核对，尤其不要照搬旧界面、申诉期限或推免条件。办理前请查最新版或咨询学校。
+**非官方项目，不能据此认定现行规则。** 校内政策、服务窗口、班车时刻、收费标准与系统入口可能随时调整；部分标注 `community_guide`（`[非官方社区]`）的文档为学生/开源社区经验参考，不作为学校正式政策依据。正式办理前请核对学校官网最新通知或咨询主管部门。
+
+## 当前覆盖范围（2026 骨架版）
+
+| 领域 (`--domain`) | 覆盖概况 | 现行文档 | 速查指南 |
+| :--- | :--- | :---: | :--- |
+| `second-class`（第二课堂） | 2026 版《第二课堂用户指南》（含 2025 版替代记录）、培养方案、学时申诉、志愿汇与劳育 | 25（另 21 份已替代） | [本科生第二课堂速查](guides/second-class/undergrad-quick-ref.md) |
+| `academic`（教务与学籍） | 本科生学籍/选退课、缓考重修、转专业、推免、毕业与学位审核、院系教秘通讯录及社区攻略 | 36 | [本科教务与学籍速查](guides/academic/academic-undergrad-quick-ref.md) |
+| `medicare`（校医院与医保） | 大学生医保手册、平安商保门诊/住院二次理赔、异地住院备案、多校区就医、心理中心与教职工医补体检 | 13 | [校医院与医保/商保速查](guides/medicare/medicare-quick-ref.md) |
+| `campus`（校园综合事务） | 校园网/iWAN/邮箱/正版软件、新一代校园卡、交通与体育场馆、保卫户政/出入境、宿舍/食堂/班车、图书馆、助学贷款与研究生奖助、毕业离校及社区导航 | 21 | [校园综合事务速查](guides/campus/campus-quick-ref.md) |
+| `finance`（财务报销） | 分类已定义，待补充 | 0 | — |
+
+全库当前共收录 **62 份信源、116 份文档（95 份 active / 21 份 superseded）、4 份速查指南、87 条官方工作联系方式**，并配有 106 条跨领域 Golden QA 检索回归样例。
 
 ## 在本机查询
 
-安装 [uv](https://docs.astral.sh/uv/getting-started/installation/)，用 GitHub 的 **Code** 菜单克隆或下载解压本仓库，在仓库根目录运行（Python ≥ 3.11，SQLite 需支持 FTS5）：
+安装 [uv](https://docs.astral.sh/uv/getting-started/installation/)，克隆或下载本仓库并在根目录运行（Python ≥ 3.11，SQLite 需支持 FTS5）：
 
 ```sh
 uv run --locked ustc-kb doctor --json
-uv run --locked ustc-kb search "志愿汇 劳育学时" --limit 3
-uv run --locked ustc-kb search "学时申诉" --domain second-class
-uv run --locked ustc-kb show sc-transcript-admin-2025 --pages 25-26
-uv run --locked ustc-kb cite "sc-transcript-admin-2025#p26"
+uv run --locked ustc-kb digest --json
+uv run --locked ustc-kb search "志愿汇 劳育学时" --domain second-class --limit 3
+uv run --locked ustc-kb search "转专业 学分绩" --domain academic --limit 3
+uv run --locked ustc-kb search "普通疾病门诊 免赔额" --domain medicare --limit 3
+uv run --locked ustc-kb search "iWAN PPTP 关闭" --domain campus --limit 3
+uv run --locked ustc-kb show campus-traffic-rules-2026 --pages 4
+uv run --locked ustc-kb cite "campus-traffic-rules-2026#p4"
 ```
 
-首次安装依赖可能需要网络；之后可用 `uv run --offline --locked ustc-kb`。搜索自动在 `.cache/` 建立本地索引，不需要模型、API Key 或 PDF。`doctor` 中未配置密钥、没有本地原件是正常状态。
+首次安装依赖可能需要网络；之后可用 `uv run --offline --locked ustc-kb`。搜索自动在 `.cache/` 建立本地索引，不需要外部模型、API Key 或原始 PDF。`doctor` 中未配置密钥或缺少本机原件属于正常状态。
 
-例如，`sc-transcript-admin-2025#p26` 指向手册 PDF 第 26 页，可以在那里查找公示、异议和免修。**`cite` 确认页码位置，不证明某条规则仍有效。**
+例如，`campus-traffic-rules-2026#p4` 指向《校园交通安全管理规定》PDF 第 4 页，可定位机动车/非机动车限速与电动自行车头盔条款。**`cite` 确认原文页码位置，不证明某条规则尚未修订。**
 
 ## 如何看结果
 
-- [第二课堂语料](corpus/second-class/)：一本 216 页手册拆成 23 个逻辑文档，包括制度、操作指南、工作通讯录、题库及参考答案。转写可能存在 OCR 错误，图片未随库分发。咨询以制度条文为依据，不以题库代替制度。其他领域仅有分类定义。
-- `guides/`：带页码引用的派生速查。`active` 只表示尚未在库内标为替代；`stale: true` / `STALE 待复核` 表示不能直接当作现行依据。`digest --json` 可查看指南的复核原因。
-- `uv run --locked ustc-kb contacts --domain second-class`：查询手册列出的工作联系方式。仅用于相应校务咨询，使用前请核对最新分工，不用于群发或其他无关用途。
+- `corpus/<domain>/`：按领域组织的规范化转写文本与元数据。检索与引用应以制度条文（`school_policy` / `national` / `dept_notice`）为准，不以题库、派生速查或 `[非官方社区]`（`community_guide`，检索权重较低）替代正式制度。转写可能存在少量 OCR 偏差，原始 PDF 与大体积图片不随库分发。
+- `guides/`：带 `[cite:<doc_id>#p<N>]` 页码锚点的派生速查。`active` 仅表示库内尚未标为替代；`stale: true` / `STALE 待复核` 表示依赖文档已更新或超期，不能直接当作现行依据。
+- `uv run --locked ustc-kb contacts --domain <domain>`：查询官方公开的工作座机、办公地点与院系/部门邮箱。仅用于相应校务咨询，使用前请核对最新分工，切勿用于无关用途。
 
 ## 核对原件
 
-2025 版第 67 页给出的途径是登录青春科大小程序，进入「用户指南」。该入口可能只提供新版。[学院公开页面](https://sme.ustc.edu.cn/2024/1210/c31022a664555/page.htm)提供部分制度及 **2024 版**手册，不能替代 2025 版原件。未找到与[本版指纹](sources/src-sc-user-guide-2025.yaml)匹配的公开下载链接。
-
-若你有权使用同一份 PDF，把下面的路径替换为自己的文件路径：
+每份入库信源的 SHA-256 指纹与公开来源链接记录在 [sources/](sources/) 中。若你已从学校官网或校内途径获取同一份原件 PDF，可挂载到本机 `.blobs/` 并渲染指定页图像核对表格、印章或流程图：
 
 ```sh
-uv run --locked ustc-kb blob attach src-sc-user-guide-2025 "/path/to/guide-2025.pdf"
-uv run --locked --extra ingest ustc-kb render sc-transcript-admin-2025 --pages 26 --out .cache/render
+uv run --locked ustc-kb blob attach <source_id> "/path/to/original.pdf"
+uv run --locked --extra ingest ustc-kb render <doc_id> --pages <N> --out .cache/render
 ```
 
-挂载会校验 SHA-256，原件只保存在本机 `.blobs/`；`render` 生成原页图片，便于核对表格、数字和截图。缺少原件时 `render` 返回 4。不要改指纹来挂载不同版本。
+挂载会校验 SHA-256，原件仅保存在被 Git 忽略的本机 `.blobs/` 目录；缺少本机原件时 `render` 返回退出码 `4`。不要修改指纹以挂载不同版本。
 
 ## Agent 与开发
 
-将 [SKILL.md](skills/ustc-guidelines/SKILL.md) 作为 Agent 的查询说明。可在仓库根目录运行 `export USTC_KB_ROOT="$PWD"`（POSIX shell），之后从其他目录调用：
+将 [SKILL.md](skills/ustc-guidelines/SKILL.md) 作为 Agent 的查询规范。可在仓库根目录运行 `export USTC_KB_ROOT="$PWD"`（POSIX shell），之后从其他目录调用：
 
 ```sh
 uv run --directory "$USTC_KB_ROOT" --locked ustc-kb digest --json
 ```
 
-[贡献指南](CONTRIBUTING.md)涵盖纠错、提供新版线索、添加回归样例和本地检查。[架构](specs/01-architecture-and-data-model.md)与[CLI 设计](specs/02-facility-contract-and-skill.md)记录完整资料库的设计，不代表公开版已分发这些资料。维护者的导入流程见 [AGENTS.md](AGENTS.md)。
+[贡献指南](CONTRIBUTING.md)涵盖纠错、提供新版线索、添加回归样例和本地检查。[架构](specs/01-architecture-and-data-model.md)与[CLI 设计](specs/02-facility-contract-and-skill.md)记录资料库设计契约，维护者的三阶段导入流程见 [AGENTS.md](AGENTS.md)。
 
 ## 许可和资料边界
 
-项目原创代码按 [MIT](LICENSE) 许可。学校文件、手册转写、题库、通讯录和其他第三方内容的权利归原权利人，代码许可不授予这些资料的转载权。仓库不分发原始 PDF、界面截图或从示例截图识别出的个人资料。若需更正或移除联系信息，请私下联系仓库维护者，不要在公开 Issue 中粘贴相关内容。
+项目原创代码按 [MIT](LICENSE) 许可。学校文件、手册转写、题库、通讯录和社区参考内容的权利归原权利人，代码许可不授予这些资料的转载权。仓库不分发原始 PDF、界面截图或个人隐私信息（如个人手机号、个人邮箱、学号等）。若需更正或移除联系信息，请私下联系仓库维护者，不要在公开 Issue 中粘贴相关内容。
