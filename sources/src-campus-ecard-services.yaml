@@ -1,0 +1,13 @@
+source_id: src-campus-ecard-services
+title: 中国科学技术大学校园一卡通业务办理与新旧卡过渡说明
+format: md
+sha256: 85a83a8dd05dd92bf7e0d979550c8759640597cfe8f43a5825323f5ae531d62a
+bytes: 9357
+pages: 3
+issuer: 中国科学技术大学网络信息中心
+published_at: '2025-07-01'
+origin_url: https://ustcnet.ustc.edu.cn/40945/list.htm
+preflight:
+  pages: 1
+  selectable_text_pages: 1
+  vector_outlined_suspected: false

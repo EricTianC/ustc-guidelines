@@ -1,0 +1,17 @@
+source_id: src-campus-traffic-2026
+title: 中国科学技术大学校园交通安全管理规定（校保字〔2026〕46号）
+format: pdf
+sha256: c6cdbedfcf2912a9b0b0675c3cdf771dc9af94418ebec3dde8b6d4334ea8e21d
+bytes: 211805
+pages: 6
+issuer: 中国科学技术大学（保卫与校园管理处）
+published_at: '2026-03-24'
+origin_url: https://bwc.ustc.edu.cn/2026/0331/c39434a724800/page.htm
+preflight:
+  pages: 6
+  selectable_text_pages: 6
+  vector_outlined_suspected: false
+  blank_pages: []
+  double_spread_pages: []
+  embedded_images_total: 1
+  toc_bookmarks_count: 0

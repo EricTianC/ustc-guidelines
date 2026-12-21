@@ -1,0 +1,13 @@
+source_id: src-campus-library-2026
+title: 中国科学技术大学图书馆读者指南与服务手册（2026）
+format: md
+sha256: feca2a5221efc9b44f89714425a453bec7d41c7e270149382461027ced81a7ed
+bytes: 37638
+pages: 6
+issuer: 中国科学技术大学图书馆
+published_at: '2026-07-08'
+origin_url: https://lib.ustc.edu.cn/
+preflight:
+  pages: 1
+  selectable_text_pages: 1
+  vector_outlined_suspected: false

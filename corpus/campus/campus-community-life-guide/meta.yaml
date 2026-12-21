@@ -1,0 +1,30 @@
+doc_id: campus-community-life-guide
+domain: campus
+collection: null
+title: USTC不完全入学指南（校园生活篇，非官方社区参考）
+authority_level: community_guide
+issuer: USTC学生社区（非官方）
+version: '2026'
+effective_from: null
+review_by: null
+status: active
+superseded_by: null
+amends: []
+audience:
+- undergrad
+- freshman
+- all
+scope_notes: 非官方学生社区经验参考（涵盖一卡通、中区宿舍、通行、邮政快递、自习室、体育场馆及食堂体验），不作为学校正式政策依据。
+source:
+  source_id: src-community-campus-life
+  source_sha256: 545187ba04e1949bf1b67f6b363f7581f7e3093096ffdc76b331121a520d40d1
+  page_range:
+  - 1
+  - 5
+provenance:
+  adapter: markdown
+  enrich: 'off'
+  tier: null
+  ocr_mode: auto
+  parsed_at: '2026-12-21T16:57:19+08:00'
+  verification_level: auto_checked

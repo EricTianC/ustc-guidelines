@@ -1,0 +1,126 @@
+# Golden QA retrieval regression suite for Campus Services (2026 skeleton).
+# Covers IT/network, new campus card, legacy ecard, traffic, sports venues, security/hukou,
+# dorms/rent, shuttle buses, dining, logistics/repair, graduation checkout, student ID/train,
+# student loans, temp aid/work-study, library, graduate aid/scholarships, and community guides.
+domain: campus
+cases:
+  - id: c01-net-wlt-rates-and-eduroam
+    query: 国内权限每月10元 国际权限每月20元 临时关闭 按关闭天数减免
+    expected_doc_ids: [campus-net-guide-2026]
+    expected_terms: [10元, 20元]
+  - id: c02-net-iwan-and-pptp-shutdown
+    query: iWAN 校园网隧道 iwan.ustc PPTP VPN IPsec L2TP 2026年11月1日关闭
+    expected_doc_ids: [campus-net-guide-2026]
+    expected_terms: [iwan.ustc, 2026年11月1日]
+  - id: c03-net-wecom-shutdown-2026
+    query: 2026年10月20日 统一下架 2026年12月31日 关闭企业微信
+    expected_doc_ids: [campus-net-guide-2026]
+    expected_terms: [10月20日, 12月31日]
+  - id: c04-net-software-and-service-desk
+    query: software.ustc.edu.cn MatLab Origin Gaussian 63603900
+    expected_doc_ids: [campus-net-guide-2026]
+    expected_terms: [software.ustc.edu.cn, 63603900]
+  - id: c05-newcard-woke-nfc-and-water
+    query: 蜗壳校园卡 蜗壳码 上海交通卡 校园联名卡 短口令 离校退款
+    expected_doc_ids: [campus-newcard-guide-2026]
+    expected_terms: [蜗壳校园卡, 上海交通卡]
+  - id: c06-ecard-replacement-fee-15
+    query: 丢卡 挂失 解挂 资讯通设备 丢失或毁坏 补卡收工本费15元/张
+    expected_doc_ids: [campus-ecard-services-guide]
+    expected_terms: [挂失, 15元]
+  - id: c07-traffic-speed-limits-2026
+    query: 校保字 2026 46号 机动车 10 公里 20 公里 非机动车 15 公里 安全头盔
+    expected_doc_ids: [campus-traffic-rules-2026]
+    expected_terms: [20, 15, 安全头盔]
+  - id: c08-traffic-ridehail-and-appeal
+    query: 出租车 网约车 禁止入校 摩托车 10 个工作日 书面申诉
+    expected_doc_ids: [campus-traffic-rules-2026]
+    expected_terms: [网约车, 书面申诉]
+  - id: c09-sports-cancel-blacklist
+    query: 体育活动场馆 提前1 小时取消 累计2 次 黑名单 30 天 63603159
+    expected_doc_ids: [campus-sports-venues-2025]
+    expected_terms: [黑名单, 30]
+  - id: c10-sports-swimming-pool-hours
+    query: 游泳馆 13:00-21:30 周一闭馆 悦动空间 6:00-22:00 西活健身房 周二闭馆
+    expected_doc_ids: [campus-sports-venues-2025]
+    expected_terms: [游泳馆, 13:00-21:30, 周一闭馆]
+  - id: c11-security-24h-emergency-phones
+    query: 校园24小时报警求助电话 63600110 高新校区 63601110 63066110
+    expected_doc_ids: [campus-security-hukou-guide-2025]
+    expected_terms: [63600110, 63601110]
+  - id: c12-hukou-and-passport-station
+    query: 户籍管理科 502室 63602311 为民警务工作站 护照 港澳通行证 63607848 30 个预约号
+    expected_doc_ids: [campus-security-hukou-guide-2025]
+    expected_terms: [63602311, 63607848]
+  - id: c13-no-criminal-record-letter
+    query: 无犯罪记录证明 介绍信 芜湖路派出所 410室 无需保卫
+    expected_doc_ids: [campus-security-hukou-guide-2025]
+    expected_terms: [芜湖路派出所, 无犯罪记录证明]
+  - id: c14-dorm-visitor-and-offcampus-rent
+    query: 学生公寓 22:00 前离楼 禁止学生私自 退宿租房居住审批表 63600840
+    expected_doc_ids: [campus-dorm-and-rent-rules]
+    expected_terms: [22:00, 退宿租房]
+  - id: c15-shuttle-bus-gaoxin-and-taihu-2026
+    query: 高新校区班车运行时刻表 2026年12月21日 高新体育馆 太湖路园区 东区
+    expected_doc_ids: [campus-shuttle-bus-2026]
+    expected_terms: [2026年12月21日, 高新体育馆]
+  - id: c16-dining-hours-and-quality-hotline
+    query: 食堂 营业时间 桃李苑 夜餐部 质检部 63600607 yinshi@ustc.edu.cn
+    expected_doc_ids: [campus-dining-services-2026]
+    expected_terms: [63600607, yinshi@ustc.edu.cn]
+  - id: c17-logistics-repair-and-ac-refund
+    query: 修缮服务报修平台 xsfw.ustc.edu.cn 科大修缮 空调退电 63600371 63600068
+    expected_doc_ids: [campus-zhc-services-2025]
+    expected_terms: [xsfw.ustc.edu.cn, 63600371]
+  - id: c18-grad-checkout-card-and-library
+    query: 留校读本校研究生 有效期至9月20日 其他毕业生有效期至7月31日 蜗壳校园卡 退款
+    expected_doc_ids: [campus-grad-checkout-2026]
+    expected_terms: [7月31日, 9月20日]
+  - id: c19-grad-checkout-alumni-card-email
+    query: 电子校友卡 科大人 微信小程序 校友信箱 mail.ustc.edu 400-052-1958
+    expected_doc_ids: [campus-grad-checkout-2026]
+    expected_terms: [科大人, 400-052-1958]
+  - id: c20-student-id-and-12306-train
+    query: 学生证补办 xg.ustc.edu.cn 63601060 12306 不再查验学生证 优惠乘车区间 不限
+    expected_doc_ids: [campus-student-id-train-2025]
+    expected_terms: [xg.ustc.edu.cn, 不再查验学生证]
+  - id: c21-student-loans-2026-limits
+    query: 国家助学贷款 20000 元 25000 元 LPR 70 个基点 22 年 63606500
+    expected_doc_ids: [campus-student-loans-2026]
+    expected_terms: [20000, 25000]
+  - id: c22-grassroots-and-military-aid-2026
+    query: 基层就业 学费补偿 国家助学贷款代偿 jcjy.xszz.edu.cn 服兵役
+    expected_doc_ids: [campus-student-loans-2026]
+    expected_terms: [基层就业, jcjy.xszz.edu.cn]
+  - id: c23-temp-aid-and-workstudy
+    query: 学生临时困难补助 突患重病 勤工助学 经济困难学生优先 学工一体化
+    expected_doc_ids: [campus-aid-workstudy-rules]
+    expected_terms: [临时困难补助, 勤工助学]
+  - id: c24-library-borrowing-and-print
+    query: 图书馆 随印通 自助文印 0.1 西区未来学习中心 ic.lib.ustc.edu.cn 63601200
+    expected_doc_ids: [campus-library-guide-2026]
+    expected_terms: [随印通, ic.lib.ustc.edu.cn]
+  - id: c25-grad-zhuxuejin-2026
+    query: 研究生国家助学金 博士研究生 1250元 硕士研究生 500元 配套资金 300元 200元
+    expected_doc_ids: [campus-grad-zhuxuejin-2026]
+    expected_terms: [1250, 500]
+  - id: c26-grad-xueye-2025
+    query: 研究生学业奖学金 博士生一等 20,000 二等 17,000 硕士生一等 13,000 11,000
+    expected_doc_ids: [campus-grad-xueye-2025]
+    expected_terms: [20,000, 13,000]
+  - id: c27-grad-ra-2025
+    query: 助研津贴 1000 400 助研助学金 200元/月
+    expected_doc_ids: [campus-grad-ra-2025]
+    expected_terms: [1000, 200元/月]
+  - id: c28-grad-guojiang-2021
+    query: 研究生国家奖学金 博士研究生 3万元 硕士研究生 2万元 公示 5个工作日
+    expected_doc_ids: [campus-grad-guojiang-2021]
+    expected_terms: [3万元, 2万元]
+  - id: c29-community-life-guide
+    query: USTC不完全入学指南 中区 住宿 邮政通讯 校园生活篇 非官方社区
+    expected_doc_ids: [campus-community-life-guide]
+    expected_terms: [不完全入学指南, 非官方]
+  - id: c30-community-ustc-life
+    query: 开源软件镜像 mirrors.ustc.edu.cn git.ustc.edu.cn 大模型公共服务 llm.ustc.edu.cn
+    expected_doc_ids: [campus-community-ustc-life]
+    expected_terms: [mirrors.ustc.edu.cn, llm.ustc.edu.cn]

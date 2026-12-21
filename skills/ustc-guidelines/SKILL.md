@@ -3,11 +3,12 @@ name: ustc-guidelines
 description: >-
   Query and verify University of Science and Technology of China (USTC) campus
   policies, handbooks, and directories — currently covering Second Classroom
-  (第二课堂, 2025/2026), Undergraduate Academic Affairs (本科教务与学籍, 2026), and
-  Hospital & Medicare (校医院与医保, 2026 student handbook, commercial insurance,
-  hospital visit, mental health, and faculty subsidy/checkup), plus clearly
-  labeled community guides. Check version, authority_level, and evidence before
-  answering.
+  (第二课堂, 2025/2026), Undergraduate Academic Affairs (本科教务与学籍, 2026),
+  Hospital & Medicare (校医院与医保, 2026), and Campus Services (校园综合事务,
+  2025/2026 IT/network, new campus card, dorms, dining, shuttle buses, traffic,
+  security/hukou, sports venues, library, student loans/aid, and graduation
+  checkout), plus clearly labeled community guides. Check version,
+  authority_level, and evidence before answering.
 ---
 
 # USTC Guidelines (`ustc-kb`)

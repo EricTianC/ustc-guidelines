@@ -1,0 +1,13 @@
+source_id: src-campus-shuttle-bus-2026
+title: 中国科学技术大学多校区班车运行时刻表汇编（2026）
+format: md
+sha256: e6a59da1bd8197522d608195a73f9fe26047aedc17684dc463f8fd7e46851222
+bytes: 6849
+pages: 4
+issuer: 中国科学技术大学公共服务信息查询
+published_at: '2026-12-21'
+origin_url: https://www.ustc.edu.cn/ggfw/xxcx.htm
+preflight:
+  pages: 1
+  selectable_text_pages: 1
+  vector_outlined_suspected: false

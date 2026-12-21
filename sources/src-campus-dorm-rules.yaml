@@ -1,0 +1,13 @@
+source_id: src-campus-dorm-rules
+title: 中国科学技术大学学生公寓管理规定与学生退宿租房管理规定
+format: md
+sha256: a681c0a31f3610b1976702c2982fe040ba11304481d03eb2dcedf455a17b4c02
+bytes: 9476
+pages: 2
+issuer: 保卫与校园管理处 / 学生工作部（处）
+published_at: '2025-09-10'
+origin_url: https://bwc.ustc.edu.cn/2017/0502/c39434a690162/page.htm
+preflight:
+  pages: 1
+  selectable_text_pages: 1
+  vector_outlined_suspected: false

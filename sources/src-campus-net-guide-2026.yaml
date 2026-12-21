@@ -1,0 +1,13 @@
+source_id: src-campus-net-guide-2026
+title: 中国科学技术大学网络信息中心校园网与信息化服务指南（2026）
+format: md
+sha256: f825ee93a56b32c7e0cfcec2bc9f73c874d5d958bad98e2344e2753c4c0a93f1
+bytes: 17074
+pages: 5
+issuer: 中国科学技术大学网络信息中心
+published_at: '2026-10-12'
+origin_url: https://ustcnet.ustc.edu.cn/fwznw/list.htm
+preflight:
+  pages: 1
+  selectable_text_pages: 1
+  vector_outlined_suspected: false

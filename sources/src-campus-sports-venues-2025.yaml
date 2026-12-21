@@ -1,0 +1,17 @@
+source_id: src-campus-sports-venues-2025
+title: 中国科学技术大学体育活动场馆预约及使用管理规定（2025版）
+format: pdf
+sha256: 0756dbccf01d1f10d67d115773e2c8fee6170924f49a1169cf68ba35f8be5dc0
+bytes: 265435
+pages: 7
+issuer: 中国科学技术大学保卫与校园管理处
+published_at: '2025-11-20'
+origin_url: https://bwc.ustc.edu.cn/2025/1120/c39434a709626/page.htm
+preflight:
+  pages: 7
+  selectable_text_pages: 7
+  vector_outlined_suspected: false
+  blank_pages: []
+  double_spread_pages: []
+  embedded_images_total: 1
+  toc_bookmarks_count: 0

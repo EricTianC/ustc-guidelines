@@ -1,0 +1,13 @@
+source_id: src-campus-zhc-services-2025
+title: 中国科学技术大学资产与后勤保障处高频业务与修缮报修指南（2025）
+format: md
+sha256: 53aa9279f93178d1a5dab68c821ee52658787f16111b6a1226f805fcf07ea867
+bytes: 3661
+pages: 1
+issuer: 中国科学技术大学资产与后勤保障处
+published_at: '2025-11-21'
+origin_url: https://zhc.ustc.edu.cn/2025/1121/c10826a709774/page.htm
+preflight:
+  pages: 1
+  selectable_text_pages: 1
+  vector_outlined_suspected: false

@@ -1,0 +1,13 @@
+source_id: src-community-campus-life
+title: USTC不完全入学指南（校园生活篇，非官方社区参考）
+format: md
+sha256: 545187ba04e1949bf1b67f6b363f7581f7e3093096ffdc76b331121a520d40d1
+bytes: 22024
+pages: 5
+issuer: USTC学生社区（非官方）
+published_at: '2026-12-21'
+origin_url: https://ustcguide.gitbook.io/admission
+preflight:
+  pages: 1
+  selectable_text_pages: 1
+  vector_outlined_suspected: false

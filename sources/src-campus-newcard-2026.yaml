@@ -1,0 +1,17 @@
+source_id: src-campus-newcard-2026
+title: 中国科学技术大学新一代校园卡系统简明使用指南
+format: pdf
+sha256: b4159825f60c5b98c8397449b85368a2d6a3030d8f3511b647bad5d26470602b
+bytes: 828891
+pages: 5
+issuer: 中国科学技术大学网络信息中心
+published_at: '2026-08-21'
+origin_url: https://ustcnet.ustc.edu.cn/2026/0821/c40946a750789/page.htm
+preflight:
+  pages: 5
+  selectable_text_pages: 5
+  vector_outlined_suspected: false
+  blank_pages: []
+  double_spread_pages: []
+  embedded_images_total: 10
+  toc_bookmarks_count: 0

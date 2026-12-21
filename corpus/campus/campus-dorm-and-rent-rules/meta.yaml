@@ -1,0 +1,29 @@
+doc_id: campus-dorm-and-rent-rules
+domain: campus
+collection: null
+title: 中国科学技术大学学生公寓管理规定与学生退宿租房管理规定
+authority_level: school_policy
+issuer: 保卫与校园管理处 / 学生工作部（处）
+version: '2026'
+effective_from: null
+review_by: null
+status: active
+superseded_by: null
+amends: []
+audience:
+- undergrad
+- grad
+scope_notes: 汇编现行学生公寓门禁/会客/贵重物品登记/用电安全规范及禁止私自校外租房、审批退宿与退租返校申请规定（配套表格更新于2025-09-10）。
+source:
+  source_id: src-campus-dorm-rules
+  source_sha256: a681c0a31f3610b1976702c2982fe040ba11304481d03eb2dcedf455a17b4c02
+  page_range:
+  - 1
+  - 2
+provenance:
+  adapter: markdown
+  enrich: 'off'
+  tier: null
+  ocr_mode: auto
+  parsed_at: '2026-12-21T16:57:14+08:00'
+  verification_level: auto_checked

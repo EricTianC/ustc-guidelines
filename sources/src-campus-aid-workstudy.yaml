@@ -1,0 +1,13 @@
+source_id: src-campus-aid-workstudy
+title: 中国科学技术大学学生临时困难补助、勤工助学与学工高频业务指南
+format: md
+sha256: 18cafc52471f6d22d7ab8116ea9386f8a0bb875858a2ae9f62bfc0e3db1b6e7d
+bytes: 8156
+pages: 3
+issuer: 中国科学技术大学党委学生工作部（处）
+published_at: '2025-12-03'
+origin_url: https://stuhome.ustc.edu.cn/2023/0512/c2301a602005/page.htm
+preflight:
+  pages: 1
+  selectable_text_pages: 1
+  vector_outlined_suspected: false

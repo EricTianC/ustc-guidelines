@@ -1,0 +1,13 @@
+source_id: src-community-ustc-life
+title: USTC导航（ustc.life 校园常用服务与开源资源目录，非官方社区）
+format: md
+sha256: 1c1f414fce7d214693d91587531651fbd6db667df45c765046c710e2660d537f
+bytes: 4257
+pages: 1
+issuer: ustc.life开源社区（非官方，CC BY-SA 4.0）
+published_at: '2026-12-21'
+origin_url: https://ustc.life/
+preflight:
+  pages: 1
+  selectable_text_pages: 1
+  vector_outlined_suspected: false

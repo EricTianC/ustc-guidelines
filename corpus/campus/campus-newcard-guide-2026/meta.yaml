@@ -1,0 +1,31 @@
+doc_id: campus-newcard-guide-2026
+domain: campus
+collection: null
+title: 中国科学技术大学新一代校园卡系统简明使用指南
+authority_level: user_manual
+issuer: 中国科学技术大学网络信息中心
+version: '2026'
+effective_from: null
+review_by: null
+status: active
+superseded_by: null
+amends: []
+audience:
+- all
+- undergrad
+- grad
+- faculty
+scope_notes: 2026年现行新一代校园卡指南：蜗壳校园卡小程序、微信即时充值免圈存、NFC校园联名卡、实体卡开卡与旧卡转款、宿舍热水短口令（取消小钱包）及宿舍智能门锁。
+source:
+  source_id: src-campus-newcard-2026
+  source_sha256: b4159825f60c5b98c8397449b85368a2d6a3030d8f3511b647bad5d26470602b
+  page_range:
+  - 1
+  - 5
+provenance:
+  adapter: pdf-text
+  enrich: 'off'
+  tier: null
+  ocr_mode: auto
+  parsed_at: '2026-12-21T16:57:08+08:00'
+  verification_level: auto_checked

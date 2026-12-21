@@ -1,0 +1,31 @@
+doc_id: campus-zhc-services-2025
+domain: campus
+collection: null
+title: 中国科学技术大学资产与后勤保障处高频业务与修缮报修指南（2025）
+authority_level: directory
+issuer: 中国科学技术大学资产与后勤保障处
+version: '2026'
+effective_from: null
+review_by: null
+status: active
+superseded_by: null
+amends: []
+audience:
+- all
+- undergrad
+- grad
+- faculty
+scope_notes: 涵盖修缮服务报修平台（xsfw.ustc.edu.cn / 科大修缮公众号）、空调退电、能源管理及资产/采购/公用房/周转房/公积金16项高频业务办公窗口。
+source:
+  source_id: src-campus-zhc-services-2025
+  source_sha256: 53aa9279f93178d1a5dab68c821ee52658787f16111b6a1226f805fcf07ea867
+  page_range:
+  - 1
+  - 1
+provenance:
+  adapter: markdown
+  enrich: 'off'
+  tier: null
+  ocr_mode: auto
+  parsed_at: '2026-12-21T16:57:16+08:00'
+  verification_level: auto_checked

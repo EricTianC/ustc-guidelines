@@ -1,0 +1,13 @@
+source_id: src-campus-student-id-2025
+title: 学生证（含购买优惠火车票）相关问题答疑（2025）
+format: md
+sha256: ed973065ec6e871de1b1b8996034e87cc1be7e5a936bb88bcdbe10e101235c69
+bytes: 2436
+pages: 1
+issuer: 中国科学技术大学学生工作处学生事务管理办公室
+published_at: '2025-09-15'
+origin_url: https://stuhome.ustc.edu.cn/2025/0915/c2311a700860/page.htm
+preflight:
+  pages: 1
+  selectable_text_pages: 1
+  vector_outlined_suspected: false

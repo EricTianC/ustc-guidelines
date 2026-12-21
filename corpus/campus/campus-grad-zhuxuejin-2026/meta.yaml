@@ -1,0 +1,28 @@
+doc_id: campus-grad-zhuxuejin-2026
+domain: campus
+collection: null
+title: 中国科学技术大学研究生国家助学金管理办法（研字〔2026〕14号）
+authority_level: school_policy
+issuer: 中国科学技术大学研究生院
+version: '2026'
+effective_from: '2026-09-01'
+review_by: null
+status: active
+superseded_by: null
+amends: []
+audience:
+- grad
+scope_notes: 2026年9月施行，废止研字[2017]15号；明确全日制研究生国家助学金标准（博士1250元/月+校配套300元/月，硕士500元/月+校配套200元/月，按12个月发放）及停发情形。
+source:
+  source_id: src-campus-grad-zhuxuejin-2026
+  source_sha256: c06d8fd42ccae81e2c6833755ed23a460f826a84f20f66696996d04a4b44228a
+  page_range:
+  - 1
+  - 4
+provenance:
+  adapter: markdown
+  enrich: 'off'
+  tier: null
+  ocr_mode: auto
+  parsed_at: '2026-12-21T17:00:20+08:00'
+  verification_level: auto_checked

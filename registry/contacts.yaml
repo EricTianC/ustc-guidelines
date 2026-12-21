@@ -527,3 +527,168 @@ contacts:
     location: 合肥市庐阳区庐江路17号（总院） / 蜀山区天鹅湖路1号（南区）
     notes: 总院干部保健办62283945、干部门诊62283501、预防保健科62283452、健康管理中心62283427
     source: med-faculty-social-security-2023#p2
+  # ---- Campus Services (campus, verified 2025-2026 official sources) ----
+  - id: campus-net-service
+    domain: campus
+    org: 网络信息中心用户服务部
+    name: 校园网、邮箱、VPN及日常网络故障咨询
+    phone: 0551-63600800
+    email: nic@ustc.edu.cn
+    location: 东区师生活动中心北一楼（每日8:00-12:00/14:00-18:00）/ 西区教三楼一楼B区（工作日）/ 高新区师生活动中心107（每日）
+    notes: 网上报修 https://baoxiu.ustc.edu.cn/ ；自助注册中心 https://zczx.ustc.edu.cn/
+    source: campus-net-guide-2026#p1
+  - id: campus-net-software
+    domain: campus
+    org: 网络信息中心正版软件服务
+    name: 正版软件平台（Windows/Office/MATLAB/LaTeX等）咨询
+    phone: 0551-63603900
+    email: liusy1986@ustc.edu.cn
+    notes: 正版软件服务平台 http://software.ustc.edu.cn
+    source: campus-net-guide-2026#p4
+  - id: campus-ecard-center
+    domain: campus
+    org: 校园一卡通管理结算中心
+    name: 一卡通挂失、补办、延期与异常圈存处理
+    phone: 0551-63603949
+    email: netservice@ustc.edu.cn
+    location: 东区师生活动中心北一楼
+    notes: 新一代校园卡请通过微信“蜗壳校园卡”小程序使用、充值与离校退款；实体卡补卡工本费15元
+    source: campus-grad-checkout-2026#p2
+  - id: campus-security-24h-main
+    domain: campus
+    org: 保卫与校园管理处（本部校区）
+    name: 本部校区24小时校园报警求助电话
+    phone: 0551-63600110
+    email: bwc@ustc.edu.cn
+    location: 东/西/中/南/北校区（东区230宿舍东侧一楼报警点）
+    notes: 校园突发治安、消防、交通事故24小时紧急报警求助
+    source: campus-security-hukou-guide-2025#p1
+  - id: campus-security-24h-gaoxin
+    domain: campus
+    org: 保卫与校园管理处（高新校区）
+    name: 高新校区24小时校园报警求助电话
+    phone: 0551-63601110 / 0551-63066110
+    email: bwc@ustc.edu.cn
+    location: 高新校区
+    notes: 高新校区24小时紧急报警求助
+    source: campus-security-hukou-guide-2025#p1
+  - id: campus-hukou-office
+    domain: campus
+    org: 保卫与校园管理处户籍管理科
+    name: 学生及教职工集体户口迁入、迁出、借还与户籍证明
+    phone: 0551-63602311
+    email: wyq517@ustc.edu.cn
+    location: 中校区能源保障楼502室
+    notes: 集体户口迁往地址：安徽省合肥市包河区金寨路96号中国科学技术大学
+    source: campus-security-hukou-guide-2025#p1
+  - id: campus-police-passport
+    domain: campus
+    org: 合肥市公安局中国科大为民警务工作站
+    name: 校内护照与港澳通行证办理窗口
+    phone: 0551-63607848
+    location: 中校区能源保障楼5楼为民警务工作站
+    notes: 仅面向科大师生，每周五9:30-16:30办理（法定节假日除外），每周一三五现场登记预约（限30号/周），免费拍照
+    source: campus-security-hukou-guide-2025#p3
+  - id: campus-security-general
+    domain: campus
+    org: 保卫与校园管理处综合事务管理办公室
+    name: 车证/超速、入校申请、大型会议场馆与无犯罪记录证明介绍信
+    phone: 0551-63600083 / 0551-63602310 / 0551-63607587（高新）
+    email: bwc@ustc.edu.cn
+    location: 东校区学生服务中心410室 / 高新校区行政服务中心B306、B304室
+    notes: 含无人机申请、宣广报备、安全教育体验馆预约及无犯罪记录证明介绍信开具
+    source: campus-security-hukou-guide-2025#p1
+  - id: campus-sports-venues
+    domain: campus
+    org: 保卫与校园管理处物业管理办公室
+    name: 体育运动场馆及公共会议室预约与监督
+    phone: 0551-63603159（本部） / 0551-63600035（高新）
+    location: 东校区学生服务中心409室 / 高新校区行政服务中心B307室
+    notes: 个人通过“中国科大保卫与校园管理处”公众号或“中国科大体育运动预约管理”小程序预约；团体赛事须提前3个工作日审核
+    source: campus-security-hukou-guide-2025#p1
+  - id: campus-dorm-community
+    domain: campus
+    org: 学生社区服务中心
+    name: 学生住宿安排、调宿与退宿受理窗口
+    phone: 0551-63600840
+    location: 东校区321楼学生社区办公室137室 / 高新校区学生公寓6号楼211室
+    notes: 宿舍水电家具及空调日常报修请通过修缮服务平台 https://xsfw.ustc.edu.cn/ 或“科大修缮”公众号
+    source: campus-dorm-and-rent-rules#p1
+  - id: campus-zhc-logistics
+    domain: campus
+    org: 资产与后勤保障处
+    name: 后勤保障综合咨询、修缮能源与公用房/周转房管理
+    phone: 0551-63600068 / 0551-63602345 / 0551-63602407（能源）
+    email: zchq@ustc.edu.cn
+    location: 东区学生服务中心501-511室
+    notes: 后勤修缮报修平台 https://xsfw.ustc.edu.cn/ ；公用房63600895、周转房63607926、公积金63607870
+    source: campus-zhc-services-2025#p1
+  - id: campus-ac-refund
+    domain: campus
+    org: 资产与后勤保障处（能源保障）
+    name: 学生宿舍空调退电办理窗口
+    phone: 0551-63600371
+    location: 中校区能源保障楼（游泳馆东侧）二楼209室
+    notes: 工作日8:00-11:30、14:00-17:30受理日常退电登记；毕业季另设各校区集中退电点
+    source: campus-zhc-services-2025#p1
+  - id: campus-dining-quality
+    domain: campus
+    org: 中国科学技术大学饮食服务集团质检部
+    name: 校园食堂质量、价格与卫生监督投诉热线
+    phone: 0551-63600607
+    email: yinshi@ustc.edu.cn
+    notes: 遇就餐问题优先现场联系食堂经理；未解决可致电质检部或通过“科大饮食”公众号、BBS饮食服务集团板块反馈
+    source: campus-dining-services-2026#p2
+  - id: campus-stuhome-office
+    domain: campus
+    org: 党委学生工作部（处）学生事务管理办公室
+    name: 学生证补办、本科生档案、退宿会签与征兵咨询
+    phone: 0551-63601060 / 0551-63607350（学生证） / 0551-63607548（档案）
+    email: xuegong@ustc.edu.cn
+    location: 东区老图书馆419室 / 412室 / 108室 / 411室（退宿会签与征兵63602659/63606011）
+    notes: 学生证补办先在学工一体化2.0系统 https://xg.ustc.edu.cn 提交申请
+    source: campus-aid-workstudy-rules#p3
+  - id: campus-financial-aid
+    domain: campus
+    org: 学生工作处学生资助管理中心
+    name: 国家助学贷款、临时困难补助、勤工助学与基层就业补偿咨询
+    phone: 0551-63606500 / 0551-63602209 / 0551-63607467（基层就业）
+    email: zxdk@ustc.edu.cn
+    location: 东区老图书馆410室 / 415室
+    notes: 办理生源地/校园地国家助学贷款回执确认、还款毕业确认及各类助学项目
+    source: campus-student-loans-2026#p1
+  - id: campus-library-service
+    domain: campus
+    org: 中国科学技术大学图书馆
+    name: 图书馆行政总咨询与东/西/高新分馆借阅服务台
+    phone: 0551-63602325 / 0551-63600996（东区） / 0551-63606474（西区） / 0551-63600299（高新）
+    email: lib@ustc.edu.cn
+    location: 东区馆2楼中 / 西区馆1楼中文书库 / 高新馆1楼服务台
+    notes: 读者注册、借阅权限、离校还书审核与自助文印咨询
+    source: campus-library-guide-2026#p2
+  - id: campus-library-reference
+    domain: campus
+    org: 中国科学技术大学图书馆信息咨询与空间服务
+    name: 查收查引、科技查新、馆际互借及学习空间研讨室预约
+    phone: 0551-63607409 / 0551-63607832（馆际互借） / 0551-63601200（西区研讨室）
+    email: lib@ustc.edu.cn
+    location: 东区馆6楼中 / 西区馆210室
+    notes: 西区未来学习中心 http://ic.lib.ustc.edu.cn/ ；高新交流体验中心 https://hs.lib.ustc.edu.cn/
+    source: campus-library-guide-2026#p6
+  - id: campus-alumni-office
+    domain: campus
+    org: 中国科学技术大学校友总会
+    name: 全球校友服务热线（电子校友卡、校友邮箱与校友办事直通车）
+    phone: 400-052-1958
+    email: aga@ustc.edu.cn
+    location: 东区水上报告厅负一层校友总会办公室
+    notes: 通过“科大人”微信小程序申领电子校友卡与免费校友信箱（mail.ustc.edu）
+    source: campus-grad-checkout-2026#p4
+  - id: campus-career-office
+    domain: campus
+    org: 招生就业处就业办公室
+    name: 毕业生毕业去向登记与就业服务咨询
+    phone: 0551-63602554
+    location: 东区老图书馆113室
+    notes: 就业信息网 http://www.job.ustc.edu.cn ；微信“中国科学技术大学就业服务平台”小程序完成去向登记
+    source: campus-grad-checkout-2026#p5

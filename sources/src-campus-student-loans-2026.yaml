@@ -1,0 +1,13 @@
+source_id: src-campus-student-loans-2026
+title: 中国科学技术大学国家助学贷款与学费补偿代偿办事指南（2026）
+format: md
+sha256: 546d0566818bdd23ab9f824e717f6174c5cd2b88f6d38dcea808138624a6a684
+bytes: 18943
+pages: 5
+issuer: 中国科学技术大学学生工作部（处）学生资助管理中心
+published_at: '2026-07-27'
+origin_url: https://stuhome.ustc.edu.cn/2305/list.htm
+preflight:
+  pages: 1
+  selectable_text_pages: 1
+  vector_outlined_suspected: false

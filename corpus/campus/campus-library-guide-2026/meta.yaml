@@ -1,0 +1,31 @@
+doc_id: campus-library-guide-2026
+domain: campus
+collection: null
+title: 中国科学技术大学图书馆读者指南与服务手册（2026）
+authority_level: user_manual
+issuer: 中国科学技术大学图书馆
+version: '2026'
+effective_from: null
+review_by: null
+status: active
+superseded_by: null
+amends: []
+audience:
+- all
+- undergrad
+- grad
+- faculty
+scope_notes: 整合2026年图书馆读者注册与借阅规则、东/西/高新分馆开放时间与服务台电话、学习空间预约、随印通自助文印价目、校外访问电子数据库指南（iWAN/CARSI等）及TOP10问答。
+source:
+  source_id: src-campus-library-2026
+  source_sha256: feca2a5221efc9b44f89714425a453bec7d41c7e270149382461027ced81a7ed
+  page_range:
+  - 1
+  - 6
+provenance:
+  adapter: markdown
+  enrich: 'off'
+  tier: null
+  ocr_mode: auto
+  parsed_at: '2026-12-21T16:57:18+08:00'
+  verification_level: auto_checked

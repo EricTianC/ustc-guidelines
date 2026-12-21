@@ -1,0 +1,13 @@
+source_id: src-campus-dining-2026
+title: 中国科学技术大学食堂营业时间与餐饮监督反馈指南（2026）
+format: md
+sha256: b9d5004e3d007642edf57af854d95e02b9d048b451a0cfdcc693725ab5dc817c
+bytes: 3500
+pages: 2
+issuer: 中国科学技术大学饮食服务集团
+published_at: '2026-12-21'
+origin_url: https://ysjt.ustc.edu.cn/18042/list.htm
+preflight:
+  pages: 1
+  selectable_text_pages: 1
+  vector_outlined_suspected: false

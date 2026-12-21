@@ -1,0 +1,28 @@
+doc_id: campus-grad-xueye-2025
+domain: campus
+collection: null
+title: 中国科学技术大学研究生学业奖学金实施细则（研字〔2025〕18号）
+authority_level: school_policy
+issuer: 中国科学技术大学研究生院
+version: '2026'
+effective_from: '2025-09-01'
+review_by: null
+status: active
+superseded_by: null
+amends: []
+audience:
+- grad
+scope_notes: 2025年9月1日施行，废止研字[2019]11号；明确博士一等20000元/年、二等17000元/年，硕士一等13000元/年、二等11000元/年，每年12月31日前一次性发放。
+source:
+  source_id: src-campus-grad-xueye-2025
+  source_sha256: 44a2fd5a6fe71092a981bd6c0387d74b1a82944ec65eedef41218f2554f8f9ba
+  page_range:
+  - 1
+  - 5
+provenance:
+  adapter: markdown
+  enrich: 'off'
+  tier: null
+  ocr_mode: auto
+  parsed_at: '2026-12-21T17:00:20+08:00'
+  verification_level: auto_checked

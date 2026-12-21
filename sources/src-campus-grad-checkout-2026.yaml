@@ -1,0 +1,13 @@
+source_id: src-campus-grad-checkout-2026
+title: 2026届本科毕业生离校指南
+format: md
+sha256: a0e802ac80a45081631e1ac7f3fd2e4c6213676599b824b3eab965914064a7c1
+bytes: 25209
+pages: 5
+issuer: 中国科学技术大学学生工作部（处）
+published_at: '2026-05-26'
+origin_url: https://stuhome.ustc.edu.cn/2026/0522/c2310a741529/page.htm
+preflight:
+  pages: 1
+  selectable_text_pages: 1
+  vector_outlined_suspected: false

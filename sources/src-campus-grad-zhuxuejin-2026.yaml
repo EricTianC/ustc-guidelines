@@ -1,0 +1,17 @@
+source_id: src-campus-grad-zhuxuejin-2026
+title: 中国科学技术大学研究生国家助学金管理办法（研字〔2026〕14号）
+format: pdf
+sha256: c06d8fd42ccae81e2c6833755ed23a460f826a84f20f66696996d04a4b44228a
+bytes: 1142196
+pages: 4
+issuer: 中国科学技术大学研究生院
+published_at: '2026-07-28'
+origin_url: https://gradschool.ustc.edu.cn/static/upload/article/file/1797236120892/1797237363152-805980.pdf
+preflight:
+  pages: 4
+  selectable_text_pages: 0
+  vector_outlined_suspected: false
+  blank_pages: []
+  double_spread_pages: []
+  embedded_images_total: 4
+  toc_bookmarks_count: 0

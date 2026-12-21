@@ -1,0 +1,13 @@
+source_id: src-campus-security-hukou-2025
+title: 中国科学技术大学保卫、户政、出入境与高频安全事务办事指南（2025）
+format: md
+sha256: 6f518a5f0b1708f5aa596e4e3652491a671cb87c129920efb2daefd31677cfad
+bytes: 8682
+pages: 3
+issuer: 中国科学技术大学保卫与校园管理处
+published_at: '2025-11-20'
+origin_url: https://bwc.ustc.edu.cn/2025/1120/c5668a709649/page.htm
+preflight:
+  pages: 1
+  selectable_text_pages: 1
+  vector_outlined_suspected: false

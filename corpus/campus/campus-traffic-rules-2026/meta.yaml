@@ -1,0 +1,31 @@
+doc_id: campus-traffic-rules-2026
+domain: campus
+collection: null
+title: 中国科学技术大学校园交通安全管理规定（校保字〔2026〕46号）
+authority_level: school_policy
+issuer: 中国科学技术大学（保卫与校园管理处）
+version: '2026'
+effective_from: '2026-03-24'
+review_by: null
+status: active
+superseded_by: null
+amends: []
+audience:
+- all
+- undergrad
+- grad
+- faculty
+scope_notes: 2026年3月24日正式印发施行，废止2017版规定；涵盖道路管理、机动车限速与入校、非机动车与电动自行车挂牌/头盔/限速、共享单车、停放、行人及违规申诉处理。
+source:
+  source_id: src-campus-traffic-2026
+  source_sha256: c6cdbedfcf2912a9b0b0675c3cdf771dc9af94418ebec3dde8b6d4334ea8e21d
+  page_range:
+  - 1
+  - 6
+provenance:
+  adapter: pdf-text
+  enrich: 'off'
+  tier: null
+  ocr_mode: auto
+  parsed_at: '2026-12-21T16:57:10+08:00'
+  verification_level: auto_checked

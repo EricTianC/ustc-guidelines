@@ -1,0 +1,31 @@
+doc_id: campus-sports-venues-2025
+domain: campus
+collection: null
+title: 中国科学技术大学体育活动场馆预约及使用管理规定（2025版）
+authority_level: school_policy
+issuer: 中国科学技术大学保卫与校园管理处
+version: '2026'
+effective_from: null
+review_by: null
+status: active
+superseded_by: null
+amends: []
+audience:
+- all
+- undergrad
+- grad
+- faculty
+scope_notes: 规范全校东/中/西/南/高新各校区30处室内外体育场馆开放时间、闭馆日、个人与团体预约规则、提前1小时取消及爽约拉黑30天机制。
+source:
+  source_id: src-campus-sports-venues-2025
+  source_sha256: 0756dbccf01d1f10d67d115773e2c8fee6170924f49a1169cf68ba35f8be5dc0
+  page_range:
+  - 1
+  - 7
+provenance:
+  adapter: pdf-text
+  enrich: 'off'
+  tier: null
+  ocr_mode: auto
+  parsed_at: '2026-12-21T16:57:13+08:00'
+  verification_level: auto_checked
