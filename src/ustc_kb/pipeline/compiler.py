@@ -122,14 +122,26 @@ def render_element_markdown(el: Element) -> str:
     return txt
 
 
-def _is_major_section_break(el: Element) -> tuple[bool, str]:
+CHAPTER_OR_APPENDIX_RE = re.compile(
+    r"^(?:"
+    r"第[一二三四五六七八九十百]+章(?:\s*[^。；，！？]{0,35})?|"
+    r"附件\s*[一二三四五六七八九十\d]*(?:[：:\s].*)?"
+    r")$"
+)
+
+
+def _is_major_section_break(el: Element, *, chapter_only: bool = False) -> tuple[bool, str]:
     if el.type not in ("title", "caption", "text"):
         return False, ""
     raw = re.sub(r"^\*\*(.+)\*\*$", r"\1", el.text.strip()).strip()
     if len(raw) > 60 or "\n" in raw:
         return False, ""
-    # Filter out narrative sentences misclassified as Title (e.g. ending in 。 or containing （图X.X）)
-    if raw.endswith("。") or "（图" in raw or "(图" in raw:
+    # Filter out narrative clauses / enumerated sub-items (ending in 。；，,) or figure refs
+    if raw.endswith(("。", "；", "，", ",")) or "（图" in raw or "(图" in raw:
+        return False, ""
+    if chapter_only:
+        if CHAPTER_OR_APPENDIX_RE.match(raw):
+            return True, raw
         return False, ""
     if MAJOR_SECTION_RE.match(raw):
         return True, raw
@@ -150,6 +162,16 @@ def compile_elements_to_sections(
     span_pages = p_hi - p_lo + 1
     # Short docs (<= 4 pages): keep cohesive in 1 section unless explicit 附件 splits exist
     split_enabled = span_pages >= 5
+    # When a regulation is organized by explicit 第X章 chapters, split only at chapter/appendix boundaries
+    chapter_count = sum(
+        1
+        for e in scoped
+        if e.type in ("title", "caption", "text")
+        and len(e.text.strip()) <= 45
+        and "\n" not in e.text.strip()
+        and bool(re.match(r"^第[一二三四五六七八九十百]+章(?:\s*[^。；，！？]{0,35})?$", re.sub(r"^\*\*(.+)\*\*$", r"\1", e.text.strip()).strip()))
+    )
+    chapter_only = chapter_count >= 2
 
     raw_sections: list[dict[str, Any]] = []
     cur_title = doc_title
@@ -160,7 +182,7 @@ def compile_elements_to_sections(
         rendered = render_element_markdown(el)
         if not rendered:
             continue
-        is_break, heading_txt = _is_major_section_break(el)
+        is_break, heading_txt = _is_major_section_break(el, chapter_only=chapter_only)
         if split_enabled and is_break and cur_elems:
             # Split cleanly on major headings (always split on （一）/第X章/附件; avoid tiny 1-line orphan stubs)
             is_top_cn = bool(re.match(r"^(（[一二三四五六七八九十]+）|第[一二三四五六七八九十百]+章|附件)", heading_txt))

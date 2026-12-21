@@ -744,7 +744,11 @@ def promote_staging(
             "authority_level": d.get("authority_level", "dept_notice"),
             "issuer": d.get("issuer") or job_state.get("issuer", ""),
             "version": str(d.get("version", dt.date.today().year)),
-            "effective_from": str(d.get("effective_from", job_state.get("published_at") or dt.date.today().isoformat())),
+            "effective_from": (
+                None
+                if ("effective_from" in d and d["effective_from"] is None)
+                else str(d.get("effective_from") or job_state.get("published_at") or dt.date.today().isoformat())
+            ),
             "review_by": d.get("review_by"),
             "status": d.get("status", "active"),
             "superseded_by": d.get("superseded_by"),

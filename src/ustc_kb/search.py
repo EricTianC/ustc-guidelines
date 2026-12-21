@@ -401,6 +401,7 @@ def search_corpus(
                 "directory": 1.0,
                 "guide": 0.8,
                 "exam_bank": 0.7,
+                "community_guide": 0.65,
             }
             strict_rows = conn.execute(sql, [fts_q, *params, limit * 6]).fetchall()
             seen_ids: set[int] = set()

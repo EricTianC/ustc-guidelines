@@ -558,3 +558,97 @@ def test_html_and_office_extractors(tmp_kb: Path, tmp_path: Path) -> None:
     code, srch_x = _run_cli(tmp_kb, "search", "伙食补助 100", "--domain", "finance")
     assert code == EXIT_OK and srch_x["active_hits"] == 1
 
+
+def test_community_guide_ranks_below_school_policy(tmp_kb: Path) -> None:
+    _seed_doc(
+        tmp_kb,
+        source_id="src-acad-official",
+        sha256="d" * 64,
+        total_pages=1,
+        doc_id="acad-official-drop",
+        domain="academic",
+        title="本科生课程修读管理办法",
+        page_range=[1, 1],
+        sections=[("001-drop", "放弃课程修读", "<!-- page:1 -->\n本科生在校期间最多可以申请放弃两门次选修课修读。\n")],
+    )
+    _seed_doc(
+        tmp_kb,
+        source_id="src-acad-community",
+        sha256="e" * 64,
+        total_pages=1,
+        doc_id="acad-community-drop",
+        domain="academic",
+        title="本科生课程修读经验（非官方）",
+        page_range=[1, 1],
+        sections=[("001-drop", "放弃课程修读", "<!-- page:1 -->\n本科生在校期间最多可以申请放弃两门次选修课修读。\n")],
+    )
+    comm_meta = tmp_kb / "corpus" / "academic" / "acad-community-drop" / "meta.yaml"
+    comm_meta.write_text(
+        comm_meta.read_text(encoding="utf-8").replace("authority_level: school_policy", "authority_level: community_guide"),
+        encoding="utf-8",
+    )
+
+    code, vrep = _run_cli(tmp_kb, "verify")
+    assert code == EXIT_OK and vrep["summary"]["errors"] == 0
+
+    code, res = _run_cli(tmp_kb, "search", "放弃 两门次 选修课", "--domain", "academic")
+    assert code == EXIT_OK
+    assert len(res["hits"]) == 2
+    assert res["hits"][0]["doc_id"] == "acad-official-drop"
+    assert res["hits"][0]["authority_level"] == "school_policy"
+    assert res["hits"][1]["doc_id"] == "acad-community-drop"
+    assert res["hits"][1]["authority_level"] == "community_guide"
+
+    code, shown = _run_cli(tmp_kb, "show", "acad-community-drop")
+    assert code == EXIT_OK
+    assert shown["authority_level"] == "community_guide"
+
+
+def test_pdf_text_extractor_merges_same_line_clauses_and_drops_headers(tmp_path: Path) -> None:
+    pymupdf = pytest.importorskip("pymupdf")
+    from ustc_kb.pipeline.enrich import run_deterministic_hygiene
+    from ustc_kb.pipeline.extractors import extract_pdf_text
+
+    pdf_file = tmp_path / "clauses.pdf"
+    doc = pymupdf.open()
+    page = doc.new_page(width=595, height=842)
+    page.insert_text((72, 35), "UNDERGRADUATE HANDBOOK 2026", fontsize=9)
+    page.insert_text((72, 120), "Article 1", fontsize=11)
+    page.insert_text((160, 120), "Students must register online.", fontsize=11)
+    page.insert_text((280, 815), "- 1 -", fontsize=9)
+    doc.save(pdf_file)
+    doc.close()
+
+    ir = extract_pdf_text(pdf_file, source_id="src-clauses", selected_pages=[1])
+    hyg = run_deterministic_hygiene(ir)
+    assert hyg["headers_dropped"] == 1
+    assert hyg["footers_dropped"] == 1
+    texts = [e.text for e in ir.elements]
+    assert any("Article 1" in t and "Students must register online." in t for t in texts)
+
+
+def test_compiler_keeps_chapter_level_toc_for_chinese_regulations() -> None:
+    from ustc_kb.pipeline.compiler import compile_elements_to_sections
+    from ustc_kb.pipeline.ir import DocumentIR, Element
+
+    ir = DocumentIR(
+        source_id="src-reg",
+        format="pdf",
+        pages=6,
+        engine="pdf-text",
+        elements=[
+            Element(id="e1", page=1, type="title", depth=2, text="第一章 总则"),
+            Element(id="e2", page=1, type="text", text="第一条 制定目的。"),
+            Element(id="e3", page=2, type="text", text="（一）学生享有的权利；"),
+            Element(id="e4", page=2, type="text", text="（二）学生应履行的义务；"),
+            Element(id="e5", page=4, type="title", depth=2, text="第二章 学籍管理"),
+            Element(id="e6", page=5, type="text", text="（一）转专业要求"),
+            Element(id="e7", page=6, type="title", depth=2, text="附件1：审批流程图"),
+        ],
+    )
+    sections = compile_elements_to_sections(ir, 1, 6, "测试管理规定")
+    titles = [s["title"] for s in sections]
+    assert titles == ["第一章 总则", "第二章 学籍管理", "附件1：审批流程图"]
+
+
+

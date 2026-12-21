@@ -102,6 +102,59 @@ def extract_textin_json(
     )
 
 
+_PDF_HEADER_FOOTER_RE = re.compile(
+    r"^(?:"
+    r"UNDERGRADUATE\s+HANDBOOK.*|"
+    r".*本科学习指南\s*\d*|"
+    r"[-－—–]\s*\d{1,4}\s*[-－—–]|"
+    r"第\s*\d{1,4}\s*页(?:\s*共\s*\d{1,4}\s*页)?|"
+    r"\d{1,4}"
+    r")$",
+    re.IGNORECASE,
+)
+
+_PDF_ITEM_START_RE = re.compile(
+    r"^(?:"
+    r"第[一二三四五六七八九十百千\d]+[章节条款]|"
+    r"[一二三四五六七八九十]+、|"
+    r"[（(][一二三四五六七八九十\d]+[）)]|"
+    r"\d{1,2}[\.、\s]\s*\S|"
+    r"[①②③④⑤⑥⑦⑧⑨⑩]|"
+    r"[a-zA-Z]\.\s*\S|"
+    r"[-•●◆▪]\s*|"
+    r"附件\s*[\d一二三四五六七八九十]|"
+    r"注[：:]"
+    r")"
+)
+
+_PDF_HEADING_RE = re.compile(
+    r"^(?:"
+    r"第[一二三四五六七八九十百]+[章节](?:\s*[^。；，！？]{0,30})?|"
+    r"[一二三四五六七八九十]+、\s*[^。；，！？]+|"
+    r"（[一二三四五六七八九十]+）\s*[^。；，！？]{1,22}|"
+    r"\d{1,2}[\.、]\s*[^。；，！？\d][^。；，！？]{0,24}|"
+    r"附件\s*[\d一二三四五六七八九十]*(?:[：:\s][^。；，！？]+)?"
+    r")$"
+)
+
+
+def _clean_pdf_block_text(raw: str) -> str:
+    """Clean intra-block wrapped CJK newlines while preserving explicit clause/list breaks."""
+    lines = [ln.strip() for ln in raw.splitlines() if ln.strip()]
+    if not lines:
+        return ""
+    out: list[str] = [lines[0]]
+    for ln in lines[1:]:
+        prev = out[-1]
+        if _PDF_ITEM_START_RE.match(ln) or prev.endswith(("。", "；", "：", "？", "！")):
+            out.append(ln)
+        elif re.search(r"[\u4e00-\u9fff，、（）《》“”]$", prev) and re.match(r"^[\u4e00-\u9fff（《“\dA-Za-z]", ln):
+            out[-1] = prev + ln
+        else:
+            out[-1] = prev + " " + ln
+    return "\n".join(out).strip()
+
+
 def extract_pdf_text(
     pdf_path: Path,
     *,
@@ -126,8 +179,9 @@ def extract_pdf_text(
             page = doc[p_num - 1]
             rect = page.rect
             pw, ph = max(rect.width, 1.0), max(rect.height, 1.0)
+            page_elems: list[Element] = []
 
-            # Detect structured tables first so we can capture clean HTML tables
+            # Detect structured tables first, verifying >=90% char coverage so partial grids never drop text
             table_rects = []
             try:
                 tf = page.find_tables()
@@ -136,9 +190,14 @@ def extract_pdf_text(
                     if not rows or len(rows) < 2:
                         continue
                     tb = tab.bbox
-                    table_rects.append(pymupdf.Rect(tb))
+                    tr = pymupdf.Rect(tb)
+                    clip_chars = len("".join(page.get_text("text", clip=tr).split()))
+                    tab_chars = sum(len("".join(str(c or "").split())) for r in rows for c in r)
+                    if clip_chars > 20 and tab_chars < clip_chars * 0.90:
+                        continue
+                    table_rects.append(tr)
                     seq += 1
-                    elements.append(
+                    page_elems.append(
                         Element(
                             id=f"pdf-{seq:05d}",
                             page=p_num,
@@ -151,32 +210,109 @@ def extract_pdf_text(
             except Exception:
                 pass
 
+            raw_blocks: list[tuple[float, float, float, float, str]] = []
             for blk in page.get_text("blocks"):
                 if len(blk) < 5 or blk[6] != 0:
                     continue
                 brect = pymupdf.Rect(blk[:4])
                 if any(brect.intersects(tr) for tr in table_rects):
                     continue
-                txt = str(blk[4]).strip()
+                txt = _clean_pdf_block_text(str(blk[4]))
                 if not txt:
                     continue
+                x0, y0, x1, y1 = blk[0] / pw, blk[1] / ph, blk[2] / pw, blk[3] / ph
+                # Classify running headers/footers near top/bottom margins so Stage 2a drops them cleanly
+                flat = re.sub(r"\s+", " ", txt).strip()
+                if y0 < 0.085 and _PDF_HEADER_FOOTER_RE.match(flat):
+                    seq += 1
+                    page_elems.append(
+                        Element(
+                            id=f"pdf-{seq:05d}",
+                            page=p_num,
+                            type="header",
+                            text=flat,
+                            bbox=[round(x0, 4), round(y0, 4), round(x1, 4), round(y1, 4)],
+                            engine="pdf-text",
+                        )
+                    )
+                    continue
+                if y1 > 0.875 and _PDF_HEADER_FOOTER_RE.match(flat):
+                    seq += 1
+                    page_elems.append(
+                        Element(
+                            id=f"pdf-{seq:05d}",
+                            page=p_num,
+                            type="footer",
+                            text=flat,
+                            bbox=[round(x0, 4), round(y0, 4), round(x1, 4), round(y1, 4)],
+                            engine="pdf-text",
+                        )
+                    )
+                    continue
+                raw_blocks.append((x0, y0, x1, y1, txt))
+
+            # Sort text blocks top-to-bottom (grouping same visual baseline within 0.009 page height), then left-to-right
+            raw_blocks.sort(key=lambda b: (round(b[1] / 0.009), b[0]))
+
+            # 1) Merge blocks sitting on the exact same baseline (e.g. `第一条` + clause body, `●` + bullet text)
+            line_merged: list[list[Any]] = []
+            for x0, y0, x1, y1, txt in raw_blocks:
+                if line_merged and abs(y0 - line_merged[-1][1]) <= 0.009 and x0 >= line_merged[-1][2] - 0.02:
+                    prev_txt = str(line_merged[-1][4])
+                    if prev_txt in ("●", "•", "▪", "◆"):
+                        joined = f"- {txt}"
+                    else:
+                        sep = " " if not prev_txt.endswith((" ", "　")) else ""
+                        joined = f"{prev_txt}{sep}{txt}"
+                    line_merged[-1][2] = max(line_merged[-1][2], x1)
+                    line_merged[-1][3] = max(line_merged[-1][3], y1)
+                    line_merged[-1][4] = joined
+                else:
+                    line_merged.append([x0, y0, x1, y1, txt])
+
+            # 2) Join consecutive wrapped single-line paragraph blocks separated only by normal line height
+            para_merged: list[list[Any]] = []
+            for blk in line_merged:
+                x0, y0, x1, y1, txt = blk
+                if para_merged:
+                    px0, py0, px1, py1, ptxt = para_merged[-1]
+                    gap = y0 - py1
+                    prev_is_heading = len(ptxt) <= 45 and "\n" not in ptxt and bool(_PDF_HEADING_RE.match(ptxt))
+                    next_starts_new = bool(_PDF_ITEM_START_RE.match(txt)) or (len(txt) <= 45 and bool(_PDF_HEADING_RE.match(txt)))
+                    # Wrapped continuation: tight vertical gap, not indented further right than paragraph start, previous not sentence/heading end
+                    if (
+                        not prev_is_heading
+                        and not next_starts_new
+                        and -0.005 <= gap <= 0.019
+                        and not ptxt.endswith(("。", "；", "：", "？", "！"))
+                        and x0 <= px0 + 0.015
+                    ):
+                        sep = "" if (re.search(r"[\u4e00-\u9fff，、（）《》“”]$", ptxt) and re.match(r"^[\u4e00-\u9fff（《“\dA-Za-z]", txt)) else " "
+                        para_merged[-1][2] = max(px1, x1)
+                        para_merged[-1][3] = max(py1, y1)
+                        para_merged[-1][4] = ptxt + sep + txt
+                        continue
+                para_merged.append([x0, y0, x1, y1, txt])
+
+            for x0, y0, x1, y1, txt in para_merged:
                 seq += 1
-                is_heading = len(txt) <= 45 and "\n" not in txt and bool(
-                    re.match(r"^(第[一二三四五六七八九十百]+[章节]|[一二三四五六七八九十]+、|（[一二三四五六七八九十]+）|附件)", txt)
-                )
-                elements.append(
+                is_heading = len(txt) <= 45 and "\n" not in txt and bool(_PDF_HEADING_RE.match(txt))
+                page_elems.append(
                     Element(
                         id=f"pdf-{seq:05d}",
                         page=p_num,
                         type="title" if is_heading else "text",
                         depth=2 if is_heading else -1,
                         text=txt,
-                        bbox=[round(blk[0] / pw, 4), round(blk[1] / ph, 4), round(blk[2] / pw, 4), round(blk[3] / ph, 4)],
+                        bbox=[round(x0, 4), round(y0, 4), round(x1, 4), round(y1, 4)],
                         engine="pdf-text",
                     )
                 )
-        # Keep top-to-bottom spatial order within each page
-        elements.sort(key=lambda e: (e.page, (e.bbox[1] if e.bbox else 0.0), (e.bbox[0] if e.bbox else 0.0)))
+
+            # Keep top-to-bottom spatial order within each page
+            page_elems.sort(key=lambda e: ((e.bbox[1] if e.bbox else 0.0), (e.bbox[0] if e.bbox else 0.0)))
+            elements.extend(page_elems)
+
         return DocumentIR(
             source_id=source_id,
             format="pdf",

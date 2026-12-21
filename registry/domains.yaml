@@ -28,6 +28,7 @@ authority_levels:
   - user_manual
   - directory
   - exam_bank
+  - community_guide
 
 document_statuses:
   - active

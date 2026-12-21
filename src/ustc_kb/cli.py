@@ -184,6 +184,7 @@ def _cmd_show(root: Path, args: argparse.Namespace) -> tuple[dict[str, Any], int
         "title": doc.title,
         "domain": doc.domain,
         "status": doc.status,
+        "authority_level": doc.meta.get("authority_level"),
         **doc.evidence,
         "effective_from": doc.meta.get("effective_from"),
         "audience": doc.audience,
@@ -244,6 +245,7 @@ def _cmd_cite(root: Path, args: argparse.Namespace) -> tuple[dict[str, Any], int
             "doc_id": doc.doc_id,
             "title": doc.title,
             "status": doc.status,
+            "authority_level": doc.meta.get("authority_level"),
             **doc.evidence,
             "superseded_by": doc.meta.get("superseded_by"),
             "effective_from": doc.meta.get("effective_from"),
@@ -388,6 +390,8 @@ def build_parser() -> argparse.ArgumentParser:
 
 def _evidence_label(item: dict[str, Any]) -> str:
     label = f" [{item['version']}]" if item.get("version") else ""
+    if item.get("authority_level") == "community_guide":
+        label += " [非官方社区]"
     if item.get("stale"):
         label += " [STALE 待复核]"
     return label
